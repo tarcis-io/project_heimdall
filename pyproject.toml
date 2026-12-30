@@ -10,6 +10,7 @@ description = "Distributed analysis of TESS and Kepler light curves"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "astropy>=8.0.3",
     "numpy>=2.6.0",
 ]
 
@@ -39,7 +40,7 @@ quote-style = "double"
 
 [tool.mypy]
 python_version = "3.12"
-files = ["src", "tests"]
+files = ["src", "tests", "benchmarks/run.py"]
 strict = true
 
 # Tests and coverage

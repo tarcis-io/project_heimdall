@@ -1,7 +1,8 @@
 # Project Heimdall
 
 Heimdall is a Python framework for analyzing TESS and Kepler light curves.
-The current implementation prepares observations, runs an injected pipeline
+The worker downloads and reads archive light curves. The engine filters
+observations and identifies gaps. A separate pipeline accepts injected detectors
 and tracks jobs in memory. Scientific detectors, an HTTP API and distributed
 execution are planned.
 
@@ -22,6 +23,14 @@ root. Running `make` alone also runs all checks.
 
 Use `uv add` for runtime dependencies and `uv add --dev` for development tools.
 Commit changes to `pyproject.toml` and `uv.lock` together.
+
+## TESS and Kepler data
+
+Run `uv run --locked benchmarks/run.py` to download and check the pinned
+development sample. Cached files can be reused offline. See the
+[ingestion guide](docs/ingestion.md) for local FITS reading, archive search,
+quality masks, benchmark splits and diagnostics. Output retains native flux
+units. Normalization and transit detection are deferred.
 
 ## Quality checks
 

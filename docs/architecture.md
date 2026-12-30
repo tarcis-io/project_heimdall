@@ -9,9 +9,9 @@ processes would require a transport adapter.
 | Package | Responsibility | Allowed sibling imports |
 | --- | --- | --- |
 | core | Immutable domain objects, provenance, settings and errors | None |
-| engine | Compose stages and call a detector | core |
+| engine | Filter and segment observations, compose stages and call a detector | core |
 | service | Prepare inputs and assign request IDs | core, optionally engine |
-| worker | Execute a pipeline and track job state | core, engine |
+| worker | Acquire archive products, execute pipelines and track job state | core, engine |
 
 Import sibling symbols from the package's public exports, for example
 `from heimdall.core import Target`. Use relative imports for local implementation
@@ -25,8 +25,10 @@ Keep HTTP, queues and persistence in service or worker adapters.
 
 ## Observation conventions
 
-These are the project's internal conventions. Future ingestion adapters own
-conversion from mission-specific formats and must validate the source metadata.
+The [archive adapters](ingestion.md) produce `RawObservation` in native flux
+units. `engine.preprocess` returns a `QualityReport` referencing those rows.
+The following conventions apply to the separate, normalized `LightCurve`
+interface. Conversion between these two representations is deferred.
 
 | Field | Convention |
 | --- | --- |

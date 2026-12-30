@@ -21,3 +21,6 @@ htmlcov/
 # Static analysis caches
 .mypy_cache/
 .ruff_cache/
+
+# Original archive products cached by the benchmark runner
+/benchmarks/cache/

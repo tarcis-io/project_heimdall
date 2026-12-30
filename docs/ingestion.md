@@ -1,0 +1,126 @@
+# Milestone I — archive ingestion and quality filtering
+
+The worker reads one official [TESS SPOC](https://outerspace.stsci.edu/spaces/TESS/pages/16712852/2.1%2BLevels%2Bof%2Bdata%2Bprocessing)
+two-minute sector or [Kepler DR25](https://archive.stsci.edu/kepler/release_notes/release_notes25/KSCI-19065-001DRN25.pdf)
+long-cadence quarter per product. Downloading is optional. The engine works
+offline and keeps each product separate.
+
+## Acquire observations
+
+Run the following from an installed environment with archive access.
+
+```python
+from pathlib import Path
+
+from heimdall.core import Mission, Target
+from heimdall.engine import preprocess
+from heimdall.worker import fetch_product, search_products
+
+target = Target(Mission.TESS, "100100827")
+for product in search_products(target, sector=2):
+    raw = fetch_product(product, Path("benchmarks/cache"))
+    report = preprocess(raw)
+    print(raw.provenance, report.retained, report.rejected_by_reason)
+    for segment in report.segments:
+        rows = report.rows(segment)
+        print(rows[0].time_bjd_tdb, rows[-1].time_bjd_tdb, len(rows))
+```
+
+For Kepler, use `search_products(Target(Mission.KEPLER, "10666592"))`.
+Search reads the public MAST mission directory and filters filenames by
+target and product type. TESS requires an explicit sector. An absent target
+directory returns an empty tuple. A transient network failure raises
+`RetryableError`. No login or archive call is required for local FITS files.
+
+```python
+from pathlib import Path
+
+from heimdall.core import FluxColumn
+from heimdall.engine import preprocess
+from heimdall.worker import read_fits
+
+path = Path("benchmarks/cache/kplr010666592-2009259160929_llc.fits")
+raw = read_fits(path, flux=FluxColumn.SAP)
+report = preprocess(raw, gap_factor=5.0)
+```
+
+Both readers default to PDCSAP. SAP selects the matching SAP uncertainty
+column. Neither reader substitutes another flux product. A missing error
+column produces None. The worker checks mission, ID, cadence, release or
+pipeline, time metadata, flux units, file length and available FITS checksums.
+It adds the header BJD reference once to the archived TDB times, preserving
+invalid measurements until filtering. Exposure per sample is estimated as
+TIMEDEL × DEADC in seconds. It excludes readout and other dead time.
+
+Original bytes are cached by archive filename after validation. Provenance
+stores the archive URL or local basename and SHA-256 digest. Pass
+`expected_sha256` to `fetch_product` to pin a revision. An unexpected revision
+or invalid cached product raises `InvalidInput`. Inspect it and select a fresh
+cache directory to download a replacement.
+
+## Selection and diagnostics
+
+The first applicable rejection reason wins, in this order.
+
+1. Nonfinite time.
+2. Nonfinite flux.
+3. Present uncertainty that is nonfinite or nonpositive.
+4. Negative quality or a flag selected by the mission mask.
+5. Duplicate full BJD timestamp after the first usable row in file order.
+
+The v1 masks follow [Lightkurve's default bit selections](https://github.com/lightkurve/lightkurve/blob/main/src/lightkurve/utils.py).
+TESS uses 17087 on QUALITY and Kepler uses 1130799 on SAP_QUALITY.
+Override with `quality_mask`. Zero disables bit rejection. The report records
+the chosen mask and gap factor. No clipping or interpolation occurs.
+
+Each segment contains chronological, zero-based indices into the original
+rows. Split when successive retained timestamps differ by more than five
+nominal cadences by default. The report includes the original observation,
+one rejection reason or None per row, per-reason counts, the retained count,
+and these time diagnostics.
+
+| Field | Definition |
+| --- | --- |
+| `baseline_days` | Last retained timestamp minus first |
+| `coverage_days` | Union of nominal cadence windows, including the final sample |
+| `exposure_days` | Retained count times estimated live exposure per sample |
+| `median_cadence_seconds` | Median spacing of retained times, including gaps |
+| `gaps_days` | Time between retained samples across each split |
+
+Use `len(raw.rows)`, `len(report.gaps_days)` and `len(report.segments)` for
+the original size, gap count and segment count. Empty selections have no
+segments. Fewer than two samples produce no median spacing.
+
+**Flux remains in electrons per second.** Keep this report separate from
+the relative-flux `LightCurve` interface until normalization is implemented.
+
+## Benchmark v1
+
+From the repository root, run the development sample first. Reserve the
+evaluation sample for reproducibility checks after settings have been fixed.
+
+```sh
+uv run --locked benchmarks/run.py
+uv run --locked benchmarks/run.py --split evaluation
+```
+
+The first run downloads pinned products if absent. Later runs reuse
+`benchmarks/cache/`. Use `--cache PATH` to change it. Each line of output is
+a JSON report. The runner checks content hashes, sector or quarter, and
+reference row, retained and segment counts. Those counts are regression
+baselines from the v1 policy, not independent evidence of scientific accuracy.
+
+[products.json](../benchmarks/v1/products.json) separates targets by star.
+The development set contains 16 Cyg A, HAT-P-7, Kepler-10, Kepler-17 and
+pi Men. Evaluation contains [KIC 9832227](https://arxiv.org/abs/1809.02771),
+Kepler-11, TOI-700 and WASP-18. The comparison star is not a certified
+planet-free control. These individual products do not span every listed orbit.
+
+Reference transits are a snapshot of the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/TAP/sync)
+PSCompPars fields pl_name, pl_orbper, pl_tranmid, pl_trandur and pl_trandep
+for the selected systems with reported depths. The manifest keeps catalog
+midpoints in the published JD convention and depths in percent. Check each
+source ephemeris and time scale before using it for transit matching.
+These values are annotations only. The runner does not search for transits.
+[controls.json](../benchmarks/v1/controls.json) supplies offline quiet and
+contaminated series with expected row indices, exercised by pytest.

@@ -1,0 +1,265 @@
+[
+  {
+    "split": "development",
+    "target": "16 Cyg A",
+    "category": "quiet_comparison",
+    "mission": "Kepler",
+    "catalog_id": "12069424",
+    "sector_or_quarter": 2,
+    "filename": "kplr012069424-2009259160929_llc.fits",
+    "sha256": "ffbda879c946dcf79a4c890cc33291b5a3fc906f35bb2d1bc4c9f981aa29fb20",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": []
+  },
+  {
+    "split": "development",
+    "target": "HAT-P-7",
+    "category": "hot_jupiter",
+    "mission": "Kepler",
+    "catalog_id": "10666592",
+    "sector_or_quarter": 2,
+    "filename": "kplr010666592-2009259160929_llc.fits",
+    "sha256": "2a10ce0fa87e8a757e6d66a740669bcf94a704eecf0646bbf898ad91b402fc08",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": [
+      {
+        "name": "HAT-P-7 b",
+        "period_days": 2.20474,
+        "midpoint_jd": 2454954.358572,
+        "duration_hours": 3.88216,
+        "depth_percent": 0.6
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "target": "Kepler-10",
+    "category": "small_planet",
+    "mission": "Kepler",
+    "catalog_id": "11904151",
+    "sector_or_quarter": 2,
+    "filename": "kplr011904151-2009259160929_llc.fits",
+    "sha256": "1c944c1735a13739a7e3098bbd02ce021e6c3a529257f6c0c79252208a865ea1",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": [
+      {
+        "name": "Kepler-10 b",
+        "period_days": 0.8374907,
+        "midpoint_jd": 2455034.08687,
+        "duration_hours": 1.811,
+        "depth_percent": 0.01919
+      },
+      {
+        "name": "Kepler-10 c",
+        "period_days": 45.294301,
+        "midpoint_jd": 2455062.26648,
+        "duration_hours": 6.8714,
+        "depth_percent": 0.04768
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "target": "Kepler-17",
+    "category": "active_star",
+    "mission": "Kepler",
+    "catalog_id": "10619192",
+    "sector_or_quarter": 2,
+    "filename": "kplr010619192-2009259160929_llc.fits",
+    "sha256": "7fca542c8432a9c2bda4b4647f7d73f6e64e496267d2185915da4f56266205fe",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": [
+      {
+        "name": "Kepler-17 b",
+        "period_days": 1.4857108,
+        "midpoint_jd": 2455185.678035,
+        "duration_hours": 2.2764,
+        "depth_percent": 2.18019
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "target": "pi Men",
+    "category": "small_planet",
+    "mission": "TESS",
+    "catalog_id": "261136679",
+    "sector_or_quarter": 1,
+    "filename": "tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+    "sha256": "1eecffff3afa7e8c4ad763b6907e62447bacf339968292d86be45acd9bf1d609",
+    "expected": {
+      "rows": 20076,
+      "retained": 18264,
+      "segments": 46
+    },
+    "reference_transits": [
+      {
+        "name": "pi Men c",
+        "period_days": 6.267823,
+        "midpoint_jd": 2458325.5041,
+        "duration_hours": 2.969,
+        "depth_percent": 0.026759
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "target": "KIC 9832227",
+    "category": "eclipsing_binary",
+    "mission": "Kepler",
+    "catalog_id": "9832227",
+    "sector_or_quarter": 2,
+    "filename": "kplr009832227-2009259160929_llc.fits",
+    "sha256": "4e5501e608da1e7c917fbc39060bb0a30127bf44c91d603e8af8183a5a1c573e",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": []
+  },
+  {
+    "split": "evaluation",
+    "target": "Kepler-11",
+    "category": "multi_planet",
+    "mission": "Kepler",
+    "catalog_id": "6541920",
+    "sector_or_quarter": 2,
+    "filename": "kplr006541920-2009259160929_llc.fits",
+    "sha256": "32a13b4b5f71db51af6894db27bee7ed53a0db43f77476c189043e116674a738",
+    "expected": {
+      "rows": 4354,
+      "retained": 4070,
+      "segments": 5
+    },
+    "reference_transits": [
+      {
+        "name": "Kepler-11 b",
+        "period_days": 10.3039,
+        "midpoint_jd": 2455589.7378,
+        "duration_hours": 4.116,
+        "depth_percent": 0.03013
+      },
+      {
+        "name": "Kepler-11 c",
+        "period_days": 13.0241,
+        "midpoint_jd": 2455583.3494,
+        "duration_hours": 4.544,
+        "depth_percent": 0.07508
+      },
+      {
+        "name": "Kepler-11 d",
+        "period_days": 22.6845,
+        "midpoint_jd": 2455594.0069,
+        "duration_hours": 5.586,
+        "depth_percent": 0.0885
+      },
+      {
+        "name": "Kepler-11 e",
+        "period_days": 31.9996,
+        "midpoint_jd": 2455595.0755,
+        "duration_hours": 4.165,
+        "depth_percent": 0.1333
+      },
+      {
+        "name": "Kepler-11 f",
+        "period_days": 46.6888,
+        "midpoint_jd": 2455618.271,
+        "duration_hours": 6.431,
+        "depth_percent": 0.0548
+      },
+      {
+        "name": "Kepler-11 g",
+        "period_days": 118.3807,
+        "midpoint_jd": 2455593.8021,
+        "duration_hours": 9.469,
+        "depth_percent": 0.1006
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "target": "TOI-700",
+    "category": "multi_planet",
+    "mission": "TESS",
+    "catalog_id": "150428135",
+    "sector_or_quarter": 1,
+    "filename": "tess2018206045859-s0001-0000000150428135-0120-s_lc.fits",
+    "sha256": "4b2aa5d5584b4cc3f4e56eb6d39476ceb3d9176921d5074915f6dd70e189487e",
+    "expected": {
+      "rows": 20076,
+      "retained": 18279,
+      "segments": 45
+    },
+    "reference_transits": [
+      {
+        "name": "TOI-700 b",
+        "period_days": 9.97722,
+        "midpoint_jd": 2458880.0994,
+        "duration_hours": 2.13,
+        "depth_percent": 0.04598525
+      },
+      {
+        "name": "TOI-700 c",
+        "period_days": 16.0511039,
+        "midpoint_jd": 2458821.6219,
+        "duration_hours": 1.399,
+        "depth_percent": 0.27685212
+      },
+      {
+        "name": "TOI-700 d",
+        "period_days": 37.423457,
+        "midpoint_jd": 2460763.01612,
+        "duration_hours": 3.3029,
+        "depth_percent": 0.0613
+      },
+      {
+        "name": "TOI-700 e",
+        "period_days": 27.810124,
+        "midpoint_jd": 2460772.46343,
+        "duration_hours": 3.0593,
+        "depth_percent": 0.04068233
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "target": "WASP-18",
+    "category": "hot_jupiter",
+    "mission": "TESS",
+    "catalog_id": "100100827",
+    "sector_or_quarter": 2,
+    "filename": "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+    "sha256": "9e83d10406a7ee0274409cd19f39857abbadfbe907e0a1f033d18c00136b0c7b",
+    "expected": {
+      "rows": 19737,
+      "retained": 18299,
+      "segments": 16
+    },
+    "reference_transits": [
+      {
+        "name": "WASP-18 b",
+        "period_days": 0.94145223,
+        "midpoint_jd": 2456740.8056,
+        "duration_hours": 2.21,
+        "depth_percent": 1.041
+      }
+    ]
+  }
+]
