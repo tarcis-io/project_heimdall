@@ -1,3 +1,5 @@
+"""Interfaces for configured stages and detectors."""
+
 from typing import Protocol
 
 from heimdall.core import AnalysisConfig, TransitCandidate

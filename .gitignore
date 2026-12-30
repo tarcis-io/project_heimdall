@@ -1,10 +1,23 @@
+# Local Python environment and bytecode
 .venv/
 __pycache__/
+*.py[cod]
+
+# Packaging and build output
 *.egg-info/
 build/
 dist/
-.pytest_cache/
-.ruff_cache/
-.coverage
-.mypy_cache/
+
+# Test caches and generated examples
 .hypothesis/
+.pytest_cache/
+
+# Coverage data and reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Static analysis caches
+.mypy_cache/
+.ruff_cache/

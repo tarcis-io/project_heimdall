@@ -1,28 +1,27 @@
-# project_heimdall
+# Project Heimdall
 
-The **Project Heimdall** - distributed exoplanet-hunting engine and API
-for *NASA* *TESS* and *Kepler* light curves.
+Heimdall is a Python framework for analyzing TESS and Kepler light curves.
+The current implementation prepares observations, runs an injected pipeline
+and tracks jobs in memory. Scientific detectors, an HTTP API and distributed
+execution are planned.
 
 ## Development
 
-Use Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
-With Make installed, run `make sync` to set up the environment and `make check`
-to run linting, formatting checks, type checks, and tests. Run them individually with
-`make lint`, `make format-check`, `make typecheck`, or `make test`. Use `make format` to apply formatting.
+Install Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
+With Make installed, run `make sync` and then `make check` from the repository
+root. Running `make` alone also runs all checks.
 
-You can also run the following commands directly from the repository root.
+| Task | Make | Direct uv command |
+| --- | --- | --- |
+| Set up the environment | `make sync` | `uv sync --locked` |
+| Lint | `make lint` | `uv run --locked ruff check .` |
+| Check formatting | `make format-check` | `uv run --locked ruff format --check .` |
+| Check types | `make typecheck` | `uv run --locked mypy` |
+| Run tests with coverage | `make test` | `uv run --locked pytest` |
+| Apply formatting | `make format` | `uv run --locked ruff format .` |
 
-```sh
-uv sync --locked
-uv run --locked mypy
-uv run --locked pytest
-uv run --locked ruff check .
-uv run --locked ruff format --check .
-```
-
-Run `uv run ruff format .` to apply formatting. Use `uv add` for runtime
-dependencies and `uv add --dev` for development tools. Commit changes to
-`pyproject.toml` and `uv.lock` together.
+Use `uv add` for runtime dependencies and `uv add --dev` for development tools.
+Commit changes to `pyproject.toml` and `uv.lock` together.
 
 ## Quality checks
 

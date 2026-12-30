@@ -27,12 +27,15 @@ class Target:
 
 @dataclass(frozen=True, slots=True)
 class LightCurve:
+    """Aligned observations with strictly increasing BJD (TDB) timestamps."""
+
     times: tuple[float, ...]
     fluxes: tuple[float, ...]
     uncertainties: tuple[float, ...] | None = None
     quality: tuple[int, ...] | None = None
 
     def __post_init__(self) -> None:
+        # Distinct input times can coincide at the precision used by the engine.
         object.__setattr__(self, "times", tuple(map(float, self.times)))
         object.__setattr__(self, "fluxes", tuple(map(float, self.fluxes)))
         count = len(self.times)
@@ -73,6 +76,8 @@ class AnalysisRequest:
 
 @dataclass(frozen=True, slots=True)
 class TransitCandidate:
+    """A candidate with period in days and depth expressed as a fraction."""
+
     period_days: float
     epoch_bjd_tdb: float
     fractional_depth: float
@@ -88,6 +93,8 @@ class TransitCandidate:
 
 @dataclass(frozen=True, slots=True)
 class AnalysisResult:
+    """Keep requested settings separate from the effective execution metadata."""
+
     job_id: UUID
     target: Target
     config: AnalysisConfig

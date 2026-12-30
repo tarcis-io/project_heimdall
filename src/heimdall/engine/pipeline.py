@@ -1,3 +1,5 @@
+"""Validate the requested detector before processing observations."""
+
 import platform
 from dataclasses import dataclass
 from importlib.metadata import version
@@ -18,6 +20,8 @@ from .contracts import CurveStage, Detector
 
 @dataclass(frozen=True, slots=True)
 class Pipeline:
+    """Run stages in order and pass the final snapshot to the detector."""
+
     detector: Detector
     stages: tuple[CurveStage, ...] = ()
 
@@ -28,6 +32,7 @@ class Pipeline:
             raise InvalidInput("Detector name or version does not match request")
         if requested.seed is not None and requested.seed != effective.seed:
             raise InvalidInput("Detector seed does not match request")
+        # The detector may supply defaults for parameters the caller omitted.
         if not set(requested.parameters).issubset(effective.parameters):
             raise InvalidInput("Detector parameters do not match request")
 

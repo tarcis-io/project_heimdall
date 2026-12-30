@@ -1,3 +1,4 @@
+# Package metadata and dependencies
 [build-system]
 requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
@@ -12,10 +13,6 @@ dependencies = [
     "numpy>=2.6.0",
 ]
 
-[tool.setuptools.packages.find]
-where = ["src"]
-namespaces = false
-
 [dependency-groups]
 dev = [
     "hypothesis>=6.179.0",
@@ -25,25 +22,17 @@ dev = [
     "ruff>=0.11",
 ]
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-addopts = "--import-mode=importlib --strict-markers --cov --cov-report=term-missing"
-markers = ["slow: long-running tests", "integration: tests crossing package boundaries"]
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
 
-[tool.coverage.run]
-branch = true
-source = ["src/heimdall"]
-
-[tool.coverage.report]
-fail_under = 100
-precision = 2
-
+# Linting, formatting and type checking
 [tool.ruff]
 target-version = "py312"
 line-length = 88
 
 [tool.ruff.lint]
-select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+select = ["B", "E4", "E7", "E9", "F", "I", "UP"]
 
 [tool.ruff.format]
 quote-style = "double"
@@ -52,3 +41,20 @@ quote-style = "double"
 python_version = "3.12"
 files = ["src", "tests"]
 strict = true
+
+# Tests and coverage
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib --strict-markers --cov --cov-report=term-missing"
+markers = [
+    "integration: tests crossing package boundaries",
+    "slow: long-running tests",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["src/heimdall"]
+
+[tool.coverage.report]
+fail_under = 100
+precision = 2

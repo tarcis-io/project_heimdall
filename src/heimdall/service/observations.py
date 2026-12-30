@@ -12,6 +12,7 @@ def prepare_curve(
     uncertainties: Iterable[float] | None = None,
     quality: Iterable[int] | None = None,
 ) -> LightCurve:
+    """Snapshot aligned columns without sorting, normalizing or inferring units."""
     return LightCurve(
         tuple(times),
         tuple(fluxes),

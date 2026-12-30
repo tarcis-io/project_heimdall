@@ -1,3 +1,5 @@
+"""Legal job transitions. Terminal states have no outgoing transitions."""
+
 from __future__ import annotations
 
 from enum import StrEnum

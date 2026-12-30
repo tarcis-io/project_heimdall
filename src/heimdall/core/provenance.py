@@ -31,6 +31,8 @@ class AlgorithmIdentity:
 
 @dataclass(frozen=True, slots=True)
 class AnalysisConfig:
+    """Requested constraints or resolved settings for one pipeline component."""
+
     algorithm: str
     version: str
     seed: int | None = None

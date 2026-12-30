@@ -1,7 +1,8 @@
 # Architecture and data contracts
 
-Heimdall ships as one Python distribution. The service and worker can be
-hosted separately. The current implementation runs synchronously in memory.
+Heimdall ships as one Python distribution. The service prepares requests and
+the worker runs them synchronously in memory. Hosting them in separate
+processes would require a transport adapter.
 
 ## Package boundaries
 
@@ -49,8 +50,9 @@ zeros and lose surrounding whitespace.
 The engine converts a validated LightCurve into a NumericalCurve once at
 pipeline entry. All present columns are contiguous one-dimensional NumPy arrays
 of equal length. Times, fluxes and uncertainties use float64. Flags use uint64.
-The original tuple snapshot stays on the request. Each numerical column owns
-an immutable bytes buffer through its NumPy base, so writes cannot be enabled.
+The original tuple snapshot stays on the request. Each column uses an
+immutable byte buffer. Reading a column returns a new NumPy view that shares
+those bytes. Changing a view’s shape cannot affect another stage.
 The conversion allocates a temporary array per column. Budget eight bytes per
 sample per retained numerical column in addition to the domain object.
 
@@ -66,10 +68,11 @@ alignment of timestamps, fluxes, uncertainties and flags when changing rows.
 2. Call `service.create_request(target, curve, config, provenance)` once.
    The request config specifies the detector name, version, optional unsigned
    64-bit seed and any required parameters. Parameters are sorted string
-   key/value pairs with unique, nonblank keys. Names are trimmed and lowercased.
+   key/value pairs with unique, nonblank keys. Parameter keys retain
+   their case after trimming. Algorithm names are trimmed and lowercased.
    Versions are trimmed and compared exactly.
-3. Supply an engine.Detector and optional ordered engine.CurveStage objects
-   to engine.Pipeline. Each component exposes its resolved AnalysisConfig as
+3. Supply an `engine.Detector` and optional ordered `engine.CurveStage` objects
+   to `engine.Pipeline`. Each component exposes its resolved `AnalysisConfig` as
    `config`. Its `config.identity` contains the algorithm name and version.
    Bind defaults and any random seed before execution. The pipeline rejects
    mismatched detector identity, explicit seed or parameter values before
@@ -99,9 +102,9 @@ settings for these replay tests.
 | Succeeded, failed, cancelled | None |
 
 Job is synchronous and single-owner. Cancellation is allowed only while
-pending, including between attempts. Calling cancel during a run raises
-InvalidTransition. Status and attempt count are read-only. A run increments
-the count only after entering running. On RetryableError, retry the same job
+pending, including between attempts. Calling `cancel()` during a run raises
+`InvalidTransition` without interrupting the active computation. Status and attempt count are read-only. A run increments
+the count only after entering running. On `RetryableError`, retry the same job
 only if it returned to pending. The default limit is three total attempts,
 configurable with `Job(request, max_attempts=...)`. Exhaustion or any other
 ordinary execution exception marks the job failed. The original exception
@@ -122,7 +125,7 @@ logging.basicConfig()
 Settings.from_env(os.environ).configure_logging()
 ```
 
-HEIMDALL_LOG_LEVEL accepts DEBUG, INFO (default), WARNING, ERROR and CRITICAL.
+`HEIMDALL_LOG_LEVEL` accepts DEBUG, INFO (default), WARNING, ERROR and CRITICAL.
 Settings changes the heimdall logger level only when explicitly applied.
-Service and worker records carry a job_id field for correlation. Configure
+Service and worker records carry a `job_id` field for correlation. Configure
 the host formatter to include it. Keep raw observation arrays out of logs.

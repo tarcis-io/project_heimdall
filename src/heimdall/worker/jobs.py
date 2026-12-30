@@ -1,3 +1,5 @@
+"""Run one attempt at a time and preserve the original failure for the caller."""
+
 import logging
 
 from heimdall.core import (
@@ -46,9 +48,11 @@ class Job:
         )
 
     def cancel(self) -> None:
+        """Cancel a pending job, including one waiting for another attempt."""
         self._transition(JobStatus.CANCELLED)
 
     def run(self, pipeline: Pipeline) -> AnalysisResult:
+        """Run one attempt. Retry only if the job returns to pending."""
         self._transition(JobStatus.RUNNING)
         try:
             result = pipeline.run(self.request)
