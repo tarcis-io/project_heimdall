@@ -1,0 +1,16 @@
+{
+    "[markdown]":{
+        "editor.wordWrap": "off"
+    },
+    "breadcrumbs.enabled": false,
+    "editor.codeLens": false,
+    "editor.colorDecorators": false,
+    "editor.folding": false,
+    "editor.inlayHints.enabled": "off",
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "explorer.compactFolders": false,
+    "files.insertFinalNewline": true,
+    "files.trimTrailingWhitespace": true,
+    "workbench.tree.indent": 12
+}

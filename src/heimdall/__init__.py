@@ -1,0 +1,1 @@
+"""Heimdall light-curve analysis."""
