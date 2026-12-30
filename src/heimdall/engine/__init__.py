@@ -1,9 +1,5 @@
-"""Light-curve computations independent of transport and scheduling."""
+from .arrays import NumericalCurve
+from .contracts import CurveStage, Detector
+from .pipeline import Pipeline
 
-from statistics import fmean
-
-from heimdall.core import LightCurve
-
-
-def mean_flux(curve: LightCurve) -> float:
-    return fmean(curve.fluxes)
+__all__ = ["CurveStage", "Detector", "NumericalCurve", "Pipeline"]

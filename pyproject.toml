@@ -8,17 +8,35 @@ version = "0.1.0"
 description = "Distributed analysis of TESS and Kepler light curves"
 readme = "README.md"
 requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.6.0",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 namespaces = false
 
 [dependency-groups]
-dev = ["pytest>=8.3", "ruff>=0.11"]
+dev = [
+    "hypothesis>=6.179.0",
+    "mypy>=2.5.0",
+    "pytest>=8.3",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.11",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "--import-mode=importlib"
+addopts = "--import-mode=importlib --strict-markers --cov --cov-report=term-missing"
+markers = ["slow: long-running tests", "integration: tests crossing package boundaries"]
+
+[tool.coverage.run]
+branch = true
+source = ["src/heimdall"]
+
+[tool.coverage.report]
+fail_under = 100
+precision = 2
 
 [tool.ruff]
 target-version = "py312"
@@ -29,3 +47,8 @@ select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
 
 [tool.ruff.format]
 quote-style = "double"
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src", "tests"]
+strict = true

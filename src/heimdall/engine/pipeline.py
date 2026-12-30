@@ -1,0 +1,54 @@
+import platform
+from dataclasses import dataclass
+from importlib.metadata import version
+
+import numpy as np
+
+from heimdall.core import (
+    AnalysisRequest,
+    AnalysisResult,
+    ExecutionMetadata,
+    InvalidInput,
+    PipelineConfig,
+)
+
+from .arrays import NumericalCurve
+from .contracts import CurveStage, Detector
+
+
+@dataclass(frozen=True, slots=True)
+class Pipeline:
+    detector: Detector
+    stages: tuple[CurveStage, ...] = ()
+
+    def run(self, request: AnalysisRequest) -> AnalysisResult:
+        requested = request.config
+        effective = self.detector.config
+        if requested.identity != effective.identity:
+            raise InvalidInput("Detector name or version does not match request")
+        if requested.seed is not None and requested.seed != effective.seed:
+            raise InvalidInput("Detector seed does not match request")
+        if not set(requested.parameters).issubset(effective.parameters):
+            raise InvalidInput("Detector parameters do not match request")
+
+        pipeline = PipelineConfig(
+            effective, tuple(stage.config for stage in self.stages)
+        )
+        execution = ExecutionMetadata(
+            pipeline,
+            version("project-heimdall"),
+            platform.python_version(),
+            np.__version__,
+        )
+        curve = NumericalCurve(request.curve)
+        for stage in self.stages:
+            curve = stage(curve)
+        candidates = self.detector.detect(curve)
+        return AnalysisResult(
+            job_id=request.job_id,
+            target=request.target,
+            config=requested,
+            provenance=request.provenance,
+            candidates=candidates,
+            execution=execution,
+        )

@@ -1,13 +1,40 @@
-"""Shared data types for light-curve analysis."""
+"""Public domain types and interfaces."""
 
-from dataclasses import dataclass
+from .exceptions import HeimdallError, InvalidInput, InvalidTransition, RetryableError
+from .jobs import JobStatus
+from .models import (
+    AnalysisRequest,
+    AnalysisResult,
+    LightCurve,
+    Mission,
+    Target,
+    TransitCandidate,
+)
+from .provenance import (
+    AlgorithmIdentity,
+    AnalysisConfig,
+    DataProvenance,
+    ExecutionMetadata,
+    PipelineConfig,
+)
+from .settings import Settings
 
-
-@dataclass(frozen=True, slots=True)
-class LightCurve:
-    times: tuple[float, ...]
-    fluxes: tuple[float, ...]
-
-    def __post_init__(self) -> None:
-        if not self.times or len(self.times) != len(self.fluxes):
-            raise ValueError("Expected one flux per timestamp and at least one sample")
+__all__ = [
+    "AnalysisConfig",
+    "AnalysisRequest",
+    "AnalysisResult",
+    "AlgorithmIdentity",
+    "DataProvenance",
+    "ExecutionMetadata",
+    "PipelineConfig",
+    "HeimdallError",
+    "InvalidInput",
+    "InvalidTransition",
+    "JobStatus",
+    "LightCurve",
+    "Mission",
+    "RetryableError",
+    "Settings",
+    "Target",
+    "TransitCandidate",
+]

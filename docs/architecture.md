@@ -1,0 +1,128 @@
+# Architecture and data contracts
+
+Heimdall ships as one Python distribution. The service and worker can be
+hosted separately. The current implementation runs synchronously in memory.
+
+## Package boundaries
+
+| Package | Responsibility | Allowed sibling imports |
+| --- | --- | --- |
+| core | Immutable domain objects, provenance, settings and errors | None |
+| engine | Compose stages and call a detector | core |
+| service | Prepare inputs and assign request IDs | core, optionally engine |
+| worker | Execute a pipeline and track job state | core, engine |
+
+Import sibling symbols from the package's public exports, for example
+`from heimdall.core import Target`. Use relative imports for local implementation
+details. Keep the root initializer free of package imports. The architecture
+suite checks static imports, including relative and nested imports, for cycles
+and boundary violations. It cannot inspect dynamic imports or attribute access.
+
+Core uses only the standard library. The engine uses NumPy for storage.
+The import rules also allow SciPy and Astropy for future algorithms.
+Keep HTTP, queues and persistence in service or worker adapters.
+
+## Observation conventions
+
+These are the project's internal conventions. Future ingestion adapters own
+conversion from mission-specific formats and must validate the source metadata.
+
+| Field | Convention |
+| --- | --- |
+| Target | Pair a mission with a nonblank catalog ID string. Use TIC for TESS and KIC for Kepler. |
+| Times and candidate epoch | Full BJD in days on the TDB time scale. Restore any source offset before submission. |
+| Flux | Dimensionless relative flux with a baseline of one. |
+| Uncertainties | Optional finite, strictly positive per-sample standard errors in the same units as flux. |
+| Quality | Optional unsigned 64-bit integer masks. Preserve flags for later interpretation. |
+| Candidate period and depth | Finite positive period in days and fractional depth in (0, 1]. |
+
+Use `service.prepare_curve(times, fluxes, uncertainties=..., quality=...)` to
+snapshot iterables into aligned tuples. Times must be strictly increasing
+after conversion to double precision. Omit missing rows, retain time gaps,
+and pass None for unavailable optional columns. Resolve duplicate timestamps
+upstream. Flux and timestamps must be finite. No sorting, normalization,
+interpolation or unit inference happens here. Catalog IDs retain leading
+zeros and lose surrounding whitespace.
+
+## Numerical storage
+
+The engine converts a validated LightCurve into a NumericalCurve once at
+pipeline entry. All present columns are contiguous one-dimensional NumPy arrays
+of equal length. Times, fluxes and uncertainties use float64. Flags use uint64.
+The original tuple snapshot stays on the request. Each numerical column owns
+an immutable bytes buffer through its NumPy base, so writes cannot be enabled.
+The conversion allocates a temporary array per column. Budget eight bytes per
+sample per retained numerical column in addition to the domain object.
+
+Stages may return the same snapshot or construct a new one from a validated
+LightCurve. Use private working copies for mutable operations. Preserve
+alignment of timestamps, fluxes, uncertainties and flags when changing rows.
+
+## Submission and reproducibility
+
+1. Identify the exact input product with `DataProvenance(source, revision)`.
+   The caller supplies a stable source identifier and immutable revision.
+   Heimdall does not retrieve or verify the upstream product.
+2. Call `service.create_request(target, curve, config, provenance)` once.
+   The request config specifies the detector name, version, optional unsigned
+   64-bit seed and any required parameters. Parameters are sorted string
+   key/value pairs with unique, nonblank keys. Names are trimmed and lowercased.
+   Versions are trimmed and compared exactly.
+3. Supply an engine.Detector and optional ordered engine.CurveStage objects
+   to engine.Pipeline. Each component exposes its resolved AnalysisConfig as
+   `config`. Its `config.identity` contains the algorithm name and version.
+   Bind defaults and any random seed before execution. The pipeline rejects
+   mismatched detector identity, explicit seed or parameter values before
+   running stages. Components must keep their configuration stable during a run.
+4. Call `worker.Job(request).run(pipeline)`. Each stage takes and returns a
+   NumericalCurve. The detector implements `detect(curve)` and returns a tuple
+   of TransitCandidate objects. An empty tuple is successful.
+5. Inspect `result.config` for the request and `result.execution.pipeline`
+   for the effective detector and ordered stage configurations, including
+   defaults. The result preserves the target, job ID and data provenance.
+   Execution metadata records Heimdall, Python and NumPy versions. Component
+   identities are self-reported. Keep the corresponding source revision and
+   lockfile with experiments for replay.
+
+The detector and stage protocols live in engine so core stays independent of
+NumPy. The fixtures in `tests/conftest.py` exercise both empty and populated
+results. Parameterize the detector fixture with new implementations and supply
+a matching analysis fixture to reuse `tests/contracts`. Use deterministic
+settings for these replay tests.
+
+## Job lifecycle
+
+| Current state | Permitted next states |
+| --- | --- |
+| Pending | Running, cancelled |
+| Running | Succeeded, failed, pending on a retryable error with attempts left |
+| Succeeded, failed, cancelled | None |
+
+Job is synchronous and single-owner. Cancellation is allowed only while
+pending, including between attempts. Calling cancel during a run raises
+InvalidTransition. Status and attempt count are read-only. A run increments
+the count only after entering running. On RetryableError, retry the same job
+only if it returned to pending. The default limit is three total attempts,
+configurable with `Job(request, max_attempts=...)`. Exhaustion or any other
+ordinary execution exception marks the job failed. The original exception
+propagates. There is no automatic retry scheduling or durable state.
+
+## Configuration and logs
+
+Configure each hosting process once at startup. For example, a command-line
+host can use the following setup.
+
+```python
+import logging
+import os
+
+from heimdall.core import Settings
+
+logging.basicConfig()
+Settings.from_env(os.environ).configure_logging()
+```
+
+HEIMDALL_LOG_LEVEL accepts DEBUG, INFO (default), WARNING, ERROR and CRITICAL.
+Settings changes the heimdall logger level only when explicitly applied.
+Service and worker records carry a job_id field for correlation. Configure
+the host formatter to include it. Keep raw observation arrays out of logs.
