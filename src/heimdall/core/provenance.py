@@ -60,6 +60,7 @@ class AnalysisConfig:
 class PipelineConfig:
     detector: AnalysisConfig
     stages: tuple[AnalysisConfig, ...]
+    normalization: AnalysisConfig | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -68,3 +69,4 @@ class ExecutionMetadata:
     heimdall_version: str
     python_version: str
     numpy_version: str
+    sources: tuple[DataProvenance, ...] = ()

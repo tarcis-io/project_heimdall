@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "split": "development",
+  "representation": "original",
+  "fixtures": [
+    {
+      "target": "16 Cyg A",
+      "mission": "Kepler",
+      "catalog_id": "12069424",
+      "sector_or_quarter": 2,
+      "data_release": 25,
+      "pipeline_version": "svn+ssh://murzim/repo/soc/tags/release/9.3.22 r60269",
+      "cadence_seconds": 1765.462885941888,
+      "exposure_seconds": 1625.3467827620793,
+      "rows": 4354,
+      "path": "kepler/kplr012069424-2009259160929_llc.fits",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0120/012069424/kplr012069424-2009259160929_llc.fits",
+      "sha256": "ffbda879c946dcf79a4c890cc33291b5a3fc906f35bb2d1bc4c9f981aa29fb20",
+      "reference": "expected/012069424.json"
+    },
+    {
+      "target": "HAT-P-7",
+      "mission": "Kepler",
+      "catalog_id": "10666592",
+      "sector_or_quarter": 2,
+      "data_release": 25,
+      "pipeline_version": "svn+ssh://murzim/repo/soc/tags/release/9.3.22 r60269",
+      "cadence_seconds": 1765.462885941888,
+      "exposure_seconds": 1625.3467827620793,
+      "rows": 4354,
+      "path": "kepler/kplr010666592-2009259160929_llc.fits",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
+      "sha256": "2a10ce0fa87e8a757e6d66a740669bcf94a704eecf0646bbf898ad91b402fc08",
+      "reference": "expected/010666592.json"
+    },
+    {
+      "target": "Kepler-10",
+      "mission": "Kepler",
+      "catalog_id": "11904151",
+      "sector_or_quarter": 2,
+      "data_release": 25,
+      "pipeline_version": "svn+ssh://murzim/repo/soc/tags/release/9.3.22 r60269",
+      "cadence_seconds": 1765.462885941888,
+      "exposure_seconds": 1625.3467827620793,
+      "rows": 4354,
+      "path": "kepler/kplr011904151-2009259160929_llc.fits",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0119/011904151/kplr011904151-2009259160929_llc.fits",
+      "sha256": "1c944c1735a13739a7e3098bbd02ce021e6c3a529257f6c0c79252208a865ea1",
+      "reference": "expected/011904151.json"
+    },
+    {
+      "target": "Kepler-17",
+      "mission": "Kepler",
+      "catalog_id": "10619192",
+      "sector_or_quarter": 2,
+      "data_release": 25,
+      "pipeline_version": "svn+ssh://murzim/repo/soc/tags/release/9.3.22 r60269",
+      "cadence_seconds": 1765.462885941888,
+      "exposure_seconds": 1625.3467827620793,
+      "rows": 4354,
+      "path": "kepler/kplr010619192-2009259160929_llc.fits",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010619192/kplr010619192-2009259160929_llc.fits",
+      "sha256": "7fca542c8432a9c2bda4b4647f7d73f6e64e496267d2185915da4f56266205fe",
+      "reference": "expected/010619192.json"
+    },
+    {
+      "target": "pi Men",
+      "mission": "TESS",
+      "catalog_id": "261136679",
+      "sector_or_quarter": 1,
+      "data_release": 42,
+      "pipeline_version": "spoc-5.0.10-20200904",
+      "cadence_seconds": 120.0,
+      "exposure_seconds": 95.04,
+      "rows": 20076,
+      "path": "tess/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+      "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/6113/6679/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+      "sha256": "1eecffff3afa7e8c4ad763b6907e62447bacf339968292d86be45acd9bf1d609",
+      "reference": "expected/261136679.json"
+    }
+  ]
+}

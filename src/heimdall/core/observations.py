@@ -4,8 +4,23 @@ from dataclasses import dataclass
 from enum import StrEnum
 
 from .exceptions import InvalidInput
-from .models import Target
 from .provenance import DataProvenance
+
+
+class Mission(StrEnum):
+    TESS = "TESS"
+    KEPLER = "Kepler"
+
+
+@dataclass(frozen=True, slots=True)
+class Target:
+    mission: Mission
+    catalog_id: str
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "catalog_id", self.catalog_id.strip())
+        if not self.catalog_id:
+            raise InvalidInput("Missing catalog identifier")
 
 
 class FluxColumn(StrEnum):

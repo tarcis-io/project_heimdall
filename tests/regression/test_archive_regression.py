@@ -1,0 +1,321 @@
+"""Offline regression checks against complete, unmodified MAST products."""
+
+import json
+import struct
+from dataclasses import dataclass
+from hashlib import sha256
+from pathlib import Path
+from unittest.mock import Mock
+
+import numpy as np
+import pytest
+
+from heimdall.core import (
+    AlgorithmIdentity,
+    AnalysisConfig,
+    FluxColumn,
+    Mission,
+    QualityReport,
+    Rejection,
+    SegmentPolicy,
+    SegmentWarning,
+    Target,
+)
+from heimdall.engine import NumericalCurve, Pipeline, normalize, preprocess
+from heimdall.service import create_request
+from heimdall.worker import Job, read_fits
+
+ROOT = Path(__file__).resolve().parents[1] / "fixtures"
+MANIFEST = json.loads((ROOT / "manifest.json").read_text())
+# One full BJD double has about 40 microseconds between adjacent values.
+TIME_ABS_DAYS = 50e-6 / 86400
+INTERVAL_ABS_DAYS = 2 * TIME_ABS_DAYS
+SECONDS_ABS = 1e-4
+# Binary table v1. Read all six columns without Astropy or the application.
+RECORD = struct.Struct(">d8x2f8x2fi56x")
+
+
+@dataclass(frozen=True)
+class Product:
+    target: str
+    mission: str
+    catalog_id: str
+    sector_or_quarter: int
+    data_release: int
+    pipeline_version: str
+    cadence_seconds: float
+    exposure_seconds: float
+    rows: int
+    path: str
+    source: str
+    sha256: str
+    reference: str
+
+
+@dataclass(frozen=True)
+class Reference:
+    mask: int
+    retained: int
+    rejected_ranges: list[tuple[int, int, str]]
+    segment_lengths: list[int]
+    segment_medians: list[float]
+    segment_durations_seconds: list[float]
+    gaps_days: list[float]
+    median_cadence_seconds: float
+    baseline_days: float
+    coverage_days: float
+
+
+PRODUCTS = [Product(**entry) for entry in MANIFEST["fixtures"]]
+
+
+def test_fixture_provenance() -> None:
+    assert MANIFEST["version"] == 1
+    assert MANIFEST["split"] == "development"
+    benchmark = ROOT.parents[1] / "benchmarks/v1/products.json"
+    development = {
+        row["filename"]: row
+        for row in json.loads(benchmark.read_text())
+        if row["split"] == "development"
+    }
+    assert {product.mission for product in PRODUCTS} == {"TESS", "Kepler"}
+    assert len({product.catalog_id for product in PRODUCTS}) == len(PRODUCTS)
+    for product in PRODUCTS:
+        name = Path(product.path).name
+        original = development[name]
+        assert product.sha256 == original["sha256"]
+        assert product.target == original["target"]
+        assert product.source.endswith("/" + name)
+        assert sha256((ROOT / product.path).read_bytes()).hexdigest() == product.sha256
+
+
+@pytest.fixture(scope="module", params=PRODUCTS, ids=[p.target for p in PRODUCTS])
+def product(request: pytest.FixtureRequest) -> Product:
+    assert isinstance(request.param, Product)
+    return request.param
+
+
+@pytest.fixture(scope="module", params=list(FluxColumn))
+def column(request: pytest.FixtureRequest) -> FluxColumn:
+    return FluxColumn(request.param)
+
+
+@pytest.fixture(scope="module")
+def report(product: Product, column: FluxColumn) -> QualityReport:
+    return preprocess(read_fits(ROOT / product.path, flux=column))
+
+
+@pytest.fixture(scope="module")
+def expected(product: Product, column: FluxColumn) -> Reference:
+    data = json.loads((ROOT / product.reference).read_text())
+    return Reference(**data[column.name.lower()])
+
+
+def test_real_ingestion(
+    product: Product, report: QualityReport, column: FluxColumn
+) -> None:
+    raw = report.observation
+    path = ROOT / product.path
+    assert raw.flux_column == column
+    assert raw.target == Target(Mission(product.mission), product.catalog_id)
+    assert raw.sector_or_quarter == product.sector_or_quarter
+    assert raw.pipeline_version == product.pipeline_version
+    assert raw.data_release == product.data_release
+    assert raw.provenance.source == path.name
+    assert raw.provenance.revision == product.sha256
+    assert raw.cadence_seconds == pytest.approx(
+        product.cadence_seconds, abs=SECONDS_ABS, rel=0
+    )
+    assert raw.exposure_seconds == pytest.approx(
+        product.exposure_seconds, abs=SECONDS_ABS, rel=0
+    )
+    assert len(raw.rows) == product.rows
+
+    data = path.read_bytes()[20160 : 20160 + product.rows * RECORD.size]
+    time, sap, sap_err, pdc, pdc_err, quality = zip(
+        *RECORD.iter_unpack(data), strict=True
+    )
+    flux, errors = (sap, sap_err) if column == FluxColumn.SAP else (pdc, pdc_err)
+    offset = 2457000 if product.mission == "TESS" else 2454833
+    np.testing.assert_allclose(
+        [r.time_bjd_tdb for r in raw.rows],
+        np.array(time) + offset,
+        atol=TIME_ABS_DAYS,
+        rtol=0,
+        equal_nan=True,
+    )
+    np.testing.assert_array_equal([r.quality for r in raw.rows], quality)
+    # Binary32 measurements widen losslessly to Python floats.
+    np.testing.assert_array_equal([r.flux for r in raw.rows], flux)
+    np.testing.assert_array_equal([r.error for r in raw.rows], errors)
+
+
+def test_real_selection(
+    product: Product, report: QualityReport, expected: Reference
+) -> None:
+    reasons: list[Rejection | None] = [None] * product.rows
+    for start, stop, reason in expected.rejected_ranges:
+        reasons[start:stop] = [Rejection(reason)] * (stop - start)
+    assert report.quality_mask == expected.mask
+    assert report.rejections == tuple(reasons)
+    assert report.retained == expected.retained
+    assert report.exposure_days == pytest.approx(
+        expected.retained * product.exposure_seconds / 86400,
+        abs=INTERVAL_ABS_DAYS,
+        rel=0,
+    )
+    assert report.retained + sum(report.rejected_by_reason.values()) == product.rows
+    assert report.rejected_by_reason == {r: reasons.count(r) for r in Rejection}
+
+
+def test_real_segments(report: QualityReport, expected: Reference) -> None:
+    # Retained rows are strictly chronological in the v1 files. Together with
+    # the frozen rejection ranges, each length specifies exact membership.
+    assert [len(s.indices) for s in report.segments] == expected.segment_lengths
+    rejected = {
+        i for start, stop, _ in expected.rejected_ranges for i in range(start, stop)
+    }
+    assert [i for s in report.segments for i in s.indices] == [
+        i for i in range(len(report.observation.rows)) if i not in rejected
+    ]
+    assert report.gap_factor == 5.0
+    assert report.gaps_days == pytest.approx(
+        expected.gaps_days, abs=INTERVAL_ABS_DAYS, rel=0
+    )
+    assert report.baseline_days == pytest.approx(
+        expected.baseline_days, abs=INTERVAL_ABS_DAYS, rel=0
+    )
+    assert report.coverage_days == pytest.approx(
+        expected.coverage_days, abs=INTERVAL_ABS_DAYS, rel=0
+    )
+    assert report.median_cadence_seconds == pytest.approx(
+        expected.median_cadence_seconds, abs=SECONDS_ABS, rel=0
+    )
+
+
+def test_real_replay(product: Product, report: QualityReport) -> None:
+    raw = report.observation
+    before = raw.rows
+    preprocess(raw, quality_mask=0)
+    assert preprocess(raw) == report
+    assert raw.rows is before
+    assert sha256((ROOT / product.path).read_bytes()).hexdigest() == product.sha256
+
+
+def test_real_normalization(
+    product: Product, column: FluxColumn, report: QualityReport, expected: Reference
+) -> None:
+    """Cross-check every scaled sample using frozen medians and raw archive bytes."""
+    result = normalize(report)
+    curve = result.curve
+    data = (ROOT / product.path).read_bytes()[
+        20160 : 20160 + product.rows * RECORD.size
+    ]
+    records = np.array(list(RECORD.iter_unpack(data)), dtype=np.float64)
+    keep = np.ones(product.rows, dtype=bool)
+    for start, stop, _ in expected.rejected_ranges:
+        keep[start:stop] = False
+    indices = np.flatnonzero(keep)
+    selected = records[keep]
+    flux_index = 1 if column == FluxColumn.SAP else 3
+    scales = np.repeat(expected.segment_medians, expected.segment_lengths)
+    np.testing.assert_array_equal(curve.quality, selected[:, 5])
+    np.testing.assert_array_equal(
+        curve.times,
+        selected[:, 0] + (2457000 if product.mission == "TESS" else 2454833),
+    )
+    assert curve.uncertainties is not None
+    np.testing.assert_allclose(
+        curve.fluxes, selected[:, flux_index] / scales, rtol=1e-14, atol=0
+    )
+    np.testing.assert_allclose(
+        curve.uncertainties, selected[:, flux_index + 1] / scales, rtol=1e-14, atol=0
+    )
+    offset = 0
+    for segment, length, scale in zip(
+        result.segments, expected.segment_lengths, expected.segment_medians, strict=True
+    ):
+        assert segment.report is report
+        assert (segment.start, segment.stop) == (offset, offset + length)
+        assert segment.median_flux == scale
+        assert segment.source.indices == tuple(indices[offset : offset + length])
+        assert np.median(curve.fluxes[segment.start : segment.stop]) == pytest.approx(
+            1.0, rel=1e-14, abs=0
+        )
+        offset += length
+    assert offset == expected.retained
+    assert result == normalize(report)
+
+
+def test_real_segment_pipeline(report: QualityReport, expected: Reference) -> None:
+    """Carry both missions' row mappings through two replacement stages."""
+    raw = report.observation
+    normalized = normalize(report)
+    config = AnalysisConfig("fixture", "1")
+    request = create_request(raw.target, normalized.curve, config, raw.provenance)
+
+    def snapshot(curve: NumericalCurve) -> NumericalCurve:
+        assert curve.normalization is normalized.metadata
+        assert curve.segments is normalized.segments
+        return curve.with_fluxes(tuple(map(float, curve.fluxes)))
+
+    stage = Mock(config=AnalysisConfig("snapshot", "1"), side_effect=snapshot)
+    detector = Mock(config=config)
+    detector.detect.return_value = ()
+    result = Job(request).run(Pipeline(detector, (stage, stage)))
+    assert stage.call_count == 2
+    received = detector.detect.call_args.args[0]
+    assert received.normalization is normalized.metadata
+    assert result.execution.sources == (raw.provenance,)
+    assert result.execution.pipeline.normalization == normalized.metadata.config
+    assert normalized.metadata.config.identity == AlgorithmIdentity(
+        "segment-median", "1.0.0"
+    )
+    np.testing.assert_array_equal(received.quality, normalized.curve.quality)
+    np.testing.assert_array_equal(
+        received.uncertainties, normalized.curve.uncertainties
+    )
+    np.testing.assert_array_equal(received.fluxes, normalized.curve.fluxes)
+
+    for segment, count, duration in zip(
+        normalized.segments,
+        expected.segment_lengths,
+        expected.segment_durations_seconds,
+        strict=True,
+    ):
+        assert segment.sample_count == count
+        assert segment.duration_seconds == pytest.approx(
+            duration, abs=SECONDS_ABS, rel=0
+        )
+        assert segment.warnings == (
+            (SegmentWarning.INSUFFICIENT_SAMPLES,) if count < 3 else ()
+        )
+
+
+def test_real_short_segments_are_advisory(
+    report: QualityReport, expected: Reference
+) -> None:
+    default = normalize(report)
+    flagged = normalize(
+        report, policy=SegmentPolicy(min_samples=6, min_duration_seconds=3600)
+    )
+    assert flagged.curve.fluxes == default.curve.fluxes
+    assert flagged.curve.times == default.curve.times
+    assert flagged.curve.uncertainties == default.curve.uncertainties
+    assert flagged.curve.quality == default.curve.quality
+    for segment, count, duration in zip(
+        flagged.segments,
+        expected.segment_lengths,
+        expected.segment_durations_seconds,
+        strict=True,
+    ):
+        assert (SegmentWarning.INSUFFICIENT_SAMPLES in segment.warnings) == (count < 6)
+        assert (SegmentWarning.INSUFFICIENT_DURATION in segment.warnings) == (
+            duration < 3600
+        )
+        if count == 1:
+            assert flagged.curve.fluxes[segment.start] == 1.0
+            assert (
+                segment.median_flux
+                == report.observation.rows[segment.source.indices[0]].flux
+            )

@@ -1,0 +1,87 @@
+"""Print independent v1 reference measurements for manual review, never during CI."""
+
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+# Verified LIGHTCURVE binary table layout for the five pinned products only.
+# Seven 2880-byte header blocks precede the 100-byte, big-endian records.
+LAYOUT = np.dtype(
+    {
+        "names": ["time", "sap", "sap_err", "pdcsap", "pdcsap_err", "quality"],
+        "formats": [">f8", ">f4", ">f4", ">f4", ">f4", ">i4"],
+        "offsets": [0, 16, 20, 32, 36, 40],
+        "itemsize": 100,
+    }
+)
+
+
+def measure(path: Path, count: int, column: str) -> dict[str, object]:
+    table = np.fromfile(path, dtype=LAYOUT, count=count, offset=20160)
+    if path.parent.name == "tess":
+        epoch, cadence = 2457000, 120 / 86400
+        bits = (0, 1, 2, 3, 4, 5, 7, 9, 14)
+    else:
+        epoch, cadence = 2454833, 0.02043359821692
+        bits = (0, 1, 2, 3, 5, 8, 14, 16, 20)
+    mask = sum(1 << bit for bit in bits)
+    time = table["time"] + epoch
+    error = table[column + "_err"]
+    flags = table["quality"]
+    labels = np.select(
+        [
+            ~np.isfinite(time),
+            ~np.isfinite(table[column]),
+            ~np.isfinite(error) | (error <= 0),
+            (flags < 0) | ((flags & mask) != 0),
+        ],
+        ["invalid_time", "invalid_flux", "invalid_error", "quality"],
+        default="",
+    )
+    kept = np.flatnonzero(labels == "")
+    times = time[kept]
+    # These specific archive files are already ordered and contain no ties.
+    delta = np.diff(times)
+    assert np.all(delta > 0)
+    breaks = np.flatnonzero(delta > 5 * cadence)
+    edges = np.r_[0, np.flatnonzero(labels[1:] != labels[:-1]) + 1, count]
+    return {
+        "mask": mask,
+        "retained": len(kept),
+        "rejected_ranges": [
+            [int(start), int(stop), str(labels[start])]
+            for start, stop in zip(edges[:-1], edges[1:], strict=True)
+            if labels[start]
+        ],
+        "segment_medians": [
+            float(np.median(group))
+            for group in np.split(table[column][kept].astype(np.float64), breaks + 1)
+        ],
+        "segment_durations_seconds": [
+            float(np.ptp(group) * 86400) for group in np.split(times, breaks + 1)
+        ],
+        "segment_lengths": np.diff(np.r_[0, breaks + 1, len(kept)]).tolist(),
+        "gaps_days": delta[breaks].tolist(),
+        "median_cadence_seconds": float(np.median(delta) * 86400),
+        "baseline_days": float(np.ptp(times)),
+        "coverage_days": float(
+            len(times) * cadence - np.maximum(cadence - delta, 0).sum()
+        ),
+    }
+
+
+if __name__ == "__main__":
+    root = Path(__file__).parent
+    manifest = json.loads((root / "manifest.json").read_text())
+    for item in manifest["fixtures"]:
+        if item["catalog_id"] == sys.argv[1]:
+            result = {
+                col: measure(root / item["path"], item["rows"], col)
+                for col in ("pdcsap", "sap")
+            }
+            print(json.dumps(result, indent=2))
+            break
+    else:
+        raise SystemExit("Unknown fixture ID")

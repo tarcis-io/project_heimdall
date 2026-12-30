@@ -36,18 +36,24 @@ class Pipeline:
         if not set(requested.parameters).issubset(effective.parameters):
             raise InvalidInput("Detector parameters do not match request")
 
+        metadata = request.curve.normalization
         pipeline = PipelineConfig(
-            effective, tuple(stage.config for stage in self.stages)
+            effective,
+            tuple(stage.config for stage in self.stages),
+            normalization=metadata.config if metadata else None,
         )
         execution = ExecutionMetadata(
             pipeline,
             version("project-heimdall"),
             platform.python_version(),
             np.__version__,
+            sources=metadata.sources if metadata else (request.provenance,),
         )
         curve = NumericalCurve(request.curve)
         for stage in self.stages:
             curve = stage(curve)
+            if curve.normalization != metadata:
+                raise InvalidInput("Pipeline stage changed normalization metadata")
         candidates = self.detector.detect(curve)
         return AnalysisResult(
             job_id=request.job_id,

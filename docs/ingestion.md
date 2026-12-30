@@ -1,4 +1,4 @@
-# Milestone I — archive ingestion and quality filtering
+# Archive ingestion, quality filtering and normalization
 
 The worker reads one official [TESS SPOC](https://outerspace.stsci.edu/spaces/TESS/pages/16712852/2.1%2BLevels%2Bof%2Bdata%2Bprocessing)
 two-minute sector or [Kepler DR25](https://archive.stsci.edu/kepler/release_notes/release_notes25/KSCI-19065-001DRN25.pdf)
@@ -91,8 +91,77 @@ Use `len(raw.rows)`, `len(report.gaps_days)` and `len(report.segments)` for
 the original size, gap count and segment count. Empty selections have no
 segments. Fewer than two samples produce no median spacing.
 
-**Flux remains in electrons per second.** Keep this report separate from
-the relative-flux `LightCurve` interface until normalization is implemented.
+## Normalization and segmentation
+
+The quality report retains flux in electrons per second. Call `normalize`
+to create a separate dimensionless `LightCurve` and a map back to those data.
+
+```python
+from heimdall.engine import normalize
+
+result = normalize(report)
+for segment in result.segments:
+    window = slice(segment.start, segment.stop)
+    relative_flux = result.curve.fluxes[window]
+    print(segment.median_flux, len(relative_flux))
+    original_rows = segment.report.rows(segment.source)
+```
+
+For each segment defined by `preprocess`, the engine takes the unweighted
+median of the retained fluxes. It divides both flux and its standard error
+by that median. Errors describe the original measurement uncertainty with
+the scale held fixed. They do not include uncertainty in the estimated median.
+The engine preserves individual negative fluxes, timestamps and quality flags.
+It does no clipping, interpolation, detrending or rebinning.
+
+Use `normalize(first_report, second_report)` to combine products for the same
+target and flux column. The engine orders segments chronologically, retaining
+sector and quarter boundaries even for adjacent observations. It never
+recomputes a gap threshold or pools the scales of neighboring segments.
+Each segment's half-open output interval `[start, stop)` corresponds to
+`segment.source.indices` in `segment.report.observation.rows`. The report
+also retains the file provenance and selection policy.
+
+A single retained sample with positive flux is preserved and scales to one.
+Such a sample provides no independent baseline estimate. Inspect segment
+lengths before interpreting normalized values, especially for short segments.
+The engine raises `InvalidInput` for an empty selection, a nonpositive or
+nonfinite median, overlapping time ranges, or incompatible targets or columns.
+Uncertainties may be absent from every retained row. Partial availability
+raises an error because the combined curve requires a fully aligned column.
+
+### Segment diagnostics
+
+Inspect `segment.sample_count`, `segment.duration_seconds`, `segment.median_flux`
+and `segment.warnings`. Duration is the elapsed time between the first and
+last retained cadence centers. A singleton has zero duration. Warnings are
+advisory and never change the selected observations, fluxes or uncertainties.
+
+The default policy flags fewer than three samples because a one- or two-point
+median cannot resist a single extreme value. The duration check is disabled
+by default. The example below illustrates a stricter review policy.
+
+```python
+from heimdall.core import SegmentPolicy
+from heimdall.engine import normalize
+
+policy = SegmentPolicy(min_samples=6, min_duration_seconds=3600)
+result = normalize(report, policy=policy)
+for segment in result.segments:
+    if segment.warnings:
+        print(segment.start, segment.stop, segment.warnings)
+```
+
+Both `insufficient_samples` and `insufficient_duration` may apply. Thresholds
+are inclusive minima. These are configurable review criteria, not calibrated
+limits for transit detection. Even an unflagged segment may be entirely
+in transit. Dividing a flat, fully in-transit segment by its own median yields
+one and loses the depth relative to the missing out-of-transit baseline.
+Use the stored median and original observations for review.
+
+`result.metadata.config` identifies the algorithm as `segment-median` version
+`1.0.0` and records both policy values. The normalized curve carries these
+details through the [numerical pipeline](architecture.md#numerical-storage).
 
 ## Benchmark v1
 
@@ -104,11 +173,17 @@ uv run --locked benchmarks/run.py
 uv run --locked benchmarks/run.py --split evaluation
 ```
 
+The equivalent Make targets are `make benchmark` and `make benchmark-evaluation`.
 The first run downloads pinned products if absent. Later runs reuse
 `benchmarks/cache/`. Use `--cache PATH` to change it. Each line of output is
 a JSON report. The runner checks content hashes, sector or quarter, and
-reference row, retained and segment counts. Those counts are regression
-baselines from the v1 policy, not independent evidence of scientific accuracy.
+reference row, retained and segment counts. It also checks that normalization
+preserves the retained count and produces a unit median for every segment.
+Reports include native segment medians, the count of singletons, normalization
+settings and counts by warning type. The
+reference counts are regression baselines from the v1 policy. The [offline regression suite](../tests/fixtures/README.md)
+independently checks the development products against their binary records and
+frozen row selections without accessing the archive.
 
 [products.json](../benchmarks/v1/products.json) separates targets by star.
 The development set contains 16 Cyg A, HAT-P-7, Kepler-10, Kepler-17 and

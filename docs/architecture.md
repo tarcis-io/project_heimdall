@@ -9,7 +9,7 @@ processes would require a transport adapter.
 | Package | Responsibility | Allowed sibling imports |
 | --- | --- | --- |
 | core | Immutable domain objects, provenance, settings and errors | None |
-| engine | Filter and segment observations, compose stages and call a detector | core |
+| engine | Filter, segment and normalize observations, compose stages and call a detector | core |
 | service | Prepare inputs and assign request IDs | core, optionally engine |
 | worker | Acquire archive products, execute pipelines and track job state | core, engine |
 
@@ -27,8 +27,13 @@ Keep HTTP, queues and persistence in service or worker adapters.
 
 The [archive adapters](ingestion.md) produce `RawObservation` in native flux
 units. `engine.preprocess` returns a `QualityReport` referencing those rows.
-The following conventions apply to the separate, normalized `LightCurve`
-interface. Conversion between these two representations is deferred.
+`engine.normalize(report, ...)` produces a `NormalizedLightCurve`. Its `curve`
+uses the conventions below. Its `segments` retain the input reports, row
+indices and scales for [each segment](ingestion.md#normalization-and-segmentation).
+Pass `result.curve` to `create_request` as usual. It carries the same immutable
+`NormalizationMetadata` as `result.metadata`, including the source reports.
+Requests reject a target that differs from the observations. Plain light
+curves remain supported with `normalization=None`.
 
 | Field | Convention |
 | --- | --- |
@@ -58,9 +63,19 @@ those bytes. Changing a view’s shape cannot affect another stage.
 The conversion allocates a temporary array per column. Budget eight bytes per
 sample per retained numerical column in addition to the domain object.
 
-Stages may return the same snapshot or construct a new one from a validated
-LightCurve. Use private working copies for mutable operations. Preserve
-alignment of timestamps, fluxes, uncertainties and flags when changing rows.
+Stages and detectors can inspect `curve.segments` on the numerical snapshot.
+This tuple is empty for plain input. For normalized inputs, use
+`curve.fluxes[segment.start:segment.stop]` to stay within one baseline.
+The underlying `segment.report.observation` provides the target, product,
+exposure and original quality data. Reports are shared by reference, so
+the raw observations remain in memory during processing.
+
+Return the same snapshot or use `curve.with_fluxes(values)` for aligned flux
+replacement. This checks length and finiteness and shares immutable times,
+uncertainties, flags and metadata. Use it only when uncertainties remain valid.
+The pipeline rejects a stage that changes or drops normalization metadata.
+A reconstructed `LightCurve` with metadata must match the original timestamps
+and flags and cover all retained rows. Perform row selection before normalization.
 
 ## Submission and reproducibility
 
@@ -68,6 +83,9 @@ alignment of timestamps, fluxes, uncertainties and flags when changing rows.
    The caller supplies a stable source identifier and immutable revision.
    Heimdall does not retrieve or verify the upstream product.
 2. Call `service.create_request(target, curve, config, provenance)` once.
+   For multiple products, provide a collection identifier as request provenance.
+   Execution metadata separately records the contributing products in time
+   order, with duplicates removed.
    The request config specifies the detector name, version, optional unsigned
    64-bit seed and any required parameters. Parameters are sorted string
    key/value pairs with unique, nonblank keys. Parameter keys retain
@@ -85,6 +103,10 @@ alignment of timestamps, fluxes, uncertainties and flags when changing rows.
 5. Inspect `result.config` for the request and `result.execution.pipeline`
    for the effective detector and ordered stage configurations, including
    defaults. The result preserves the target, job ID and data provenance.
+   `result.execution.pipeline.normalization` records the baseline algorithm,
+   version and warning thresholds, or None for plain inputs.
+   `result.execution.sources` lists the contributing product revisions or
+   the original request provenance for a plain curve.
    Execution metadata records Heimdall, Python and NumPy versions. Component
    identities are self-reported. Keep the corresponding source revision and
    lockfile with experiments for replay.

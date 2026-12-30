@@ -2,10 +2,12 @@
 
 import argparse
 import json
+from math import isclose
 from pathlib import Path
+from statistics import median
 
-from heimdall.core import Mission, Target
-from heimdall.engine import preprocess
+from heimdall.core import Mission, SegmentWarning, Target
+from heimdall.engine import normalize, preprocess
 from heimdall.worker import Product, fetch_product
 
 ROOT = Path(__file__).parent
@@ -35,11 +37,33 @@ def main() -> None:
             raise ValueError(
                 f"Unexpected observation for {entry['target']}: {observed}"
             )
+        normalized = normalize(report)
+        curve = normalized.curve
+        if len(curve.times) != report.retained or any(
+            not isclose(median(curve.fluxes[s.start : s.stop]), 1.0, rel_tol=1e-14)
+            for s in normalized.segments
+        ):
+            raise ValueError(f"Unexpected normalization for {entry['target']}")
         print(
             json.dumps(
                 dict(
                     target=entry["target"],
                     **observed,
+                    normalization=dict(
+                        algorithm=normalized.metadata.config.algorithm,
+                        version=normalized.metadata.config.version,
+                        parameters=dict(normalized.metadata.config.parameters),
+                    ),
+                    warning_counts={
+                        warning: sum(warning in s.warnings for s in normalized.segments)
+                        for warning in SegmentWarning
+                    },
+                    segment_medians_e_per_s=[
+                        s.median_flux for s in normalized.segments
+                    ],
+                    singleton_segments=sum(
+                        s.stop - s.start == 1 for s in normalized.segments
+                    ),
                     rejected=report.rejected_by_reason,
                     gaps_days=report.gaps_days,
                     baseline_days=report.baseline_days,

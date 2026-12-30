@@ -1,28 +1,13 @@
 """Immutable inputs and outputs. See docs/architecture.md for units."""
 
-from dataclasses import dataclass
-from enum import StrEnum
+from dataclasses import dataclass, field
 from math import isfinite
 from uuid import UUID
 
 from .exceptions import InvalidInput
+from .normalization import NormalizationMetadata, NormalizedSegment
+from .observations import Target
 from .provenance import AnalysisConfig, DataProvenance, ExecutionMetadata
-
-
-class Mission(StrEnum):
-    TESS = "TESS"
-    KEPLER = "Kepler"
-
-
-@dataclass(frozen=True, slots=True)
-class Target:
-    mission: Mission
-    catalog_id: str
-
-    def __post_init__(self) -> None:
-        object.__setattr__(self, "catalog_id", self.catalog_id.strip())
-        if not self.catalog_id:
-            raise InvalidInput("Missing catalog identifier")
 
 
 @dataclass(frozen=True, slots=True)
@@ -33,6 +18,7 @@ class LightCurve:
     fluxes: tuple[float, ...]
     uncertainties: tuple[float, ...] | None = None
     quality: tuple[int, ...] | None = None
+    normalization: NormalizationMetadata | None = field(default=None, repr=False)
 
     def __post_init__(self) -> None:
         # Distinct input times can coincide at the precision used by the engine.
@@ -64,6 +50,26 @@ class LightCurve:
                     "Expected one unsigned 64-bit quality mask per sample"
                 )
 
+        if self.normalization is not None:
+            self.normalization.validate_alignment(self.times, self.quality)
+
+
+@dataclass(frozen=True, slots=True)
+class NormalizedLightCurve:
+    """The relative-flux curve carries its own immutable segment metadata."""
+
+    curve: LightCurve
+    metadata: NormalizationMetadata = field(init=False, repr=False)
+
+    def __post_init__(self) -> None:
+        if self.curve.normalization is None:
+            raise InvalidInput("Missing normalization metadata")
+        object.__setattr__(self, "metadata", self.curve.normalization)
+
+    @property
+    def segments(self) -> tuple[NormalizedSegment, ...]:
+        return self.metadata.segments
+
 
 @dataclass(frozen=True, slots=True)
 class AnalysisRequest:
@@ -72,6 +78,13 @@ class AnalysisRequest:
     curve: LightCurve
     config: AnalysisConfig
     provenance: DataProvenance
+
+    def __post_init__(self) -> None:
+        metadata = self.curve.normalization
+        if metadata is not None and any(
+            s.report.observation.target != self.target for s in metadata.segments
+        ):
+            raise InvalidInput("Request target differs from normalized observations")
 
 
 @dataclass(frozen=True, slots=True)
