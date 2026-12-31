@@ -9,11 +9,14 @@ from unittest.mock import Mock
 
 import numpy as np
 import pytest
+from astropy.stats import biweight_location  # type: ignore[import-untyped]
 
+from benchmarks.recovery import score, strategies
 from heimdall.core import (
     AlgorithmIdentity,
     AnalysisConfig,
     FluxColumn,
+    LightCurve,
     Mission,
     QualityReport,
     Rejection,
@@ -21,7 +24,14 @@ from heimdall.core import (
     SegmentWarning,
     Target,
 )
-from heimdall.engine import NumericalCurve, Pipeline, normalize, preprocess
+from heimdall.engine import (
+    Detrender,
+    DetrendMethod,
+    NumericalCurve,
+    Pipeline,
+    normalize,
+    preprocess,
+)
 from heimdall.service import create_request
 from heimdall.worker import Job, read_fits
 
@@ -54,6 +64,7 @@ class Product:
 
 @dataclass(frozen=True)
 class Reference:
+    trend_anchors: list[dict[str, float]]
     mask: int
     retained: int
     rejected_ranges: list[tuple[int, int, str]]
@@ -319,3 +330,97 @@ def test_real_short_segments_are_advisory(
                 segment.median_flux
                 == report.observation.rows[segment.source.indices[0]].flux
             )
+
+
+@pytest.mark.parametrize("method", list(DetrendMethod))
+def test_real_detrending(
+    report: QualityReport, expected: Reference, method: DetrendMethod
+) -> None:
+    normalized = normalize(report)
+    curve = NumericalCurve(normalized.curve)
+    output = Detrender(window_days=0.5, method=method)(curve)
+    (estimate,) = output.detrending
+    assert output.normalization is normalized.metadata
+    assert output.uncertainties is not None and curve.uncertainties is not None
+    np.testing.assert_array_equal(output.times, curve.times)
+    np.testing.assert_array_equal(output.quality, curve.quality)
+    np.testing.assert_allclose(
+        output.fluxes * estimate.trend, curve.fluxes, rtol=1e-14, atol=0
+    )
+    np.testing.assert_allclose(
+        output.uncertainties * estimate.trend, curve.uncertainties, rtol=1e-14, atol=0
+    )
+    for anchor in expected.trend_anchors:
+        i = int(anchor["index"])
+        assert estimate.support[i] == anchor["support"]
+        assert estimate.trend[i] == pytest.approx(
+            anchor[method.value], rel=1e-13, abs=0
+        )
+    for segment in normalized.segments:
+        if segment.sample_count < 5:
+            for i in range(segment.start, segment.stop):
+                assert i in estimate.skipped_indices
+                assert output.fluxes[i] == curve.fluxes[i]
+
+
+@pytest.mark.parametrize("method", list(DetrendMethod))
+def test_real_injected_depth(report: QualityReport, method: DetrendMethod) -> None:
+    """Pair each injection with its unmodified control to isolate filter attenuation."""
+    result = normalize(report)
+    segment = max(result.segments, key=lambda s: s.sample_count)
+    times = np.asarray(result.curve.times[segment.start : segment.stop])
+    flux = np.asarray(result.curve.fluxes[segment.start : segment.stop])
+    center = float(times[len(times) // 2])
+    local = np.abs(times - center) <= 0.5
+    times, flux = times[local], flux[local]
+    inside = np.abs(times - center) <= 0.05
+    control = NumericalCurve(LightCurve(tuple(times.tolist()), tuple(flux.tolist())))
+    dipped = flux * np.where(inside, 0.997, 1.0)
+    injected = control.with_fluxes(tuple(dipped.tolist()))
+
+    def depth(stage: Detrender) -> float:
+        original = stage(control)
+        filtered = stage(injected)
+        assert not filtered.detrending[0].skipped_indices
+        return 1 - float(np.median(filtered.fluxes[inside] / original.fluxes[inside]))
+
+    masked = depth(
+        Detrender(0.5, method, transit_windows=((center - 0.05, center + 0.05),))
+    )
+    assert masked == pytest.approx(0.003, abs=1e-12)
+    # Compute the expected unmasked loss directly on the in-transit windows.
+    ratios = []
+    for t in times[inside]:
+        fit = np.abs(times - t) <= 0.25
+        if method == DetrendMethod.MEDIAN:
+            ratios.append(np.median(flux[fit]) / np.median(dipped[fit]))
+        else:
+            ratios.append(biweight_location(flux[fit]) / biweight_location(dipped[fit]))
+    unmasked = depth(Detrender(0.5, method))
+    assert unmasked == pytest.approx(1 - 0.997 * np.median(ratios), abs=1e-12)
+
+
+def test_blind_recovery_snapshot(
+    report: QualityReport, product: Product, column: FluxColumn
+) -> None:
+    """Freeze development-only paired injections separately from physical targets."""
+    reference = json.loads((ROOT / "blind-recovery.json").read_text())[product.target][
+        column.name
+    ]
+    normalized = normalize(report)
+    segment = max(normalized.segments, key=lambda s: s.sample_count)
+    times = np.asarray(normalized.curve.times[segment.start : segment.stop])
+    flux = np.asarray(normalized.curve.fluxes[segment.start : segment.stop])
+    center = times[round((len(times) - 1) / 2)]
+    keep = abs(times - center) <= 1 + 1 / 24 + 0.05
+    curve = NumericalCurve(
+        LightCurve(tuple(times[keep].tolist()), tuple(flux[keep].tolist()))
+    )
+    profile = np.where(abs(curve.times - center) <= 1 / 24, 0.003, 0.0)
+    for name, expected in reference.items():
+        stage = strategies()[name]
+        assert not stage.transit_windows
+        metrics = score(stage, curve, profile)
+        assert metrics["unsupported"] == 0
+        for key, value in expected.items():
+            assert metrics[key] == pytest.approx(value, rel=1e-8, abs=1e-8)

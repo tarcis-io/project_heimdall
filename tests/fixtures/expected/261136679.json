@@ -1,6 +1,86 @@
 {
   "pdcsap": {
     "mask": 17087,
+    "trend_anchors": [
+      {
+        "index": 0,
+        "support": 181,
+        "median": 0.9998527726871741,
+        "biweight": 0.9998549413621962
+      },
+      {
+        "index": 909,
+        "support": 358,
+        "median": 0.9999985490641634,
+        "biweight": 0.9999997710638359
+      },
+      {
+        "index": 1817,
+        "support": 179,
+        "median": 1.0000279945267285,
+        "biweight": 1.0000271230839648
+      },
+      {
+        "index": 1818,
+        "support": 181,
+        "median": 1.0000113510826714,
+        "biweight": 1.0000140465760292
+      },
+      {
+        "index": 2703,
+        "support": 357,
+        "median": 1.0000151063280664,
+        "biweight": 1.0000152733946894
+      },
+      {
+        "index": 3588,
+        "support": 180,
+        "median": 0.999956515965255,
+        "biweight": 0.9999574845526055
+      },
+      {
+        "index": 15300,
+        "support": 1,
+        "median": 1.0,
+        "biweight": 1.0
+      },
+      {
+        "index": 15317,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 0.9999892875253594
+      },
+      {
+        "index": 15338,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 0.9999892875253594
+      },
+      {
+        "index": 15358,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 0.9999892875253594
+      },
+      {
+        "index": 17556,
+        "support": 181,
+        "median": 0.9999651371668994,
+        "biweight": 0.9999685311721035
+      },
+      {
+        "index": 17910,
+        "support": 360,
+        "median": 1.0000022189318498,
+        "biweight": 1.0000013197205164
+      },
+      {
+        "index": 18263,
+        "support": 179,
+        "median": 1.0000177941265642,
+        "biweight": 1.0000195388378308
+      }
+    ],
     "retained": 18264,
     "rejected_ranges": [
       [
@@ -1716,6 +1796,86 @@
   },
   "sap": {
     "mask": 17087,
+    "trend_anchors": [
+      {
+        "index": 0,
+        "support": 181,
+        "median": 0.9997486928677782,
+        "biweight": 0.99974319961938
+      },
+      {
+        "index": 909,
+        "support": 358,
+        "median": 1.0000322947509712,
+        "biweight": 1.0000288418681187
+      },
+      {
+        "index": 1817,
+        "support": 179,
+        "median": 1.0000396938179055,
+        "biweight": 1.0000405153950847
+      },
+      {
+        "index": 1818,
+        "support": 181,
+        "median": 1.0000136655066945,
+        "biweight": 1.0000104127293115
+      },
+      {
+        "index": 2703,
+        "support": 357,
+        "median": 1.000017843496002,
+        "biweight": 1.0000154072868566
+      },
+      {
+        "index": 3588,
+        "support": 180,
+        "median": 0.9999280167258838,
+        "biweight": 0.9999293153417236
+      },
+      {
+        "index": 15300,
+        "support": 1,
+        "median": 1.0,
+        "biweight": 1.0
+      },
+      {
+        "index": 15317,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 1.000012070849015
+      },
+      {
+        "index": 15338,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 1.000012070849015
+      },
+      {
+        "index": 15358,
+        "support": 42,
+        "median": 1.0,
+        "biweight": 1.000012070849015
+      },
+      {
+        "index": 17556,
+        "support": 181,
+        "median": 0.999989683597682,
+        "biweight": 0.9999903941067075
+      },
+      {
+        "index": 17910,
+        "support": 360,
+        "median": 0.9999967788448458,
+        "biweight": 0.9999976343399669
+      },
+      {
+        "index": 18263,
+        "support": 179,
+        "median": 1.0000084881791222,
+        "biweight": 1.0000097751908308
+      }
+    ],
     "retained": 18264,
     "rejected_ranges": [
       [

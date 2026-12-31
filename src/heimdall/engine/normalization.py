@@ -1,7 +1,9 @@
 """Convert quality-selected native observations to dimensionless relative flux."""
 
+from dataclasses import dataclass, replace
 from math import isfinite
 from statistics import median
+from typing import Protocol
 
 from heimdall.core import (
     AnalysisConfig,
@@ -15,6 +17,23 @@ from heimdall.core import (
     SegmentPolicy,
 )
 
+
+class NormalizationStrategy(Protocol):
+    @property
+    def config(self) -> AnalysisConfig: ...
+
+    def estimate_scale(self, fluxes: tuple[float, ...]) -> float: ...
+
+
+@dataclass(frozen=True, slots=True)
+class MedianNormalization:
+    config = AnalysisConfig("segment-median", "1.0.0")
+
+    def estimate_scale(self, fluxes: tuple[float, ...]) -> float:
+        return median(fluxes)
+
+
+_DEFAULT_STRATEGY = MedianNormalization()
 _DEFAULT_POLICY = SegmentPolicy()
 
 
@@ -22,12 +41,14 @@ def normalize(
     report: QualityReport,
     *additional: QualityReport,
     policy: SegmentPolicy = _DEFAULT_POLICY,
+    strategy: NormalizationStrategy = _DEFAULT_STRATEGY,
 ) -> NormalizedLightCurve:
     """Scale each gap-delimited segment independently, then join in time order.
 
     Keep sector and quarter boundaries even when there is no intervening gap.
     Each input must describe the same target and flux column.
     """
+    settings = strategy.config
     first = report.observation
     parts: list[tuple[QualityReport, ObservationSegment]] = []
     for product in (report, *additional):
@@ -50,13 +71,18 @@ def normalize(
         rows = product.rows(segment)
         if times and rows[0].time_bjd_tdb <= times[-1]:
             raise InvalidInput("Overlapping segments cannot be combined")
-        scale = median(row.flux for row in rows)
+        values = tuple(row.flux for row in rows)
+        scale = float(strategy.estimate_scale(values))
         if not isfinite(scale) or scale <= 0:
             raise InvalidInput(
-                f"Expected a positive finite median in {product.observation.provenance.source} "
+                f"Expected a positive finite scale for {settings.algorithm} in {product.observation.provenance.source} "
                 f"at row {segment.indices[0]}"
             )
-        segments.append(NormalizedSegment(len(times), scale, segment, product, policy))
+        segments.append(
+            NormalizedSegment(
+                len(times), median(values), segment, product, policy, scale
+            )
+        )
         for row in rows:
             times.append(row.time_bjd_tdb)
             fluxes.append(row.flux / scale)
@@ -68,10 +94,10 @@ def normalize(
         raise InvalidInput(
             "Uncertainties must be present for all retained rows or none"
         )
-    config = AnalysisConfig(
-        "segment-median",
-        "1.0.0",
-        parameters=(
+    config = replace(
+        settings,
+        parameters=settings.parameters
+        + (
             ("min_samples", str(policy.min_samples)),
             ("min_duration_seconds", str(float(policy.min_duration_seconds))),
         ),

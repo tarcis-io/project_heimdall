@@ -9,7 +9,7 @@ processes would require a transport adapter.
 | Package | Responsibility | Allowed sibling imports |
 | --- | --- | --- |
 | core | Immutable domain objects, provenance, settings and errors | None |
-| engine | Filter, segment and normalize observations, compose stages and call a detector | core |
+| engine | Filter, segment, normalize and detrend observations, compose stages and call a detector | core |
 | service | Prepare inputs and assign request IDs | core, optionally engine |
 | worker | Acquire archive products, execute pipelines and track job state | core, engine |
 
@@ -76,6 +76,12 @@ uncertainties, flags and metadata. Use it only when uncertainties remain valid.
 The pipeline rejects a stage that changes or drops normalization metadata.
 A reconstructed `LightCurve` with metadata must match the original timestamps
 and flags and cover all retained rows. Perform row selection before normalization.
+
+The optional [detrending stage](detrending.md) uses
+`NumericalCurve.remove_trend` to scale both flux and errors. It appends an
+immutable `TrendEstimate` to the curve. Later stages must preserve this history.
+The detector receives the processed curve and the pipeline returns the history
+in `AnalysisResult.detrending`. No stages are enabled implicitly.
 
 ## Submission and reproducibility
 

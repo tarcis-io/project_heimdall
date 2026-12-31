@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import median
 
 from heimdall.core import Mission, SegmentWarning, Target
-from heimdall.engine import normalize, preprocess
+from heimdall.engine import Detrender, NumericalCurve, normalize, preprocess
 from heimdall.worker import Product, fetch_product
 
 ROOT = Path(__file__).parent
@@ -39,6 +39,7 @@ def main() -> None:
             )
         normalized = normalize(report)
         curve = normalized.curve
+        estimate = Detrender(window_days=0.5)(NumericalCurve(curve)).detrending[0]
         if len(curve.times) != report.retained or any(
             not isclose(median(curve.fluxes[s.start : s.stop]), 1.0, rel_tol=1e-14)
             for s in normalized.segments
@@ -49,6 +50,14 @@ def main() -> None:
                 dict(
                     target=entry["target"],
                     **observed,
+                    detrending=dict(
+                        algorithm=estimate.config.algorithm,
+                        version=estimate.config.version,
+                        parameters=dict(estimate.config.parameters),
+                        skipped=len(estimate.skipped_indices),
+                        trend_min=min(estimate.trend),
+                        trend_max=max(estimate.trend),
+                    ),
                     normalization=dict(
                         algorithm=normalized.metadata.config.algorithm,
                         version=normalized.metadata.config.version,

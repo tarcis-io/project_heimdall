@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 import numpy as np
+from astropy.stats import biweight_location  # type: ignore[import-untyped]
+from numpy.typing import NDArray
 
 # Verified LIGHTCURVE binary table layout for the five pinned products only.
 # Seven 2880-byte header blocks precede the 100-byte, big-endian records.
@@ -16,6 +18,38 @@ LAYOUT = np.dtype(
         "itemsize": 100,
     }
 )
+
+
+def trend_anchors(
+    times: NDArray[np.float64], flux: NDArray[np.float64], breaks: NDArray[np.intp]
+) -> list[dict[str, float]]:
+    """Independent 12-hour fits at edges and interiors of representative segments."""
+    groups = np.split(np.arange(len(times)), breaks + 1)
+    result = []
+    for index in sorted(
+        {
+            0,
+            1,
+            len(groups) // 2,
+            len(groups) - 1,
+            int(np.argmin([len(g) for g in groups])),
+        }
+    ):
+        group = groups[index]
+        values = flux[group] / np.median(flux[group])
+        for row in np.unique(group[[0, len(group) // 2, -1]]):
+            window = values[np.abs(times[group] - times[row]) <= 0.25]
+            result.append(
+                {
+                    "index": int(row),
+                    "support": len(window),
+                    "median": float(np.median(window)) if len(window) >= 5 else 1.0,
+                    "biweight": float(biweight_location(window))
+                    if len(window) >= 5
+                    else 1.0,
+                }
+            )
+    return result
 
 
 def measure(path: Path, count: int, column: str) -> dict[str, object]:
@@ -49,6 +83,9 @@ def measure(path: Path, count: int, column: str) -> dict[str, object]:
     edges = np.r_[0, np.flatnonzero(labels[1:] != labels[:-1]) + 1, count]
     return {
         "mask": mask,
+        "trend_anchors": trend_anchors(
+            times, table[column][kept].astype(np.float64), breaks
+        ),
         "retained": len(kept),
         "rejected_ranges": [
             [int(start), int(stop), str(labels[start])]

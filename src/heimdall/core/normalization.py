@@ -38,6 +38,13 @@ class NormalizedSegment:
     report: QualityReport = field(repr=False)
     policy: SegmentPolicy = SegmentPolicy()
 
+    applied_scale: float | None = None
+
+    @property
+    def normalization_scale(self) -> float:
+        """Older segment records always used the native median."""
+        return self.median_flux if self.applied_scale is None else self.applied_scale
+
     @property
     def sample_count(self) -> int:
         return len(self.source.indices)

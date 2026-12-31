@@ -24,7 +24,7 @@ timestamp, flux, uncertainty and quality flag against the application reader.
 It also checks the original header values recorded in the manifest.
 
 [reference.py](reference.py) measures filtering and segmentation independently
-using NumPy, without importing Heimdall or Astropy. Its table layout is specific
+using NumPy, without importing Heimdall or using a FITS reader. Its table layout is specific
 to these products. The light-curve data start at byte 20,160 with 100-byte
 big-endian records. The two mission epochs, nominal cadence and quality bits
 are explicit. The mask uses [Lightkurve's default bit choices](https://github.com/lightkurve/lightkurve/blob/main/src/lightkurve/utils.py).
@@ -42,6 +42,19 @@ retained group in seconds. Tests check sample and duration warnings against
 those frozen lengths and durations, and pass the normalized curves through
 two snapshot stages and a test detector. The pi Men product includes segments
 of just one or two samples. No samples are removed by the warning policy.
+
+For Phase 5 the script selects edge and middle rows of representative segments.
+It directly selects samples within 0.25 days on either side, then records the
+support count, NumPy median and Astropy biweight location (unity below five
+samples). Tests compare the two baselines at relative tolerance 1e-13 and
+check inversion of flux and uncertainty scaling across every row.
+
+Paired tests inject a 0.3% dip lasting 0.1 days at the middle cadence of the
+longest segment in each product and flux column. They compare the in-transit
+flux ratio with the same observations processed without injection. A masked
+fit must preserve the injected depth to absolute tolerance 1e-12. For an
+unmasked fit, the expected depth comes from independent window calculations.
+These tests measure the filter response on the chosen intervals only.
 
 The frozen JSON files in `expected/` encode rejected rows as
 `[start, stop, reason]` with an exclusive stop. Segment lengths partition the
@@ -76,3 +89,13 @@ uv run --locked python tests/fixtures/reference.py 261136679 | diff -u tests/fix
 For a new revision, verify the source digest, headers, table layout and
 development membership first. Review differences in rejected rows and gaps
 before updating the manifest version and expected data together.
+
+## Blind recovery regression
+
+`blind-recovery.json` freezes numerical behavior for the four experimental
+configurations on all five development products and both flux columns. Use
+`make -s recovery` and select the two-hour, 3,000 ppm central box case for
+each target and column. Compare `retention`, `area` and `outside_dip_ppm`
+before accepting any update. The relative and absolute tolerances are 1e-8.
+These snapshots come from the benchmark runner and complement the independent
+reference anchors. Held-out products stay outside the regression fixtures.

@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 from math import isfinite
 from uuid import UUID
 
+from .detrending import TrendEstimate
 from .exceptions import InvalidInput
 from .normalization import NormalizationMetadata, NormalizedSegment
 from .observations import Target
@@ -114,3 +115,4 @@ class AnalysisResult:
     provenance: DataProvenance
     candidates: tuple[TransitCandidate, ...]
     execution: ExecutionMetadata
+    detrending: tuple[TrendEstimate, ...] = ()

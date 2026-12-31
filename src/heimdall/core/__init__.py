@@ -1,5 +1,6 @@
 """Public domain types and interfaces."""
 
+from .detrending import TrendEstimate
 from .exceptions import HeimdallError, InvalidInput, InvalidTransition, RetryableError
 from .jobs import JobStatus
 from .models import (
@@ -63,4 +64,5 @@ __all__ = [
     "Settings",
     "Target",
     "TransitCandidate",
+    "TrendEstimate",
 ]

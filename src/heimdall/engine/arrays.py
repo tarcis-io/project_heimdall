@@ -11,6 +11,7 @@ from heimdall.core import (
     LightCurve,
     NormalizationMetadata,
     NormalizedSegment,
+    TrendEstimate,
 )
 
 
@@ -18,6 +19,7 @@ from heimdall.core import (
 class NumericalCurve:
     """Share immutable buffers while isolating each caller's array metadata."""
 
+    detrending: tuple[TrendEstimate, ...]
     normalization: NormalizationMetadata | None = field(repr=False)
     _times: bytes = field(repr=False)
     _fluxes: bytes = field(repr=False)
@@ -25,6 +27,7 @@ class NumericalCurve:
     _quality: bytes | None = field(repr=False)
 
     def __init__(self, curve: LightCurve) -> None:
+        object.__setattr__(self, "detrending", ())
         object.__setattr__(self, "normalization", curve.normalization)
         object.__setattr__(
             self, "_times", np.asarray(curve.times, dtype=np.float64).tobytes()
@@ -57,6 +60,27 @@ class NumericalCurve:
         # All other fields are immutable, so the new snapshot shares their storage.
         result = copy(self)
         object.__setattr__(result, "_fluxes", values.tobytes())
+        return result
+
+    def remove_trend(self, estimate: TrendEstimate) -> "NumericalCurve":
+        """Divide flux and measurement errors by the same fixed local baseline."""
+        trend = np.asarray(estimate.trend, dtype=np.float64)
+        if trend.shape != self.times.shape or not np.all(
+            np.isfinite(trend) & (trend > 0)
+        ):
+            raise InvalidInput("Expected one positive finite trend value per sample")
+        result = copy(self)
+        with np.errstate(over="ignore", under="ignore"):
+            flux = self.fluxes / trend
+            if not np.isfinite(flux).all():
+                raise InvalidInput("Nonfinite detrended flux")
+            object.__setattr__(result, "_fluxes", flux.tobytes())
+            if self.uncertainties is not None:
+                errors = self.uncertainties / trend
+                if not np.all(np.isfinite(errors) & (errors > 0)):
+                    raise InvalidInput("Invalid detrended uncertainty")
+                object.__setattr__(result, "_uncertainties", errors.tobytes())
+        object.__setattr__(result, "detrending", (*self.detrending, estimate))
         return result
 
     # Read-only arrays still have mutable shape metadata. Each access gets

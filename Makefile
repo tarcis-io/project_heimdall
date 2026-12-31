@@ -35,3 +35,11 @@ benchmark-evaluation:
 # Apply formatting only when requested.
 format:
 	uv run --locked ruff format .
+
+# Paired blind injections. Use make -s for clean JSON lines on stdout.
+.PHONY: recovery recovery-evaluation
+recovery:
+	uv run --locked python -m benchmarks.recovery --split development
+
+recovery-evaluation:
+	uv run --locked python -m benchmarks.recovery --split evaluation

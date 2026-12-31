@@ -40,12 +40,13 @@ quote-style = "double"
 
 [tool.mypy]
 python_version = "3.12"
-files = ["src", "tests", "benchmarks/run.py"]
+files = ["src", "tests", "benchmarks"]
 strict = true
 
 # Tests and coverage
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "--import-mode=importlib --strict-markers --cov --cov-report=term-missing"
 markers = [
     "integration: tests crossing package boundaries",

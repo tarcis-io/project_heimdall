@@ -2,7 +2,8 @@
 
 Heimdall is a Python framework for analyzing TESS and Kepler light curves.
 The worker downloads and reads archive light curves. The engine filters
-observations, identifies gaps and normalizes each segment independently. A separate pipeline accepts injected detectors
+observations, identifies gaps, normalizes each segment and optionally removes
+slow variability. A separate pipeline accepts injected detectors
 and tracks jobs in memory. Scientific detectors, an HTTP API and distributed
 execution are planned.
 
@@ -51,6 +52,23 @@ The curve carries the normalization version and segment boundaries.
 [Segment diagnostics](docs/ingestion.md#segment-diagnostics) flag short
 intervals for review without discarding samples.
 
+## Detrending
+
+Use a [rolling biweight or median](docs/detrending.md) after normalization.
+Choose a full window width in days. This example uses 12 hours.
+
+```python
+from heimdall.engine import Detrender, NumericalCurve
+
+flattened = Detrender(window_days=0.5)(NumericalCurve(result.curve))
+estimate = flattened.detrending[-1]
+print(len(estimate.skipped_indices))
+```
+
+For blind searches, compare [experimental protection strategies](docs/detrending.md#blind-detrending)
+using the [paired recovery benchmarks](docs/recovery.md). The default remains
+one-step biweight with an explicit window. Phase 6 is deferred.
+
 ## Quality checks
 
 CI runs `make check` on Python 3.12, 3.13 and 3.14 on pushes and pull requests.
@@ -70,7 +88,7 @@ Run `make check` before submitting changes.
 
 See [architecture and data contracts](docs/architecture.md) for package
 boundaries, observation units, pipeline interfaces, job states and logging.
-The pipeline requires an injected detector. Detrending and transit detection remain deferred.
+The pipeline requires an injected detector. Transit detection remains deferred.
 
 The integration suite uses deterministic fakes for empty and populated results.
 Run `uv run --locked pytest --no-cov tests/contracts tests/integration` to exercise

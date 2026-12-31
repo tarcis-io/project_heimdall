@@ -1,0 +1,232 @@
+{
+  "16 Cyg A": {
+    "PDCSAP": {
+      "asymmetric": {
+        "area": 1.0002790540593867,
+        "outside_dip_ppm": 10.590507731778054,
+        "retention": 1.000630030919843
+      },
+      "central": {
+        "area": 0.9981471236105414,
+        "outside_dip_ppm": 9.905307449042944,
+        "retention": 0.9976939050114023
+      },
+      "iterative": {
+        "area": 1.0002790540593867,
+        "outside_dip_ppm": 10.590507731778054,
+        "retention": 1.000630030919843
+      },
+      "mask": {
+        "area": 1.0002790540593867,
+        "outside_dip_ppm": 10.590507731778054,
+        "retention": 1.000630030919843
+      }
+    },
+    "SAP": {
+      "asymmetric": {
+        "area": 1.000046597725094,
+        "outside_dip_ppm": 1.2532716743285377,
+        "retention": 1.000032348276984
+      },
+      "central": {
+        "area": 0.9997495063144511,
+        "outside_dip_ppm": 3.930297041376818,
+        "retention": 1.0000000000000009
+      },
+      "iterative": {
+        "area": 1.0000533347609788,
+        "outside_dip_ppm": 1.2532716743285377,
+        "retention": 1.000032348276984
+      },
+      "mask": {
+        "area": 1.0000533347609788,
+        "outside_dip_ppm": 1.2532716743285377,
+        "retention": 1.000032348276984
+      }
+    }
+  },
+  "HAT-P-7": {
+    "PDCSAP": {
+      "asymmetric": {
+        "area": 0.9988471185726839,
+        "outside_dip_ppm": 1.2410066100310146,
+        "retention": 0.9988704463405421
+      },
+      "central": {
+        "area": 0.9989039149585006,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9993593760646569
+      },
+      "iterative": {
+        "area": 0.9988517072162454,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9988704463405421
+      },
+      "mask": {
+        "area": 0.9988517072162454,
+        "outside_dip_ppm": 5.998111875293866,
+        "retention": 0.9988704463405421
+      }
+    },
+    "SAP": {
+      "asymmetric": {
+        "area": 0.9990573019825532,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9992550319198508
+      },
+      "central": {
+        "area": 0.9986760754103466,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9987238176028719
+      },
+      "iterative": {
+        "area": 0.9990573019825532,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9992550319198508
+      },
+      "mask": {
+        "area": 0.9990573019825532,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9992550319198508
+      }
+    }
+  },
+  "Kepler-10": {
+    "PDCSAP": {
+      "asymmetric": {
+        "area": 1.0063065993661209,
+        "outside_dip_ppm": 24.81385191355212,
+        "retention": 1.0062577080555875
+      },
+      "central": {
+        "area": 1.0015276408070464,
+        "outside_dip_ppm": 31.17871039959308,
+        "retention": 1.0013004194396509
+      },
+      "iterative": {
+        "area": 1.0064853355732075,
+        "outside_dip_ppm": 25.080835577950822,
+        "retention": 1.0064569767086473
+      },
+      "mask": {
+        "area": 1.0064853355732075,
+        "outside_dip_ppm": 25.201788015460913,
+        "retention": 1.0064569767086473
+      }
+    },
+    "SAP": {
+      "asymmetric": {
+        "area": 1.0059484469676563,
+        "outside_dip_ppm": 22.886369917651805,
+        "retention": 1.0060110922620231
+      },
+      "central": {
+        "area": 1.0014680805509564,
+        "outside_dip_ppm": 29.189560523112945,
+        "retention": 1.001344633490997
+      },
+      "iterative": {
+        "area": 1.0060178714655033,
+        "outside_dip_ppm": 23.788531961388415,
+        "retention": 1.0060764175588248
+      },
+      "mask": {
+        "area": 1.0060178714655033,
+        "outside_dip_ppm": 22.91564708223337,
+        "retention": 1.0060764175588248
+      }
+    }
+  },
+  "Kepler-17": {
+    "PDCSAP": {
+      "asymmetric": {
+        "area": 0.744033016517398,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.7726842044124919
+      },
+      "central": {
+        "area": 0.8952703794120682,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9110781156348076
+      },
+      "iterative": {
+        "area": 0.744033016517398,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.7726842044124919
+      },
+      "mask": {
+        "area": 0.744033016517398,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.7726842044124919
+      }
+    },
+    "SAP": {
+      "asymmetric": {
+        "area": 0.7460531516790232,
+        "outside_dip_ppm": 10.123236272918668,
+        "retention": 0.7737638484123973
+      },
+      "central": {
+        "area": 0.8819024112757404,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.9051736768354394
+      },
+      "iterative": {
+        "area": 0.7460531516790232,
+        "outside_dip_ppm": 0.0,
+        "retention": 0.7737638484123973
+      },
+      "mask": {
+        "area": 0.7460531516790232,
+        "outside_dip_ppm": 74.29627608823708,
+        "retention": 0.7737638484123973
+      }
+    }
+  },
+  "pi Men": {
+    "PDCSAP": {
+      "asymmetric": {
+        "area": 0.9994967598356842,
+        "outside_dip_ppm": 1.3981757307490739,
+        "retention": 0.9995725880121615
+      },
+      "central": {
+        "area": 0.9997592261182755,
+        "outside_dip_ppm": 1.1392007805977045,
+        "retention": 0.999987882443228
+      },
+      "iterative": {
+        "area": 0.9995469334593116,
+        "outside_dip_ppm": 1.6721882499792784,
+        "retention": 0.9996136211006071
+      },
+      "mask": {
+        "area": 0.9994166632693509,
+        "outside_dip_ppm": 1.4898067257629322,
+        "retention": 0.9994787672368647
+      }
+    },
+    "SAP": {
+      "asymmetric": {
+        "area": 0.9983097281148853,
+        "outside_dip_ppm": 0.928222473661755,
+        "retention": 0.9983050269384286
+      },
+      "central": {
+        "area": 0.9994688714927863,
+        "outside_dip_ppm": 0.7248167618323365,
+        "retention": 0.9997136170828425
+      },
+      "iterative": {
+        "area": 0.9983274746134292,
+        "outside_dip_ppm": 0.9546656621894911,
+        "retention": 0.9983201419410115
+      },
+      "mask": {
+        "area": 0.9983355085943985,
+        "outside_dip_ppm": 0.9823524104168868,
+        "retention": 0.9983389665637239
+      }
+    }
+  }
+}

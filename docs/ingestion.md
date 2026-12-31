@@ -107,12 +107,25 @@ for segment in result.segments:
     original_rows = segment.report.rows(segment.source)
 ```
 
-For each segment defined by `preprocess`, the engine takes the unweighted
+By default, for each segment defined by `preprocess`, the engine takes the unweighted
 median of the retained fluxes. It divides both flux and its standard error
 by that median. Errors describe the original measurement uncertainty with
 the scale held fixed. They do not include uncertainty in the estimated median.
 The engine preserves individual negative fluxes, timestamps and quality flags.
 It does no clipping, interpolation, detrending or rebinning.
+
+To experiment with a different **constant** scale, pass a
+`NormalizationStrategy` to `normalize(report, strategy=...)`. Implement
+`estimate_scale(fluxes: tuple[float, ...]) -> float` and expose an
+`AnalysisConfig` as `config`. Each call receives one segment in native units
+and must return a finite positive divisor. The engine keeps responsibility for
+segment boundaries, chronology, error scaling and provenance. Strategy settings
+are combined with the reserved `min_samples` and `min_duration_seconds` policy
+keys. The default `MedianNormalization()` keeps the original scale and identity.
+
+Use `segment.normalization_scale` to reverse the transformation with any
+strategy. The `median_flux` field always contains the actual native median.
+Older records without an explicit applied scale use that median.
 
 Use `normalize(first_report, second_report)` to combine products for the same
 target and flux column. The engine orders segments chronologically, retaining
@@ -159,7 +172,7 @@ in transit. Dividing a flat, fully in-transit segment by its own median yields
 one and loses the depth relative to the missing out-of-transit baseline.
 Use the stored median and original observations for review.
 
-`result.metadata.config` identifies the algorithm as `segment-median` version
+By default, `result.metadata.config` identifies the algorithm as `segment-median` version
 `1.0.0` and records both policy values. The normalized curve carries these
 details through the [numerical pipeline](architecture.md#numerical-storage).
 

@@ -51,7 +51,10 @@ class Pipeline:
         )
         curve = NumericalCurve(request.curve)
         for stage in self.stages:
+            history = curve.detrending
             curve = stage(curve)
+            if curve.detrending[: len(history)] != history:
+                raise InvalidInput("Pipeline stage dropped detrending diagnostics")
             if curve.normalization != metadata:
                 raise InvalidInput("Pipeline stage changed normalization metadata")
         candidates = self.detector.detect(curve)
@@ -62,4 +65,5 @@ class Pipeline:
             provenance=request.provenance,
             candidates=candidates,
             execution=execution,
+            detrending=curve.detrending,
         )
