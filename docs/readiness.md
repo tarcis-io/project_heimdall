@@ -239,3 +239,7 @@ Full per-width diagnostics live in the generated `injections.jsonl` file
 under the readiness directory. Join outcomes by mission and seed. Reuse
 the same inputs to compare summary thresholds, reserving fresh controls
 for any later validation after tuning.
+
+The optional [Phase 8 stage](refinement.md) consumes this handoff and the
+original normalized snapshot. Its local scores are outside the calibration
+population described here.

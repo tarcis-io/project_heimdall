@@ -115,3 +115,21 @@ readiness: calibration detection-losses
 
 handoff-archive:
 	uv run --locked python -m benchmarks.handoff
+
+# Phase 8 diagnostic experiments. The archive run traces refinement allocations.
+REFINEMENT_WORKERS ?= 1
+.PHONY: refinement refinement-archive
+refinement:
+	uv run --locked python -m benchmarks.refinement --workers $(REFINEMENT_WORKERS)
+
+refinement-archive:
+	uv run --locked python -m benchmarks.refinement --archive --profile
+
+# Phase 8.1 deterministic reports omit machine-dependent timings.
+RELIABILITY_DIR ?= benchmarks/cache/reliability
+.PHONY: reliability
+reliability:
+	mkdir -p "$(RELIABILITY_DIR)"
+	uv run --locked python -m benchmarks.refinement --workers $(REFINEMENT_WORKERS) > "$(RELIABILITY_DIR)/trials.jsonl"
+	uv run --locked python -m benchmarks.refinement --archive > "$(RELIABILITY_DIR)/catalog.jsonl"
+	uv run --locked python -m benchmarks.reliability "$(RELIABILITY_DIR)/trials.jsonl" "$(RELIABILITY_DIR)/catalog.jsonl" > "$(RELIABILITY_DIR)/report.json"

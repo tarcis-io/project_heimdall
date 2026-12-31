@@ -222,3 +222,20 @@ so downstream experiments can diagnose losses before peak retention.
 keep its corresponding detrending evaluation for scale lookup. Synthetic
 truth, block resampling, scoring and population summaries remain in
 benchmarks. See the [Phase 7.2 contract](readiness.md).
+
+### Candidate refinement
+
+Core's immutable refinement records preserve settings, the blind handoff,
+window boundaries, baseline coefficients, measurements and failure states.
+The engine's `RefinementContext` ties the handoff to the original normalized
+curve. `refine_candidates` accepts a `CandidateRefiner` implementation and
+limits the number of groups before fitting. The default `BoxRefiner` never
+modifies the detection result. `reconstructed_curve` replays stored trends
+into a new numerical snapshot. No stage consumes the residuals of another
+candidate. See the [Phase 8 guide](refinement.md) for support, convergence
+and statistical limitations. The service and worker contracts are unchanged.
+
+The [Phase 8.1 quality assessment](refinement-quality.md) attaches immutable
+core records to each refinement. Engine validation uses only the original
+curve and the group's own fits. A parameter fallback leaves the handoff
+intact. Archive truth and acceptance checks stay in benchmarks.

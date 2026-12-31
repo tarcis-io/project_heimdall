@@ -119,6 +119,17 @@ trace injection losses or reproduce the versioned calibration profiles.
 Run `make readiness` for the offline simulation and `make handoff-archive`
 for the separate catalog check.
 
+## Candidate refinement
+
+The optional [Phase 8 reconstruction stage](docs/refinement.md) takes the
+original normalized curve and a ranked candidate handoff. It measures
+local transit depth, timing, noise and stability across masks and baselines.
+Use `refine_candidates` to inspect independent fits and `reconstructed_curve`
+to replay a saved path. Blind candidates and their acceptance remain unchanged.
+
+Run `make -s refinement` for synthetic trials and `make -s refinement-archive`
+for the profiled catalog comparison.
+
 ## Quality checks
 
 CI runs `make check` on Python 3.12, 3.13 and 3.14 on pushes and pull requests.
@@ -143,3 +154,10 @@ Pass `BLSDetector()` or a custom detector to `Pipeline`.
 The integration suite uses deterministic fakes for empty and populated results.
 Run `uv run --locked pytest --no-cov tests/contracts tests/integration` to exercise
 the interfaces without running a broker.
+
+### Refinement reliability
+
+[Phase 8.1](docs/refinement-quality.md) adds event validation, staged
+comparisons and uncertainty diagnostics. Use `candidate.preferred` for
+parameter estimates and the original handoff for detection decisions.
+Run `make reliability` to reproduce the [acceptance report](benchmarks/v8/report.json).

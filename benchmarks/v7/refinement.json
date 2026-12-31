@@ -1,0 +1,142 @@
+{
+  "Kepler": {
+    "injection": {
+      "trials": 120,
+      "primary": 120,
+      "fits": 120,
+      "statuses": {
+        "iteration_limit": 43,
+        "converged": 77
+      },
+      "median_seconds": 0.11520726550043037,
+      "deeper": 89,
+      "higher_snr": 31,
+      "median_change_ppm": 24.673936167014507,
+      "median_mask_span_ppm": 12.503536082342226,
+      "median_baseline_span_ppm": 1.3462572063804856,
+      "paired": 58,
+      "before": {
+        "top_one": 58,
+        "selected": 65,
+        "median_abs_depth_error_ppm": 47.52990002425905,
+        "median_abs_duration_error_minutes": 14.186659758120259,
+        "median_relative_period_error": 0.00018846466794458783,
+        "median_epoch_error_minutes": 4.335990373496514
+      },
+      "after": {
+        "top_one": 60,
+        "selected": 67,
+        "median_abs_depth_error_ppm": 33.11465923116995,
+        "median_abs_duration_error_minutes": 10.939760935668271,
+        "median_relative_period_error": 0.00010646421218740709,
+        "median_epoch_error_minutes": 4.020036711868862
+      },
+      "depth_improved": 34,
+      "lost_timing": 0,
+      "shift": {
+        "tested": 120,
+        "positive": 81,
+        "deeper": 80,
+        "snr_at_least_8": 1
+      },
+      "period": {
+        "tested": 120,
+        "positive": 104,
+        "deeper": 96,
+        "snr_at_least_8": 5
+      },
+      "harmonic": {
+        "tested": 120,
+        "positive": 113,
+        "deeper": 95,
+        "snr_at_least_8": 54
+      }
+    },
+    "null": {
+      "trials": 60,
+      "primary": 60,
+      "fits": 60,
+      "statuses": {
+        "iteration_limit": 19,
+        "converged": 41
+      },
+      "median_seconds": 0.1373684520003735,
+      "deeper": 39,
+      "higher_snr": 22,
+      "median_change_ppm": 8.65465743498136,
+      "median_mask_span_ppm": 11.969021882662911,
+      "median_baseline_span_ppm": 2.6229352576567777
+    }
+  },
+  "TESS": {
+    "injection": {
+      "trials": 120,
+      "primary": 120,
+      "fits": 103,
+      "statuses": {
+        "iteration_limit": 55,
+        "converged": 48,
+        "insufficient_support": 17
+      },
+      "median_seconds": 0.1315343305004717,
+      "deeper": 80,
+      "higher_snr": 26,
+      "median_change_ppm": 26.036382954661395,
+      "median_mask_span_ppm": 10.718077347426913,
+      "median_baseline_span_ppm": 4.458779026772497,
+      "paired": 51,
+      "before": {
+        "top_one": 54,
+        "selected": 61,
+        "median_abs_depth_error_ppm": 50.053339319368604,
+        "median_abs_duration_error_minutes": 13.89776628262239,
+        "median_relative_period_error": 0.00030255038278703683,
+        "median_epoch_error_minutes": 4.013009428619796
+      },
+      "after": {
+        "top_one": 52,
+        "selected": 56,
+        "median_abs_depth_error_ppm": 18.488681267025527,
+        "median_abs_duration_error_minutes": 2.715139592362803,
+        "median_relative_period_error": 0.0001099563366554479,
+        "median_epoch_error_minutes": 1.3758668739928837
+      },
+      "depth_improved": 42,
+      "lost_timing": 0,
+      "shift": {
+        "tested": 120,
+        "positive": 66,
+        "deeper": 61,
+        "snr_at_least_8": 7
+      },
+      "period": {
+        "tested": 120,
+        "positive": 87,
+        "deeper": 68,
+        "snr_at_least_8": 35
+      },
+      "harmonic": {
+        "tested": 120,
+        "positive": 87,
+        "deeper": 67,
+        "snr_at_least_8": 57
+      }
+    },
+    "null": {
+      "trials": 60,
+      "primary": 60,
+      "fits": 54,
+      "statuses": {
+        "iteration_limit": 27,
+        "converged": 27,
+        "insufficient_support": 6
+      },
+      "median_seconds": 0.14911905200006004,
+      "deeper": 34,
+      "higher_snr": 13,
+      "median_change_ppm": 9.293939419527703,
+      "median_mask_span_ppm": 12.535210866027047,
+      "median_baseline_span_ppm": 8.703129346421257
+    }
+  }
+}

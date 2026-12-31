@@ -155,3 +155,21 @@ offline. It checks trial epochs, local peak ranks, harmonic labels and
 budgeted alternatives even when the detector's acceptance threshold rejects
 every candidate. Kepler-7 and WASP-5 are separate checksum-pinned catalog
 observations under `benchmarks/v6`. Run `make handoff-archive` to include them.
+
+The [Phase 8 regression](../regression/test_refinement_archive.py) uses
+the full HAT-P-7 and pi Men PDCSAP products. It checks primary timing, local
+depth, convergence status, noise and segment boundaries after a five-width
+blind search. Catalog truth enters the assertions only. The larger archive
+comparison uses existing v1, v4, v5 and v6 manifests outside CI.
+
+## Phase 8.1 additional TESS products
+
+The separate `refinement/` folder contains unmodified two-minute SPOC
+products for [WASP-121, sector 7](../../benchmarks/v4/products.json)
+and [WASP-5, sector 2](../../benchmarks/v6/products.json). These validation
+targets are independent of pi Men and were used in prior archive checks.
+The linked manifests pin the TIC IDs, file names, SHA-256 digests and
+catalog references. The regression checks both digests before analysis.
+Both observations include a one-sided transit window and a gap. The tests
+exercise both parameter fallback and use of the refined fit. The original
+v1 development manifest and the reserved evaluation split are unchanged.

@@ -15,6 +15,7 @@ from heimdall.core import (
     CandidateHandoff,
     DetectionResult,
     RankedSearch,
+    RawObservation,
     TransitCandidate,
 )
 from heimdall.engine import BLSDetector, rank_scales
@@ -22,6 +23,7 @@ from heimdall.engine import BLSDetector, rank_scales
 from .calibration import DETECTOR, RANKING, evaluate, generate, search_spec
 from .detection import Truth, ephemeris, score
 from .injections import circular, profile
+from .noise_aware import Vector
 from .observability import observability, retention
 
 type Row = dict[str, Any]
@@ -111,14 +113,11 @@ def classify(row: Row, passed: bool) -> str:
     return "recovered" if passed else "threshold"
 
 
-def trial(
-    task: tuple[str, int, CandidateBudget], *, detector: BLSDetector = DETECTOR
-) -> Row:
-    mission, i, budget = task
+def simulation(mission: str, i: int) -> tuple[int, str, RawObservation, Truth, Vector]:
+    """Shared deterministic Phase 7.2 population, independent of refinement."""
     seed = (1_200_000 if mission == "TESS" else 2_200_000) + i
     kind = "block" if (i // 30) % 2 else "correlated"
     rng = np.random.default_rng(seed + 30_000_000)
-    start = perf_counter()
     raw = generate(mission, seed, kind)
     times = np.asarray([r.time_bjd_tdb for r in raw.rows])
     period, density = (
@@ -138,6 +137,15 @@ def trial(
         float(rng.choice([0.0, 0.3, 0.6, 0.8])),
     )
     signal = profile(times, truth, raw.exposure_seconds)
+    return seed, kind, raw, truth, signal
+
+
+def trial(
+    task: tuple[str, int, CandidateBudget], *, detector: BLSDetector = DETECTOR
+) -> Row:
+    mission, i, budget = task
+    start = perf_counter()
+    seed, kind, raw, truth, signal = simulation(mission, i)
     injected = evaluate(raw, signal)
     search = rank_scales(injected, detector, RANKING)
     control = evaluate(raw)

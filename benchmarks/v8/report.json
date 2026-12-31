@@ -1,0 +1,667 @@
+{
+  "config": {
+    "algorithm": "local-box",
+    "version": "1.1.0",
+    "seed": null,
+    "parameters": [
+      [
+        "numpy",
+        "2.6.0"
+      ]
+    ]
+  },
+  "settings": {
+    "masks": [
+      1.5,
+      1.0,
+      2.0
+    ],
+    "baselines": [
+      "linear",
+      "constant"
+    ],
+    "radius_durations": 2.5,
+    "min_side": 3,
+    "min_events": 2,
+    "min_coverage": 0.5,
+    "max_gap_days": null,
+    "iterations": 3,
+    "tolerance": 0.03,
+    "max_candidates": 5,
+    "max_windows": 2048,
+    "validation_limit": 32
+  },
+  "Kepler": {
+    "injection": {
+      "trials": 120,
+      "primary": 120,
+      "fallback": 83,
+      "reliability": {
+        "unstable": 39,
+        "limited": 44,
+        "reliable": 37
+      },
+      "reasons": {
+        "oscillating": 20,
+        "weak_prediction": 37,
+        "limited_support": 15,
+        "grid_boundary": 9,
+        "budget": 17,
+        "inconsistent_depths": 5,
+        "support_changed": 14,
+        "configuration_sensitive": 4,
+        "stable_plateau": 3,
+        "iteration_limit": 1
+      },
+      "stability": {
+        "oscillating": 20,
+        "converged": 73,
+        "grid_boundary": 9,
+        "support_changed": 14,
+        "stable_plateau": 3,
+        "iteration_limit": 1
+      },
+      "validation": {
+        "complete": 89,
+        "budget": 31
+      },
+      "failed_windows": {},
+      "additional_windows_with_expansion": 0,
+      "transitions": {
+        "blind_to_fixed": {
+          "paired": 120,
+          "deeper": 78,
+          "higher_snr": 25,
+          "event_count_changed": 61,
+          "median_change_ppm": 10.988750018585456,
+          "median_snr_change": -1.0933472569888547
+        },
+        "fixed_to_once": {
+          "paired": 120,
+          "deeper": 43,
+          "higher_snr": 54,
+          "event_count_changed": 1,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        },
+        "once_to_iterative": {
+          "paired": 120,
+          "deeper": 48,
+          "higher_snr": 50,
+          "event_count_changed": 12,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        }
+      },
+      "deeper": 89,
+      "higher_snr": 31,
+      "before": 58,
+      "after": 60,
+      "preferred": 58,
+      "paired": 58,
+      "lost_timing": 0,
+      "lost_preferred": 0,
+      "preferred_selected": 65,
+      "depth_coverage": {
+        "measurement_ppm": {
+          "1": 13,
+          "2": 36
+        },
+        "combined_ppm": {
+          "1": 18,
+          "2": 42
+        }
+      },
+      "shift": {
+        "tested": 120,
+        "positive": 81,
+        "deeper": 80,
+        "snr_at_least_8": 1,
+        "validation": {
+          "unavailable": 39,
+          "budget": 23,
+          "complete": 40,
+          "incomplete": 18
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 86,
+            "deeper": 83,
+            "higher_snr": 83,
+            "event_count_changed": 0,
+            "median_change_ppm": 16.865644509589384,
+            "median_snr_change": 0.7591847047144299
+          },
+          "once_to_iterative": {
+            "paired": 81,
+            "deeper": 67,
+            "higher_snr": 65,
+            "event_count_changed": 14,
+            "median_change_ppm": 9.346009908428599,
+            "median_snr_change": 0.39361280486521444
+          }
+        }
+      },
+      "period": {
+        "tested": 120,
+        "positive": 104,
+        "deeper": 96,
+        "snr_at_least_8": 5,
+        "validation": {
+          "budget": 30,
+          "unavailable": 16,
+          "complete": 50,
+          "incomplete": 24
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 106,
+            "deeper": 104,
+            "higher_snr": 105,
+            "event_count_changed": 1,
+            "median_change_ppm": 15.807740703033257,
+            "median_snr_change": 0.6810286306409016
+          },
+          "once_to_iterative": {
+            "paired": 104,
+            "deeper": 79,
+            "higher_snr": 79,
+            "event_count_changed": 16,
+            "median_change_ppm": 7.828419504862794,
+            "median_snr_change": 0.29687584282675783
+          }
+        }
+      },
+      "harmonic": {
+        "tested": 120,
+        "positive": 113,
+        "deeper": 95,
+        "snr_at_least_8": 54,
+        "validation": {
+          "complete": 108,
+          "unavailable": 7,
+          "incomplete": 5
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 114,
+            "deeper": 62,
+            "higher_snr": 69,
+            "event_count_changed": 0,
+            "median_change_ppm": 2.9281528777791443,
+            "median_snr_change": 0.23441404938094212
+          },
+          "once_to_iterative": {
+            "paired": 113,
+            "deeper": 70,
+            "higher_snr": 58,
+            "event_count_changed": 16,
+            "median_change_ppm": 3.8018849621846584,
+            "median_snr_change": 0.03168426173122496
+          }
+        }
+      }
+    },
+    "null": {
+      "trials": 60,
+      "primary": 60,
+      "fallback": 51,
+      "reliability": {
+        "unstable": 20,
+        "reliable": 9,
+        "limited": 31
+      },
+      "reasons": {
+        "oscillating": 7,
+        "weak_prediction": 24,
+        "support_changed": 8,
+        "inconsistent_depths": 6,
+        "budget": 5,
+        "iteration_limit": 3,
+        "limited_support": 8,
+        "stable_plateau": 1,
+        "grid_boundary": 4
+      },
+      "stability": {
+        "oscillating": 7,
+        "converged": 37,
+        "support_changed": 8,
+        "iteration_limit": 3,
+        "stable_plateau": 1,
+        "grid_boundary": 4
+      },
+      "validation": {
+        "complete": 51,
+        "budget": 9
+      },
+      "failed_windows": {},
+      "additional_windows_with_expansion": 0,
+      "transitions": {
+        "blind_to_fixed": {
+          "paired": 60,
+          "deeper": 32,
+          "higher_snr": 24,
+          "event_count_changed": 30,
+          "median_change_ppm": 1.651469426490955,
+          "median_snr_change": -0.6329823084165476
+        },
+        "fixed_to_once": {
+          "paired": 60,
+          "deeper": 15,
+          "higher_snr": 22,
+          "event_count_changed": 0,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        },
+        "once_to_iterative": {
+          "paired": 60,
+          "deeper": 22,
+          "higher_snr": 23,
+          "event_count_changed": 8,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        }
+      },
+      "deeper": 39,
+      "higher_snr": 22
+    }
+  },
+  "TESS": {
+    "injection": {
+      "trials": 120,
+      "primary": 120,
+      "fallback": 103,
+      "reliability": {
+        "limited": 26,
+        "unstable": 60,
+        "unsupported": 17,
+        "reliable": 17
+      },
+      "reasons": {
+        "grid_boundary": 11,
+        "support_changed": 13,
+        "weak_prediction": 15,
+        "insufficient_support": 17,
+        "dominant_event": 7,
+        "inconsistent_depths": 23,
+        "configuration_sensitive": 16,
+        "too_few_events": 9,
+        "no_noise_floor": 8,
+        "oscillating": 24,
+        "limited_support": 1,
+        "timing_drift": 3,
+        "stable_plateau": 1
+      },
+      "stability": {
+        "grid_boundary": 16,
+        "support_changed": 13,
+        "converged": 47,
+        "failed": 17,
+        "iteration_limit": 1,
+        "oscillating": 24,
+        "stable_plateau": 2
+      },
+      "validation": {
+        "complete": 75,
+        "unavailable": 17,
+        "too_few_events": 28
+      },
+      "failed_windows": {
+        "one_sided": 20,
+        "full": 15,
+        "partial": 3,
+        "gap_or_edge": 4
+      },
+      "additional_windows_with_expansion": 0,
+      "transitions": {
+        "blind_to_fixed": {
+          "paired": 103,
+          "deeper": 68,
+          "higher_snr": 18,
+          "event_count_changed": 75,
+          "median_change_ppm": 11.23593227195731,
+          "median_snr_change": -3.3722012238403636
+        },
+        "fixed_to_once": {
+          "paired": 103,
+          "deeper": 33,
+          "higher_snr": 49,
+          "event_count_changed": 0,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        },
+        "once_to_iterative": {
+          "paired": 103,
+          "deeper": 45,
+          "higher_snr": 55,
+          "event_count_changed": 10,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.1864990038930756
+        }
+      },
+      "deeper": 80,
+      "higher_snr": 26,
+      "before": 54,
+      "after": 52,
+      "preferred": 54,
+      "paired": 51,
+      "lost_timing": 0,
+      "lost_preferred": 0,
+      "preferred_selected": 61,
+      "depth_coverage": {
+        "measurement_ppm": {
+          "1": 16,
+          "2": 26
+        },
+        "combined_ppm": {
+          "1": 18,
+          "2": 40
+        }
+      },
+      "shift": {
+        "tested": 120,
+        "positive": 66,
+        "deeper": 61,
+        "snr_at_least_8": 7,
+        "validation": {
+          "complete": 49,
+          "unavailable": 54,
+          "too_few_events": 8,
+          "incomplete": 9
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 70,
+            "deeper": 69,
+            "higher_snr": 69,
+            "event_count_changed": 0,
+            "median_change_ppm": 9.722484634433481,
+            "median_snr_change": 0.9648706945756931
+          },
+          "once_to_iterative": {
+            "paired": 66,
+            "deeper": 50,
+            "higher_snr": 50,
+            "event_count_changed": 11,
+            "median_change_ppm": 5.463252869930546,
+            "median_snr_change": 0.43126925477286726
+          }
+        }
+      },
+      "period": {
+        "tested": 120,
+        "positive": 87,
+        "deeper": 68,
+        "snr_at_least_8": 35,
+        "validation": {
+          "incomplete": 34,
+          "unavailable": 33,
+          "too_few_events": 15,
+          "complete": 38
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 87,
+            "deeper": 76,
+            "higher_snr": 77,
+            "event_count_changed": 0,
+            "median_change_ppm": 8.541254923222219,
+            "median_snr_change": 0.7187952753371435
+          },
+          "once_to_iterative": {
+            "paired": 87,
+            "deeper": 64,
+            "higher_snr": 60,
+            "event_count_changed": 12,
+            "median_change_ppm": 4.974808651470042,
+            "median_snr_change": 0.4421424927979025
+          }
+        }
+      },
+      "harmonic": {
+        "tested": 120,
+        "positive": 87,
+        "deeper": 67,
+        "snr_at_least_8": 57,
+        "validation": {
+          "complete": 61,
+          "too_few_events": 24,
+          "unavailable": 33,
+          "incomplete": 2
+        },
+        "transitions": {
+          "fixed_to_once": {
+            "paired": 87,
+            "deeper": 35,
+            "higher_snr": 38,
+            "event_count_changed": 0,
+            "median_change_ppm": 0.0,
+            "median_snr_change": 0.0
+          },
+          "once_to_iterative": {
+            "paired": 87,
+            "deeper": 31,
+            "higher_snr": 32,
+            "event_count_changed": 2,
+            "median_change_ppm": 0.0,
+            "median_snr_change": 0.0
+          }
+        }
+      }
+    },
+    "null": {
+      "trials": 60,
+      "primary": 60,
+      "fallback": 48,
+      "reliability": {
+        "unstable": 33,
+        "reliable": 12,
+        "limited": 9,
+        "unsupported": 6
+      },
+      "reasons": {
+        "support_changed": 9,
+        "configuration_sensitive": 8,
+        "inconsistent_depths": 21,
+        "oscillating": 16,
+        "dominant_event": 1,
+        "weak_prediction": 9,
+        "too_few_events": 5,
+        "no_noise_floor": 5,
+        "grid_boundary": 2,
+        "insufficient_support": 6
+      },
+      "stability": {
+        "support_changed": 9,
+        "converged": 24,
+        "oscillating": 16,
+        "grid_boundary": 3,
+        "failed": 6,
+        "stable_plateau": 2
+      },
+      "validation": {
+        "complete": 35,
+        "too_few_events": 19,
+        "unavailable": 6
+      },
+      "failed_windows": {
+        "one_sided": 8,
+        "gap_or_edge": 1,
+        "full": 4,
+        "partial": 1
+      },
+      "additional_windows_with_expansion": 0,
+      "transitions": {
+        "blind_to_fixed": {
+          "paired": 54,
+          "deeper": 30,
+          "higher_snr": 15,
+          "event_count_changed": 35,
+          "median_change_ppm": 4.284298509990556,
+          "median_snr_change": -1.7637711207379971
+        },
+        "fixed_to_once": {
+          "paired": 54,
+          "deeper": 20,
+          "higher_snr": 26,
+          "event_count_changed": 0,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        },
+        "once_to_iterative": {
+          "paired": 54,
+          "deeper": 21,
+          "higher_snr": 24,
+          "event_count_changed": 9,
+          "median_change_ppm": 0.0,
+          "median_snr_change": 0.0
+        }
+      },
+      "deeper": 34,
+      "higher_snr": 13
+    }
+  },
+  "catalog": {
+    "16 Cyg A": {
+      "reference": null,
+      "before": false,
+      "after": false,
+      "preferred": false,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "dominant_event",
+        "inconsistent_depths"
+      ]
+    },
+    "HAT-P-7": {
+      "reference": "HAT-P-7 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "budget",
+      "reliability": "unstable",
+      "reasons": [
+        "inconsistent_depths",
+        "configuration_sensitive"
+      ]
+    },
+    "Kepler-10": {
+      "reference": "Kepler-10 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "oscillating",
+      "validation": "budget",
+      "reliability": "unstable",
+      "reasons": [
+        "oscillating"
+      ]
+    },
+    "Kepler-17": {
+      "reference": "Kepler-17 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "budget",
+      "reliability": "unstable",
+      "reasons": [
+        "inconsistent_depths",
+        "configuration_sensitive"
+      ]
+    },
+    "pi Men": {
+      "reference": "pi Men c",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "oscillating",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "oscillating"
+      ]
+    },
+    "Kepler-6": {
+      "reference": "Kepler-6 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "inconsistent_depths",
+        "configuration_sensitive"
+      ]
+    },
+    "WASP-121": {
+      "reference": "WASP-121 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "configuration_sensitive"
+      ]
+    },
+    "Kepler-5": {
+      "reference": "Kepler-5 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "inconsistent_depths"
+      ]
+    },
+    "WASP-4": {
+      "reference": "WASP-4 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "support_changed",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "support_changed"
+      ]
+    },
+    "Kepler-7": {
+      "reference": "Kepler-7 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "unstable",
+      "reasons": [
+        "configuration_sensitive"
+      ]
+    },
+    "WASP-5": {
+      "reference": "WASP-5 b",
+      "before": true,
+      "after": true,
+      "preferred": true,
+      "stability": "converged",
+      "validation": "complete",
+      "reliability": "reliable",
+      "reasons": []
+    }
+  },
+  "checks": {
+    "complete_cohorts": true,
+    "preserved_supported": true,
+    "preferred_retains_matches": true,
+    "catalog_retained": true,
+    "failures_fall_back": true
+  }
+}

@@ -40,12 +40,23 @@ from .noise import NoiseCharacterizer
 from .normalization import MedianNormalization, NormalizationStrategy, normalize
 from .pipeline import Pipeline
 from .quality import preprocess
+from .refinement import (
+    BoxRefiner,
+    CandidateRefiner,
+    RefinementContext,
+    predict_windows,
+    reconstructed_curve,
+    refine_candidates,
+    refine_path,
+)
 from .regression import FitWindow, RobustLocalRegression, TimeAwareTrendEstimator
 
 __all__ = [
     "AsymmetricWeighting",
     "BLSDetector",
     "BiweightEstimator",
+    "BoxRefiner",
+    "CandidateRefiner",
     "ConfigurationEvaluation",
     "ContextDetector",
     "CurveStage",
@@ -66,6 +77,7 @@ __all__ = [
     "NumericalCurve",
     "Pipeline",
     "ProvisionalMask",
+    "RefinementContext",
     "RobustLocalRegression",
     "ScaleResult",
     "TimeAwareTrendEstimator",
@@ -79,7 +91,11 @@ __all__ = [
     "harmonic_ratio",
     "normalize",
     "period_grid",
+    "predict_windows",
     "preprocess",
     "rank_scales",
+    "reconstructed_curve",
+    "refine_candidates",
+    "refine_path",
     "search_scales",
 ]
