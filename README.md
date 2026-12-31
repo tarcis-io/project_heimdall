@@ -161,3 +161,20 @@ the interfaces without running a broker.
 comparisons and uncertainty diagnostics. Use `candidate.preferred` for
 parameter estimates and the original handoff for detection decisions.
 Run `make reliability` to reproduce the [acceptance report](benchmarks/v8/report.json).
+
+## Candidate vetting
+
+[Phase 9](docs/vetting.md) measures eclipse consistency, alternative periods,
+shape, secondary signals and observational artifacts. Review flags preserve
+every detection decision. Run `make phase9 VETTING_WORKERS=4` for offline
+diagnostics and interval experiments. The separate `make vetting-retention`
+command replays the previous cohorts and may download pinned archive files.
+
+### Secondary significance and interval calibration
+
+[Phase 9.1](docs/vetting-calibration.md) adds per-event secondary diagnostics,
+independent null calibration and depth interval validation. The raw evidence
+and original candidate order remain available. See the [acceptance report](benchmarks/v9_1/report.json)
+and the [experimental profiles](benchmarks/v9_1/profiles.json).
+Use `make phase91 PHASE91_WORKERS=4` for the full offline experiments and
+archive replay. Additional archive products may require network access.

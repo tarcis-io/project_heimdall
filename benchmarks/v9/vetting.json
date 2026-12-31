@@ -1,0 +1,281 @@
+{
+  "settings": {
+    "contrast_limit": 3.0,
+    "phase_bins": 40,
+    "min_per_group": 2,
+    "max_windows": 2048
+  },
+  "catalog": [
+    {
+      "target": "KIC 10661783",
+      "period": 1.2312139871178516,
+      "events": 67,
+      "secondary": {
+        "phase": 0.5,
+        "duration_hours": 4.0,
+        "depth_ppm": 78191.40085239818,
+        "error_ppm": 173.52521519523148,
+        "events": 67,
+        "depth_ratio": 0.5359411101507525
+      },
+      "review": [
+        "secondary",
+        "inverted",
+        "boundaries",
+        "quality"
+      ],
+      "inconclusive": [],
+      "preserved": true
+    },
+    {
+      "target": "HAT-P-7",
+      "period": 2.204898623788928,
+      "events": 38,
+      "secondary": {
+        "phase": 0.5,
+        "duration_hours": 3.0,
+        "depth_ppm": 53.74727333241115,
+        "error_ppm": 4.768841280794627,
+        "events": 37,
+        "depth_ratio": 0.008680751268898458
+      },
+      "review": [
+        "secondary",
+        "inverted",
+        "boundaries",
+        "quality"
+      ],
+      "inconclusive": [],
+      "preserved": true
+    },
+    {
+      "target": "pi Men",
+      "period": 6.267450894339213,
+      "events": 5,
+      "secondary": {
+        "phase": 0.95,
+        "duration_hours": 3.0,
+        "depth_ppm": 20.78942674771378,
+        "error_ppm": 6.266736520457642,
+        "events": 4,
+        "depth_ratio": 0.0949447925533986
+      },
+      "review": [
+        "secondary",
+        "inverted"
+      ],
+      "inconclusive": [],
+      "preserved": true
+    },
+    {
+      "target": "WASP-121",
+      "period": 1.2748925653122405,
+      "events": 17,
+      "secondary": {
+        "phase": 0.5,
+        "duration_hours": 2.5,
+        "depth_ppm": 456.59257215417233,
+        "error_ppm": 78.54485829232866,
+        "events": 18,
+        "depth_ratio": 0.030265506306819307
+      },
+      "review": [
+        "secondary",
+        "inverted",
+        "boundaries"
+      ],
+      "inconclusive": [],
+      "preserved": true
+    },
+    {
+      "target": "WASP-5",
+      "period": 1.6284959088644708,
+      "events": 14,
+      "secondary": {
+        "phase": 0.625,
+        "duration_hours": 1.0,
+        "depth_ppm": 377.079418473994,
+        "error_ppm": 141.3208068039402,
+        "events": 16,
+        "depth_ratio": 0.02992607821818117
+      },
+      "review": [
+        "inverted",
+        "boundaries"
+      ],
+      "inconclusive": [],
+      "preserved": true
+    }
+  ],
+  "cohorts": {
+    "Kepler-binary-block": {
+      "trials": 10,
+      "review": {
+        "secondary": 10,
+        "inverted": 10,
+        "boundaries": 10,
+        "quality": 10
+      },
+      "inconclusive": {}
+    },
+    "Kepler-binary-correlated": {
+      "trials": 10,
+      "review": {
+        "secondary": 10,
+        "inverted": 10,
+        "boundaries": 10,
+        "quality": 10
+      },
+      "inconclusive": {}
+    },
+    "Kepler-half-block": {
+      "trials": 10,
+      "review": {
+        "odd_even": 10,
+        "aliases": 10,
+        "boundaries": 10,
+        "quality": 10,
+        "inverted": 1
+      },
+      "inconclusive": {}
+    },
+    "Kepler-half-correlated": {
+      "trials": 10,
+      "review": {
+        "odd_even": 10,
+        "aliases": 10,
+        "boundaries": 10,
+        "quality": 10,
+        "secondary": 2
+      },
+      "inconclusive": {}
+    },
+    "Kepler-noise-block": {
+      "trials": 10,
+      "review": {
+        "aliases": 1,
+        "missing": 4,
+        "boundaries": 7,
+        "quality": 10,
+        "outliers": 2,
+        "shape": 5,
+        "baseline": 6,
+        "secondary": 2,
+        "timing": 1,
+        "inverted": 2,
+        "odd_even_duration": 2
+      },
+      "inconclusive": {
+        "shape": 3,
+        "odd_even": 1,
+        "odd_even_duration": 1
+      }
+    },
+    "Kepler-noise-correlated": {
+      "trials": 10,
+      "review": {
+        "shape": 6,
+        "quality": 10,
+        "baseline": 4,
+        "missing": 3,
+        "boundaries": 8,
+        "odd_even_duration": 2,
+        "outliers": 3,
+        "inverted": 1,
+        "timing": 1,
+        "secondary": 1
+      },
+      "inconclusive": {
+        "shape": 3
+      }
+    },
+    "TESS-binary-block": {
+      "trials": 10,
+      "review": {
+        "secondary": 10,
+        "inverted": 10,
+        "odd_even": 1
+      },
+      "inconclusive": {}
+    },
+    "TESS-binary-correlated": {
+      "trials": 10,
+      "review": {
+        "secondary": 10,
+        "inverted": 10
+      },
+      "inconclusive": {}
+    },
+    "TESS-half-block": {
+      "trials": 10,
+      "review": {
+        "odd_even": 10,
+        "boundaries": 10,
+        "inverted": 1
+      },
+      "inconclusive": {}
+    },
+    "TESS-half-correlated": {
+      "trials": 10,
+      "review": {
+        "odd_even": 10,
+        "boundaries": 10,
+        "secondary": 2,
+        "inverted": 1
+      },
+      "inconclusive": {}
+    },
+    "TESS-noise-block": {
+      "trials": 10,
+      "review": {
+        "boundaries": 7,
+        "secondary": 5,
+        "shape": 6,
+        "inverted": 4,
+        "baseline": 1
+      },
+      "inconclusive": {
+        "odd_even": 9,
+        "early_late": 9,
+        "odd_even_duration": 9,
+        "timing": 9,
+        "aliases": 5,
+        "missing": 5,
+        "shape": 2,
+        "quality": 1,
+        "outliers": 1,
+        "baseline": 1
+      }
+    },
+    "TESS-noise-correlated": {
+      "trials": 10,
+      "review": {
+        "secondary": 7,
+        "boundaries": 9,
+        "inverted": 5,
+        "missing": 1,
+        "shape": 5,
+        "baseline": 1,
+        "aliases": 1
+      },
+      "inconclusive": {
+        "odd_even": 7,
+        "early_late": 7,
+        "odd_even_duration": 7,
+        "timing": 7,
+        "aliases": 1,
+        "missing": 1,
+        "shape": 1,
+        "quality": 1,
+        "outliers": 1,
+        "baseline": 1
+      }
+    }
+  },
+  "checks": {
+    "handoff_preserved": true,
+    "binary_secondary": true,
+    "synthetic_signals": true,
+    "complete": true
+  }
+}

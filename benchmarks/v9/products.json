@@ -1,0 +1,14 @@
+[
+  {
+    "target": "KIC 10661783",
+    "mission": "Kepler",
+    "catalog_id": "10661783",
+    "sector_or_quarter": 2,
+    "split": "validation",
+    "category": "eclipsing_binary",
+    "filename": "kplr010661783-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010661783/kplr010661783-2009259160929_llc.fits",
+    "sha256": "810ff7ba65ec29f0172f84e3e8b28ca1c60d7fcfdd697a59fc193a290d1d93d6",
+    "reference": "https://iopscience.iop.org/article/10.3847/1538-3881/aa8fd6"
+  }
+]

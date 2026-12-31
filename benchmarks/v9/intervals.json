@@ -1,0 +1,3997 @@
+{
+  "summary": {
+    "Kepler": {
+      "profile": {
+        "domain": "Kepler-primary-v9",
+        "samples": 56,
+        "state": "experimental",
+        "factors": [
+          1.7152345524682924,
+          3.613980659338489,
+          3.817311727116337
+        ]
+      },
+      "validation": {
+        "n": 62,
+        "median_bias_ppm": -5.90247158977985,
+        "median_z": -0.29137848682486756,
+        "mad_sigma": 1.13896608022553,
+        "within_combined": [
+          34,
+          52
+        ],
+        "covered": [
+          51,
+          60,
+          60
+        ],
+        "median_half_width_ppm": [
+          41.25809757910613,
+          86.93036557444586,
+          91.82127278195873
+        ]
+      },
+      "by_rating": {
+        "limited": {
+          "n": 18,
+          "median_bias_ppm": -5.34750119661166,
+          "median_z": -0.3527916826878943,
+          "mad_sigma": 1.017274867425763,
+          "within_combined": [
+            9,
+            14
+          ],
+          "covered": [
+            14,
+            17,
+            17
+          ],
+          "median_half_width_ppm": [
+            39.22584105247326,
+            82.64842304273989,
+            87.29841807356877
+          ]
+        },
+        "reliable": {
+          "n": 22,
+          "median_bias_ppm": -3.4918760578700443,
+          "median_z": -0.14428650821277306,
+          "mad_sigma": 1.1628942543420449,
+          "within_combined": [
+            14,
+            19
+          ],
+          "covered": [
+            18,
+            22,
+            22
+          ],
+          "median_half_width_ppm": [
+            65.52113114432792,
+            138.05231499845218,
+            145.81946354289877
+          ]
+        },
+        "unstable": {
+          "n": 22,
+          "median_bias_ppm": -8.166060372438466,
+          "median_z": -0.3431817370761993,
+          "mad_sigma": 1.1378050612421657,
+          "within_combined": [
+            11,
+            19
+          ],
+          "covered": [
+            19,
+            21,
+            21
+          ],
+          "median_half_width_ppm": [
+            39.98685294205639,
+            84.25186686709749,
+            88.99207542579514
+          ]
+        }
+      },
+      "bootstrap": {
+        "tested": 16,
+        "usable": 16,
+        "draws": 512,
+        "fits": 510,
+        "within_sigma": [
+          11,
+          14
+        ]
+      }
+    },
+    "TESS": {
+      "profile": {
+        "domain": "TESS-primary-v9",
+        "samples": 61,
+        "state": "experimental",
+        "factors": [
+          1.8780323048286494,
+          3.3226615855033588,
+          4.750541702374771
+        ]
+      },
+      "validation": {
+        "n": 62,
+        "median_bias_ppm": -2.142077403737929,
+        "median_z": -0.22633131346663293,
+        "mad_sigma": 1.6519198426062462,
+        "within_combined": [
+          29,
+          42
+        ],
+        "covered": [
+          41,
+          51,
+          59
+        ],
+        "median_half_width_ppm": [
+          24.814075882633688,
+          43.901681831034786,
+          62.76798433299512
+        ]
+      },
+      "by_rating": {
+        "limited": {
+          "n": 14,
+          "median_bias_ppm": -7.111828904781788,
+          "median_z": -0.5707088583713009,
+          "mad_sigma": 1.7845500153185274,
+          "within_combined": [
+            8,
+            10
+          ],
+          "covered": [
+            10,
+            10,
+            13
+          ],
+          "median_half_width_ppm": [
+            26.577873685208235,
+            47.02223688652644,
+            67.22956627391486
+          ]
+        },
+        "reliable": {
+          "n": 15,
+          "median_bias_ppm": -1.6362020651804698,
+          "median_z": -0.1679450085179092,
+          "mad_sigma": 1.2481638316121542,
+          "within_combined": [
+            9,
+            11
+          ],
+          "covered": [
+            11,
+            14,
+            14
+          ],
+          "median_half_width_ppm": [
+            40.50249777502404,
+            71.65802905945554,
+            102.45234026906067
+          ]
+        },
+        "unstable": {
+          "n": 33,
+          "median_bias_ppm": -2.0025901060752176,
+          "median_z": -0.221062777378748,
+          "mad_sigma": 2.169697770647564,
+          "within_combined": [
+            12,
+            21
+          ],
+          "covered": [
+            20,
+            27,
+            32
+          ],
+          "median_half_width_ppm": [
+            21.592469040586593,
+            38.20193467006073,
+            54.61882863825484
+          ]
+        }
+      },
+      "bootstrap": {
+        "tested": 14,
+        "usable": 14,
+        "draws": 448,
+        "fits": 448,
+        "within_sigma": [
+          7,
+          11
+        ]
+      }
+    }
+  },
+  "trials": [
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200600,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200600,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200601,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200601,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200602,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200602,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200603,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200603,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200604,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200604,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200605,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200605,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200606,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200606,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200607,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200607,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200608,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200608,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200609,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200609,
+      "noise": "correlated",
+      "error": 0.6888811880823908,
+      "sigma": 8.975837794985301,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200610,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200610,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200611,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200611,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200612,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200612,
+      "noise": "correlated",
+      "error": -11.564835730304253,
+      "sigma": 6.195620940726654,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200613,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200613,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200614,
+      "noise": "correlated",
+      "error": 11.150109702851182,
+      "sigma": 21.350547264652377,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200614,
+      "noise": "correlated",
+      "error": -34.138649927095514,
+      "sigma": 15.280374130744736,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200615,
+      "noise": "correlated",
+      "error": -21.053204765553005,
+      "sigma": 12.27424245579509,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200615,
+      "noise": "correlated",
+      "error": -42.62033685833427,
+      "sigma": 18.140140912862254,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200616,
+      "noise": "correlated",
+      "error": 0.8177262988741631,
+      "sigma": 11.21104093640675,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200616,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200617,
+      "noise": "correlated",
+      "error": 21.82988809738015,
+      "sigma": 16.764681071698785,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200617,
+      "noise": "correlated",
+      "error": 31.354568207886587,
+      "sigma": 8.271854664741479,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200618,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200618,
+      "noise": "correlated",
+      "error": -24.092020149579355,
+      "sigma": 8.155421752643466,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200619,
+      "noise": "correlated",
+      "error": 18.98719640552929,
+      "sigma": 24.00192648813255,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200619,
+      "noise": "correlated",
+      "error": -4.456294112220121,
+      "sigma": 11.782079712826878,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200620,
+      "noise": "correlated",
+      "error": -40.15990807199012,
+      "sigma": 13.206789958306484,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200620,
+      "noise": "correlated",
+      "error": 5.3061884543463975,
+      "sigma": 11.75533339463024,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200621,
+      "noise": "correlated",
+      "error": -20.732356894425777,
+      "sigma": 9.545506847306944,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200621,
+      "noise": "correlated",
+      "error": 26.96923165362898,
+      "sigma": 17.740651160750865,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200622,
+      "noise": "correlated",
+      "error": -46.83018049828024,
+      "sigma": 12.361215599792308,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200622,
+      "noise": "correlated",
+      "error": -2.7418643400718565,
+      "sigma": 23.810146836453974,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200623,
+      "noise": "correlated",
+      "error": -33.114752901408224,
+      "sigma": 12.42278826482728,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200623,
+      "noise": "correlated",
+      "error": -49.50628269401136,
+      "sigma": 28.807857377903858,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200624,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200624,
+      "noise": "correlated",
+      "error": -9.520660131267164,
+      "sigma": 11.578213454003905,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200625,
+      "noise": "correlated",
+      "error": -21.284201048520572,
+      "sigma": 18.663255504576732,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200625,
+      "noise": "correlated",
+      "error": -17.999258949185332,
+      "sigma": 15.583126452424944,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200626,
+      "noise": "correlated",
+      "error": -7.285896543084618,
+      "sigma": 22.22621564581128,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200626,
+      "noise": "correlated",
+      "error": 58.254986229356746,
+      "sigma": 19.92351662104785,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200627,
+      "noise": "correlated",
+      "error": -79.90471796048746,
+      "sigma": 61.0569233253422,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200627,
+      "noise": "correlated",
+      "error": -58.17448087441687,
+      "sigma": 34.204310661617455,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200628,
+      "noise": "correlated",
+      "error": -43.516766700001654,
+      "sigma": 11.399846229711757,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200628,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200629,
+      "noise": "correlated",
+      "error": -22.052639830127077,
+      "sigma": 25.813685969863073,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200629,
+      "noise": "correlated",
+      "error": -29.77280761906536,
+      "sigma": 6.176181271814589,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200630,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200630,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200631,
+      "noise": "block",
+      "error": 73.52506139934327,
+      "sigma": 28.542505950949796,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200631,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200632,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200632,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200633,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200633,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200634,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200634,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200635,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200635,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200636,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200636,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200637,
+      "noise": "block",
+      "error": -12.515244682276176,
+      "sigma": 10.517177424063169,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200637,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200638,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200638,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200639,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200639,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200640,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200640,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200641,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200641,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200642,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200642,
+      "noise": "block",
+      "error": 11.953047420942994,
+      "sigma": 12.352953070918307,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200643,
+      "noise": "block",
+      "error": -5.135480167583864,
+      "sigma": 9.375351178380221,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200643,
+      "noise": "block",
+      "error": -14.621648773438352,
+      "sigma": 25.12949878304202,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200644,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200644,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200645,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200645,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200646,
+      "noise": "block",
+      "error": -3.557886376315082,
+      "sigma": 14.010251123100614,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200646,
+      "noise": "block",
+      "error": -11.507664361998053,
+      "sigma": 19.39453229661895,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200647,
+      "noise": "block",
+      "error": -14.405120670435252,
+      "sigma": 10.6600626609326,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200647,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200648,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200648,
+      "noise": "block",
+      "error": 27.249431823473287,
+      "sigma": 36.964759746845516,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200649,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200649,
+      "noise": "block",
+      "error": -15.29704206842905,
+      "sigma": 25.50453104849139,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200650,
+      "noise": "block",
+      "error": -37.98995748899256,
+      "sigma": 24.11550752008943,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200650,
+      "noise": "block",
+      "error": 39.93618331305004,
+      "sigma": 13.41091950440109,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200651,
+      "noise": "block",
+      "error": -9.22202642977777,
+      "sigma": 15.732130097872467,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200651,
+      "noise": "block",
+      "error": 18.653850677619516,
+      "sigma": 17.553466034699476,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200652,
+      "noise": "block",
+      "error": -30.407790305108733,
+      "sigma": 23.835631056964694,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200652,
+      "noise": "block",
+      "error": 8.082091823736107,
+      "sigma": 36.224075943322866,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200653,
+      "noise": "block",
+      "error": 22.991294337082877,
+      "sigma": 52.19244691911089,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200653,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200654,
+      "noise": "block",
+      "error": -39.0813885315913,
+      "sigma": 14.355441157539028,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200654,
+      "noise": "block",
+      "error": -56.30790997601571,
+      "sigma": 29.982396911512772,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200655,
+      "noise": "block",
+      "error": -5.666241571721457,
+      "sigma": 51.35251235516507,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200655,
+      "noise": "block",
+      "error": 23.170744269163947,
+      "sigma": 10.22089887414717,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200656,
+      "noise": "block",
+      "error": -46.27850629101897,
+      "sigma": 21.232951453286006,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200656,
+      "noise": "block",
+      "error": 11.192960030826725,
+      "sigma": 19.900915825708942,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200657,
+      "noise": "block",
+      "error": -72.91043067913972,
+      "sigma": 55.25200449524255,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200657,
+      "noise": "block",
+      "error": 14.523383117027493,
+      "sigma": 33.76616597367203,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200658,
+      "noise": "block",
+      "error": -17.12856359570219,
+      "sigma": 54.45491345801575,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200658,
+      "noise": "block",
+      "error": -76.03890761398361,
+      "sigma": 42.53275310374537,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200659,
+      "noise": "block",
+      "error": -39.57919515218316,
+      "sigma": 20.565596331545795,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200659,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200660,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200660,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200661,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200661,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200662,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200662,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200663,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200663,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200664,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200664,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200665,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200665,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200666,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200666,
+      "noise": "correlated",
+      "error": -4.52156190035015,
+      "sigma": 12.827154884743901,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200667,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200667,
+      "noise": "correlated",
+      "error": -20.73181317830955,
+      "sigma": 10.550394490756483,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200668,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200668,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200669,
+      "noise": "correlated",
+      "error": -3.3214532832003556,
+      "sigma": 19.61571357241533,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200669,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200670,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200670,
+      "noise": "correlated",
+      "error": 9.173820994401538,
+      "sigma": 6.361887117037332,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200671,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200671,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200672,
+      "noise": "correlated",
+      "error": -21.731015375969605,
+      "sigma": 12.154510969122644,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200672,
+      "noise": "correlated",
+      "error": 1.8738613805970488,
+      "sigma": 11.15395615789264,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200673,
+      "noise": "correlated",
+      "error": -23.17768218176292,
+      "sigma": 9.772653941579497,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200673,
+      "noise": "correlated",
+      "error": -1.9666459623255719,
+      "sigma": 8.724918287784917,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200674,
+      "noise": "correlated",
+      "error": -16.27974488418431,
+      "sigma": 12.094360261201201,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200674,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200675,
+      "noise": "correlated",
+      "error": 47.50232997527988,
+      "sigma": 13.181302632630688,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200675,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200676,
+      "noise": "correlated",
+      "error": -8.023647950183658,
+      "sigma": 11.573515811010964,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200676,
+      "noise": "correlated",
+      "error": 168.48205648776224,
+      "sigma": 55.061543169193506,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200677,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200677,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200678,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200678,
+      "noise": "correlated",
+      "error": -13.963906882962874,
+      "sigma": 10.739604801981335,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200679,
+      "noise": "correlated",
+      "error": 55.35152359220683,
+      "sigma": 57.88158206498299,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200679,
+      "noise": "correlated",
+      "error": 46.15497445487108,
+      "sigma": 30.799262589572173,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200680,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200680,
+      "noise": "correlated",
+      "error": -10.338151319732674,
+      "sigma": 12.33033408784765,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200681,
+      "noise": "correlated",
+      "error": -18.73067956853447,
+      "sigma": 12.440397447437332,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200681,
+      "noise": "correlated",
+      "error": 57.93437202800169,
+      "sigma": 19.530809976887294,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200682,
+      "noise": "correlated",
+      "error": 34.26190782568381,
+      "sigma": 23.58630932239772,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200682,
+      "noise": "correlated",
+      "error": 21.769970866503513,
+      "sigma": 6.551967543575619,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200683,
+      "noise": "correlated",
+      "error": -28.00801915497874,
+      "sigma": 21.21288893890839,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200683,
+      "noise": "correlated",
+      "error": -28.439072586816224,
+      "sigma": 27.30248858908907,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200684,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200684,
+      "noise": "correlated",
+      "error": -9.42292093874994,
+      "sigma": 12.208235021538375,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200685,
+      "noise": "correlated",
+      "error": -106.21349913564245,
+      "sigma": 52.46434341326166,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200685,
+      "noise": "correlated",
+      "error": 9.756926357074917,
+      "sigma": 7.732749415105114,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200686,
+      "noise": "correlated",
+      "error": 55.191618404616065,
+      "sigma": 69.82291101040694,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200686,
+      "noise": "correlated",
+      "error": -13.162701463897065,
+      "sigma": 11.967593136924517,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200687,
+      "noise": "correlated",
+      "error": -35.30266007034561,
+      "sigma": 24.17381091570955,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200687,
+      "noise": "correlated",
+      "error": -47.038076815274735,
+      "sigma": 31.320622756111405,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200688,
+      "noise": "correlated",
+      "error": -76.08145655524277,
+      "sigma": 21.05198221209321,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200688,
+      "noise": "correlated",
+      "error": -88.29926019848688,
+      "sigma": 29.239997049839545,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200689,
+      "noise": "correlated",
+      "error": 72.81423531557789,
+      "sigma": 52.630921409133975,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200689,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200690,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200690,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200691,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200691,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200692,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200692,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200693,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200693,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200694,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200694,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200695,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200695,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200696,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200696,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200697,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200697,
+      "noise": "block",
+      "error": 0.47927978595882337,
+      "sigma": 5.4808813826872536,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200698,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200698,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200699,
+      "noise": "block",
+      "error": 45.731028304063585,
+      "sigma": 21.384284676194316,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200699,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200700,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200700,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200701,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200701,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200702,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200702,
+      "noise": "block",
+      "error": 11.106862669008251,
+      "sigma": 11.967474300211252,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200703,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200703,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200704,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200704,
+      "noise": "block",
+      "error": 14.678079713981333,
+      "sigma": 7.719211576126791,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200705,
+      "noise": "block",
+      "error": -5.35572498197007,
+      "sigma": 21.23036587778932,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200705,
+      "noise": "block",
+      "error": 1.6909457568383175,
+      "sigma": 23.494951592855944,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200706,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200706,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200707,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200707,
+      "noise": "block",
+      "error": 3.7266691451433758,
+      "sigma": 5.070962561074209,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200708,
+      "noise": "block",
+      "error": -32.437956003772,
+      "sigma": 24.721453423168892,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200708,
+      "noise": "block",
+      "error": 20.835377830208813,
+      "sigma": 33.201740400677735,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200709,
+      "noise": "block",
+      "error": -36.659630576473944,
+      "sigma": 10.038123658174381,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200709,
+      "noise": "block",
+      "error": 22.105767417957395,
+      "sigma": 16.257495701637716,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200710,
+      "noise": "block",
+      "error": -35.88954216932018,
+      "sigma": 68.44636401539731,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200710,
+      "noise": "block",
+      "error": 10.852089323110533,
+      "sigma": 9.172998996624278,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200711,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200711,
+      "noise": "block",
+      "error": -73.71666587102601,
+      "sigma": 15.51752841874337,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200712,
+      "noise": "block",
+      "error": -34.10067862502598,
+      "sigma": 63.97986860648691,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200712,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200713,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200713,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200714,
+      "noise": "block",
+      "error": -72.25856771297856,
+      "sigma": 66.5897615015464,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200714,
+      "noise": "block",
+      "error": -29.646219919076316,
+      "sigma": 12.092839431734902,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200715,
+      "noise": "block",
+      "error": -23.587670266999226,
+      "sigma": 19.27927801524608,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200715,
+      "noise": "block",
+      "error": 7.044810505064447,
+      "sigma": 24.85533048822018,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200716,
+      "noise": "block",
+      "error": -21.626396245920887,
+      "sigma": 67.61879237837351,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200716,
+      "noise": "block",
+      "error": 44.23788945084971,
+      "sigma": 26.221773071426753,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200717,
+      "noise": "block",
+      "error": -58.74241724701437,
+      "sigma": 10.18945330650211,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200717,
+      "noise": "block",
+      "error": 10.57523276915083,
+      "sigma": 33.223195384711644,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200718,
+      "noise": "block",
+      "error": -10.598209407851868,
+      "sigma": 53.592490637922765,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200718,
+      "noise": "block",
+      "error": -126.14907544450296,
+      "sigma": 10.20257726356543,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "training",
+      "seed": 2200719,
+      "noise": "block",
+      "error": -43.463279417731655,
+      "sigma": 30.09308138928188,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "training",
+      "seed": 1200719,
+      "noise": "block",
+      "error": -130.14960703971929,
+      "sigma": 33.116414352071914,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201200,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201200,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201201,
+      "noise": "correlated",
+      "error": 0.31012387179956136,
+      "sigma": 8.790538805671552,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201201,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201202,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201202,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201203,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201203,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201204,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201204,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201205,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201205,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201206,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201206,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201207,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201207,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201208,
+      "noise": "correlated",
+      "error": 45.730688337342144,
+      "sigma": 22.5902916282575,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 10,
+        "sigma_ppm": 27.766283092164734
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201208,
+      "noise": "correlated",
+      "error": 27.779887322154735,
+      "sigma": 9.982638780799073,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 94,
+        "sigma_ppm": 9.391952770017436
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201209,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201209,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201210,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201210,
+      "noise": "correlated",
+      "error": -26.662304786773035,
+      "sigma": 5.415792892386013,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201211,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201211,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201212,
+      "noise": "correlated",
+      "error": -0.7822693566470775,
+      "sigma": 24.63755543042487,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 30,
+        "block_samples": 2,
+        "sigma_ppm": 22.310024196859572
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201212,
+      "noise": "correlated",
+      "error": 4.155988306586892,
+      "sigma": 14.644652404170618,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 21,
+        "sigma_ppm": 9.964341352328278
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201213,
+      "noise": "correlated",
+      "error": -4.315867125148458,
+      "sigma": 10.817388513261065,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201213,
+      "noise": "correlated",
+      "error": 46.82323746427758,
+      "sigma": 11.937175150092756,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201214,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201214,
+      "noise": "correlated",
+      "error": 29.57055935080018,
+      "sigma": 8.882134699836953,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201215,
+      "noise": "correlated",
+      "error": -6.338896241375551,
+      "sigma": 23.20226828717325,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201215,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201216,
+      "noise": "correlated",
+      "error": 17.777228314286475,
+      "sigma": 12.292387922686672,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 15,
+        "sigma_ppm": 17.431979011752926
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201216,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201217,
+      "noise": "correlated",
+      "error": 29.346781863037904,
+      "sigma": 12.271218119645907,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201217,
+      "noise": "correlated",
+      "error": 25.281111038810877,
+      "sigma": 36.29810760944332,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201218,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201218,
+      "noise": "correlated",
+      "error": -7.981027020209183,
+      "sigma": 7.054198148804736,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201219,
+      "noise": "correlated",
+      "error": 19.726743916648616,
+      "sigma": 46.05124748333393,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201219,
+      "noise": "correlated",
+      "error": -4.268118948435699,
+      "sigma": 9.977351242443326,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201220,
+      "noise": "correlated",
+      "error": -20.995643881193814,
+      "sigma": 56.48303681499301,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 6,
+        "sigma_ppm": 41.14464998241505
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201220,
+      "noise": "correlated",
+      "error": 2.8466969306810483,
+      "sigma": 21.030472544374806,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 90,
+        "sigma_ppm": 17.585445450853555
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201221,
+      "noise": "correlated",
+      "error": 14.653585559687826,
+      "sigma": 24.322276446690292,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201221,
+      "noise": "correlated",
+      "error": -1.123160108972968,
+      "sigma": 52.90092467554281,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201222,
+      "noise": "correlated",
+      "error": 114.0996083934258,
+      "sigma": 69.46114776692393,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201222,
+      "noise": "correlated",
+      "error": -20.35391055238381,
+      "sigma": 12.181882778691126,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201223,
+      "noise": "correlated",
+      "error": -47.98064649197363,
+      "sigma": 16.918117858020125,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201223,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201224,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201224,
+      "noise": "correlated",
+      "error": -27.035699367682582,
+      "sigma": 29.77877465562796,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 30,
+        "sigma_ppm": 32.210980340127314
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201225,
+      "noise": "correlated",
+      "error": 76.74602042273636,
+      "sigma": 49.50251331044357,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201225,
+      "noise": "correlated",
+      "error": 15.972708907964034,
+      "sigma": 24.615425968135813,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201226,
+      "noise": "correlated",
+      "error": -36.4000143751033,
+      "sigma": 57.64676009485247,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201226,
+      "noise": "correlated",
+      "error": -11.666941851506067,
+      "sigma": 8.486910118648108,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201227,
+      "noise": "correlated",
+      "error": -73.81831956687529,
+      "sigma": 21.095816686935382,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201227,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201228,
+      "noise": "correlated",
+      "error": -47.00780718402871,
+      "sigma": 66.7533576748442,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 15,
+        "sigma_ppm": 65.24971857365095
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201228,
+      "noise": "correlated",
+      "error": -23.347984566823015,
+      "sigma": 35.38399648227327,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 180,
+        "sigma_ppm": 16.9563879683509
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201229,
+      "noise": "correlated",
+      "error": 19.198517457908792,
+      "sigma": 53.0750001014855,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201229,
+      "noise": "correlated",
+      "error": 39.56659919812728,
+      "sigma": 10.939663267470777,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201230,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201230,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201231,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201231,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201232,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201232,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201233,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201233,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201234,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201234,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201235,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201235,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201236,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201236,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201237,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201237,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201238,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201238,
+      "noise": "block",
+      "error": 4.656740548048077,
+      "sigma": 14.456292240408137,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201239,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201239,
+      "noise": "block",
+      "error": -1.6362020651804698,
+      "sigma": 6.907865628047496,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201240,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201240,
+      "noise": "block",
+      "error": 18.386509578072292,
+      "sigma": 21.537160857539007,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 205,
+        "sigma_ppm": 11.666345852213418
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201241,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201241,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201242,
+      "noise": "block",
+      "error": -36.820459653496926,
+      "sigma": 26.510079201909857,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201242,
+      "noise": "block",
+      "error": -12.588761691878318,
+      "sigma": 13.847665702033312,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201243,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201243,
+      "noise": "block",
+      "error": 47.391276549380194,
+      "sigma": 21.56645424622739,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201244,
+      "noise": "block",
+      "error": 97.5445095746432,
+      "sigma": 59.360125313843845,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 5,
+        "sigma_ppm": 37.52312850944699
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201244,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201245,
+      "noise": "block",
+      "error": -24.598441649392555,
+      "sigma": 23.14787403080723,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201245,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201246,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201246,
+      "noise": "block",
+      "error": -40.01694839652606,
+      "sigma": 13.462579838653243,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201247,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201247,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201248,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201248,
+      "noise": "block",
+      "error": -6.2426307893543935,
+      "sigma": 12.963031498099252,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 25,
+        "sigma_ppm": 9.15662608783545
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201249,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201249,
+      "noise": "block",
+      "error": 8.475264641705678,
+      "sigma": 11.221349984179268,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201250,
+      "noise": "block",
+      "error": -28.683071130408223,
+      "sigma": 12.222607167177868,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201250,
+      "noise": "block",
+      "error": 26.334684472717868,
+      "sigma": 37.04486824118947,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201251,
+      "noise": "block",
+      "error": 32.203258052144065,
+      "sigma": 47.52028434682114,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201251,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201252,
+      "noise": "block",
+      "error": -13.31091569139977,
+      "sigma": 10.13242986180385,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 19,
+        "sigma_ppm": 15.474048296901888
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201252,
+      "noise": "block",
+      "error": 55.871256574413906,
+      "sigma": 49.01332599096573,
+      "rating": "reliable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 180,
+        "sigma_ppm": 42.37467994227776
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201253,
+      "noise": "block",
+      "error": -17.3163808754868,
+      "sigma": 15.57446774691096,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201253,
+      "noise": "block",
+      "error": -18.578103052779397,
+      "sigma": 5.429266775956055,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201254,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201254,
+      "noise": "block",
+      "error": -30.35271125617544,
+      "sigma": 30.875188357427856,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201255,
+      "noise": "block",
+      "error": -20.822332016833457,
+      "sigma": 22.191928687687277,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201255,
+      "noise": "block",
+      "error": -3.4014851090215643,
+      "sigma": 9.788235103779604,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201256,
+      "noise": "block",
+      "error": -59.07000239457807,
+      "sigma": 14.968994402336836,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 7,
+        "sigma_ppm": 15.759634927349953
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201256,
+      "noise": "block",
+      "error": -10.586898936625516,
+      "sigma": 21.747775139627482,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 102,
+        "sigma_ppm": 36.6123709309393
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201257,
+      "noise": "block",
+      "error": 43.948425189511454,
+      "sigma": 51.882406454151116,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201257,
+      "noise": "block",
+      "error": 84.30940272041812,
+      "sigma": 29.499997034157413,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201258,
+      "noise": "block",
+      "error": 22.33732201617579,
+      "sigma": 65.88499824807165,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201258,
+      "noise": "block",
+      "error": 22.62585636114784,
+      "sigma": 7.7903559357565415,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201259,
+      "noise": "block",
+      "error": -93.6711434071915,
+      "sigma": 59.48092005292925,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201259,
+      "noise": "block",
+      "error": 30.117525011031603,
+      "sigma": 23.397280075791972,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201260,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201260,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201261,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201261,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201262,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201262,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201263,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201263,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201264,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201264,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201265,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201265,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201266,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201266,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201267,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201267,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201268,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201268,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201269,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201269,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201270,
+      "noise": "correlated",
+      "error": -8.936367090883664,
+      "sigma": 11.876847474913447,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201270,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201271,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201271,
+      "noise": "correlated",
+      "error": 27.481316693156543,
+      "sigma": 6.219118385499223,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201272,
+      "noise": "correlated",
+      "error": -12.284827386932307,
+      "sigma": 16.750732607453717,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 2,
+        "sigma_ppm": 19.527403108404044
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201272,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201273,
+      "noise": "correlated",
+      "error": 7.492243808560232,
+      "sigma": 19.28802013370914,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201273,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201274,
+      "noise": "correlated",
+      "error": -11.06170857814152,
+      "sigma": 10.830663897208684,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201274,
+      "noise": "correlated",
+      "error": -32.25694333066613,
+      "sigma": 10.743544615457527,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201275,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201275,
+      "noise": "correlated",
+      "error": -14.127239737504567,
+      "sigma": 8.07625035793616,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201276,
+      "noise": "correlated",
+      "error": -1.116685217206026,
+      "sigma": 24.03477627405604,
+      "rating": "reliable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 18,
+        "sigma_ppm": 21.564732882155152
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201276,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201277,
+      "noise": "correlated",
+      "error": 62.53843695511756,
+      "sigma": 29.283487844531503,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201277,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201278,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201278,
+      "noise": "correlated",
+      "error": -82.89712472458979,
+      "sigma": 22.719971911948377,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201279,
+      "noise": "correlated",
+      "error": 4.819895163488582,
+      "sigma": 48.84853702138022,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201279,
+      "noise": "correlated",
+      "error": 20.862013946410457,
+      "sigma": 8.016358437206486,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201280,
+      "noise": "correlated",
+      "error": -4.356106151847769,
+      "sigma": 21.489880061199813,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 7,
+        "sigma_ppm": 21.077710992981658
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201280,
+      "noise": "correlated",
+      "error": 25.7783379306602,
+      "sigma": 31.796459236690506,
+      "rating": "reliable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 79,
+        "sigma_ppm": 20.86921582815469
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201281,
+      "noise": "correlated"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201281,
+      "noise": "correlated",
+      "error": -21.27484168062921,
+      "sigma": 11.287998589152268,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201282,
+      "noise": "correlated",
+      "error": -20.82603626601906,
+      "sigma": 60.721250591393506,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201282,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201283,
+      "noise": "correlated",
+      "error": 44.12117431990032,
+      "sigma": 56.467987719458385,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201283,
+      "noise": "correlated",
+      "error": 9.570076546284042,
+      "sigma": 6.768267291022174,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201284,
+      "noise": "correlated",
+      "error": -71.69957768826589,
+      "sigma": 64.79777419245369,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 2,
+        "sigma_ppm": 44.257176613368465
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201284,
+      "noise": "correlated",
+      "error": -26.672160889805923,
+      "sigma": 6.625642063452863,
+      "rating": "limited",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 32,
+        "sigma_ppm": 5.19598030826246
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201285,
+      "noise": "correlated",
+      "error": -44.13455026297447,
+      "sigma": 44.71130641191656,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201285,
+      "noise": "correlated",
+      "error": -16.332853353339374,
+      "sigma": 11.497389573688233,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201286,
+      "noise": "correlated",
+      "error": -5.466046938184149,
+      "sigma": 28.878749301422886,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201286,
+      "noise": "correlated",
+      "error": -9.554244110309355,
+      "sigma": 41.25323970929574,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201287,
+      "noise": "correlated",
+      "error": -49.01869888651515,
+      "sigma": 25.42737650413441,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201287,
+      "noise": "correlated",
+      "error": -2.0025901060752176,
+      "sigma": 9.058920410848588,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201288,
+      "noise": "correlated",
+      "error": -14.749106369670471,
+      "sigma": 56.55452624807636,
+      "rating": "reliable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 16,
+        "sigma_ppm": 38.134253370168295
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201288,
+      "noise": "correlated"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201289,
+      "noise": "correlated",
+      "error": 60.095465027943646,
+      "sigma": 50.64261152657225,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201289,
+      "noise": "correlated",
+      "error": 100.9239856034635,
+      "sigma": 9.387197281193592,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201290,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201290,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201291,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201291,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201292,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201292,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201293,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201293,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201294,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201294,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201295,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201295,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201296,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201296,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201297,
+      "noise": "block",
+      "error": -3.337265074743101,
+      "sigma": 9.99577856717824,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201297,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201298,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201298,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201299,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201299,
+      "noise": "block",
+      "error": -25.319194960415814,
+      "sigma": 14.799282638782225,
+      "rating": "limited"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201300,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201300,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201301,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201301,
+      "noise": "block",
+      "error": -2.28156470140064,
+      "sigma": 13.5851891135981,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201302,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201302,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201303,
+      "noise": "block",
+      "error": 25.672797604103977,
+      "sigma": 15.173669345031728,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201303,
+      "noise": "block",
+      "error": -5.793535959552713,
+      "sigma": 10.287746656749636,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201304,
+      "noise": "block",
+      "error": -10.585801351847664,
+      "sigma": 28.09335053557588,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 4,
+        "sigma_ppm": 25.168040459150657
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201304,
+      "noise": "block",
+      "error": 2.84025058958656,
+      "sigma": 30.512877425202504,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 106,
+        "sigma_ppm": 18.012886143122227
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201305,
+      "noise": "block",
+      "error": 3.5134416734640865,
+      "sigma": 24.07304375526187,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201305,
+      "noise": "block",
+      "error": 15.965658316052952,
+      "sigma": 14.613692306380806,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201306,
+      "noise": "block",
+      "error": 4.108911796896393,
+      "sigma": 19.384793565124248,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201306,
+      "noise": "block",
+      "error": -12.224829351614545,
+      "sigma": 15.402614856703789,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201307,
+      "noise": "block",
+      "error": -1.5177051775559391,
+      "sigma": 15.284460840527892,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201307,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201308,
+      "noise": "block"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201308,
+      "noise": "block",
+      "error": -34.061013364283326,
+      "sigma": 8.926296749506765,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 25,
+        "sigma_ppm": 10.508426253702432
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201309,
+      "noise": "block",
+      "error": 17.27225961972772,
+      "sigma": 25.911329454579924,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201309,
+      "noise": "block",
+      "error": -24.215343035260503,
+      "sigma": 23.979861294850267,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201310,
+      "noise": "block",
+      "error": -7.395753653993268,
+      "sigma": 23.891535046884474,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201310,
+      "noise": "block",
+      "error": -59.34595064432904,
+      "sigma": 35.230521901069054,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201311,
+      "noise": "block",
+      "error": -85.99538749726145,
+      "sigma": 50.54164224078013,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201311,
+      "noise": "block",
+      "error": 2.4418091619242546,
+      "sigma": 14.23646904627779,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201312,
+      "noise": "block",
+      "error": 11.32248681184933,
+      "sigma": 20.94321516727899,
+      "rating": "reliable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 18,
+        "sigma_ppm": 17.514850703713165
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201312,
+      "noise": "block"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201313,
+      "noise": "block",
+      "error": -68.96036182119047,
+      "sigma": 14.4600056248812,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201313,
+      "noise": "block",
+      "error": -1.1445822826745484,
+      "sigma": 16.589181698229254,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201314,
+      "noise": "block",
+      "error": -21.394086335723387,
+      "sigma": 20.36297821578063,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201314,
+      "noise": "block",
+      "error": 19.853115359015078,
+      "sigma": 6.321136661348314,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201315,
+      "noise": "block",
+      "error": -54.82149070778951,
+      "sigma": 21.24911308871723,
+      "rating": "unstable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201315,
+      "noise": "block",
+      "error": -1.5026746467131034,
+      "sigma": 10.259309736444013,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201316,
+      "noise": "block",
+      "error": -0.9285435628161167,
+      "sigma": 22.733986674927475,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 5,
+        "sigma_ppm": 21.727885428435837
+      }
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201316,
+      "noise": "block",
+      "error": -17.721594951391126,
+      "sigma": 33.620491722107516,
+      "rating": "unstable",
+      "bootstrap": {
+        "draws": 32,
+        "fits": 32,
+        "block_samples": 66,
+        "sigma_ppm": 31.878453399210727
+      }
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201317,
+      "noise": "block",
+      "error": -61.239321606731096,
+      "sigma": 57.96236683498814,
+      "rating": "limited"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201317,
+      "noise": "block",
+      "error": -63.105424616848495,
+      "sigma": 6.2069533265954915,
+      "rating": "reliable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201318,
+      "noise": "block",
+      "error": -55.96315131384165,
+      "sigma": 50.381770340670606,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201318,
+      "noise": "block",
+      "error": -31.32276142925241,
+      "sigma": 12.810573478874144,
+      "rating": "unstable"
+    },
+    {
+      "mission": "Kepler",
+      "split": "validation",
+      "seed": 2201319,
+      "noise": "block",
+      "error": -31.273996935143032,
+      "sigma": 13.956546428992535,
+      "rating": "reliable"
+    },
+    {
+      "mission": "TESS",
+      "split": "validation",
+      "seed": 1201319,
+      "noise": "block"
+    }
+  ]
+}

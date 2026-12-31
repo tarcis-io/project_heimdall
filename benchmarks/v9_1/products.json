@@ -1,0 +1,44 @@
+[
+  {
+    "target": "TIC 309658221",
+    "mission": "TESS",
+    "catalog_id": "309658221",
+    "sector_or_quarter": 1,
+    "split": "validation",
+    "filename": "tess2018206045859-s0001-0000000309658221-0120-s_lc.fits",
+    "sha256": "758dc80727eca6edd498ae50ccec9ab80e766f21b7748dc1aef1d6b2689a4900",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/0965/8221/tess2018206045859-s0001-0000000309658221-0120-s_lc.fits",
+    "reference": "https://iopscience.iop.org/article/10.3847/1538-3881/ab1a3b",
+    "period_days": 7.59,
+    "epoch": 2458334.8123962246,
+    "hours": 6.0
+  },
+  {
+    "target": "AI Phe",
+    "mission": "TESS",
+    "catalog_id": "102069549",
+    "sector_or_quarter": 2,
+    "split": "validation",
+    "filename": "tess2018234235059-s0002-0000000102069549-0121-s_lc.fits",
+    "sha256": "08e0f6cbc9f19ce6948d1c56fed6ae3e65ba65807e67a0d8fe6675ee3cec3045",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0001/0206/9549/tess2018234235059-s0002-0000000102069549-0121-s_lc.fits",
+    "reference": "https://www.astro.keele.ac.uk/jkt/pubs/2020MNRAS.498..332M.pdf",
+    "period_days": 24.59,
+    "epoch": 2458362.823114254,
+    "hours": 10.0
+  },
+  {
+    "target": "EBLM J0247–51",
+    "mission": "TESS",
+    "catalog_id": "231275247",
+    "sector_or_quarter": 2,
+    "split": "validation",
+    "filename": "tess2018234235059-s0002-0000000231275247-0121-s_lc.fits",
+    "sha256": "203595c26f21134050294d2a488c9dfbd66ecfed9016d54bc08e46e1141a258b",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0002/3127/5247/tess2018234235059-s0002-0000000231275247-0121-s_lc.fits",
+    "reference": "https://academic.oup.com/view-large/506554423",
+    "period_days": 4.007899,
+    "epoch": 2459087.5593,
+    "hours": 4.0
+  }
+]

@@ -133,3 +133,53 @@ reliability:
 	uv run --locked python -m benchmarks.refinement --workers $(REFINEMENT_WORKERS) > "$(RELIABILITY_DIR)/trials.jsonl"
 	uv run --locked python -m benchmarks.refinement --archive > "$(RELIABILITY_DIR)/catalog.jsonl"
 	uv run --locked python -m benchmarks.reliability "$(RELIABILITY_DIR)/trials.jsonl" "$(RELIABILITY_DIR)/catalog.jsonl" > "$(RELIABILITY_DIR)/report.json"
+
+# Phase 9 diagnostics use only checksum-pinned offline observations.
+VETTING_WORKERS ?= 1
+VETTING_DIR ?= benchmarks/cache/vetting
+.PHONY: vetting depth-intervals phase9
+depth-intervals:
+	mkdir -p "$(VETTING_DIR)"
+	uv run --locked python -m benchmarks.depth_intervals --workers $(VETTING_WORKERS) > "$(VETTING_DIR)/intervals.json"
+
+vetting:
+	mkdir -p "$(VETTING_DIR)"
+	uv run --locked python -m benchmarks.vetting --workers $(VETTING_WORKERS) > "$(VETTING_DIR)/vetting.json"
+
+phase9: depth-intervals vetting
+
+# Full prior cohorts may require downloading additional pinned MAST products.
+.PHONY: vetting-retention
+vetting-retention:
+	mkdir -p "$(VETTING_DIR)"
+	uv run --locked python -m benchmarks.vetting_retention --workers $(VETTING_WORKERS) > "$(VETTING_DIR)/retention.json"
+
+# Phase 9.1 population studies are independent of the fast, offline CI suite.
+PHASE91_DIR ?= benchmarks/cache/phase91
+PHASE91_WORKERS ?= 1
+.PHONY: phase91-population phase91-null phase91-signals phase91-bootstrap phase91-archive phase91-report phase91
+phase91-population:
+	mkdir -p "$(PHASE91_DIR)"
+	uv run --locked python -m benchmarks.vetting_population --workers $(PHASE91_WORKERS) > "$(PHASE91_DIR)/population.jsonl"
+
+phase91-null: phase91-population
+	uv run --locked python -m benchmarks.secondary_controls --workers $(PHASE91_WORKERS) --population "$(PHASE91_DIR)/population.jsonl" > "$(PHASE91_DIR)/null.jsonl"
+
+phase91-signals:
+	mkdir -p "$(PHASE91_DIR)"
+	uv run --locked python -m benchmarks.secondary_controls --workers $(PHASE91_WORKERS) > "$(PHASE91_DIR)/injections.jsonl"
+
+phase91-bootstrap:
+	mkdir -p "$(PHASE91_DIR)"
+	uv run --locked python -m benchmarks.vetting_bootstrap --workers $(PHASE91_WORKERS) > "$(PHASE91_DIR)/bootstrap.jsonl"
+
+phase91-archive:
+	mkdir -p "$(PHASE91_DIR)"
+	uv run --locked python -m benchmarks.secondary_archive > "$(PHASE91_DIR)/archive.json"
+	$(MAKE) vetting vetting-retention VETTING_DIR="$(PHASE91_DIR)" VETTING_WORKERS=$(PHASE91_WORKERS)
+
+phase91-report:
+	uv run --locked python -m benchmarks.secondary_report "$(PHASE91_DIR)"
+
+phase91: phase91-null phase91-signals phase91-bootstrap phase91-archive
+	$(MAKE) phase91-report

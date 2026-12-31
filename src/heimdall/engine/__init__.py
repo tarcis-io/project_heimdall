@@ -50,6 +50,15 @@ from .refinement import (
     refine_path,
 )
 from .regression import FitWindow, RobustLocalRegression, TimeAwareTrendEstimator
+from .vetting import (
+    DiagnosticCheck,
+    calibrate_depth,
+    inspect_candidate,
+    interval_coverage,
+    secondary_scan,
+    significance,
+    vet_candidates,
+)
 
 __all__ = [
     "AsymmetricWeighting",
@@ -63,6 +72,7 @@ __all__ = [
     "DEFAULT_FAMILIES",
     "DetectionContext",
     "Detector",
+    "DiagnosticCheck",
     "DetrendMethod",
     "Detrender",
     "DetrendingEvaluation",
@@ -85,10 +95,13 @@ __all__ = [
     "TrendEstimator",
     "WindowFit",
     "associate",
+    "calibrate_depth",
     "detrend_scales",
     "efficiencies",
     "evaluate_detrending",
     "harmonic_ratio",
+    "inspect_candidate",
+    "interval_coverage",
     "normalize",
     "period_grid",
     "predict_windows",
@@ -98,4 +111,7 @@ __all__ = [
     "refine_candidates",
     "refine_path",
     "search_scales",
+    "secondary_scan",
+    "significance",
+    "vet_candidates",
 ]

@@ -173,3 +173,26 @@ catalog references. The regression checks both digests before analysis.
 Both observations include a one-sided transit window and a gap. The tests
 exercise both parameter fallback and use of the refined fit. The original
 v1 development manifest and the reserved evaluation split are unchanged.
+
+## Phase 9 eclipsing binary
+
+The [v9 manifest](../../benchmarks/v9/products.json) pins the original
+Kepler Q2 long-cadence FITS observation of KIC 10661783 from MAST, including
+the archive URL, catalog identification and SHA-256 digest. This separate
+validation fixture has 4,354 rows. The blind-search regression uses PDCSAP
+flux and verifies the secondary eclipse at half phase. The same diagnostic
+pipeline runs on the prior planet references. Neither the reserved
+evaluation binary nor its data enter the tests.
+
+## Phase 9.1 secondary support
+
+The [Phase 9.1 manifest](../../benchmarks/v9_1/products.json) pins three
+unmodified SPOC two-minute PDCSAP files by MAST URL, TIC ID, sector and
+SHA-256. TIC 309658221 (sector 1) exercises a repeated secondary.
+AI Phe (sector 2) exercises insufficient primary support. Their observation
+lengths are 20,076 and 19,737 rows. The approximate periods follow the
+linked literature. For these two stars the epochs are the times of minimum normalized flux
+in the products, and the widths are fixed diagnostic choices. These
+given-ephemeris tests make no claim of blind recovery. EBLM J0247–51 (sector 2, 19,737 rows) uses the published epoch and period,
+with a fixed four-hour box, to test a shallower secondary. None of these
+targets trains an empirical profile.

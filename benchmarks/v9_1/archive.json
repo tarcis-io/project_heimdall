@@ -1,0 +1,374 @@
+[
+  {
+    "target": "TIC 309658221",
+    "primary": 3,
+    "support": "measured",
+    "winners": {
+      "unrestricted": {
+        "signal": {
+          "phase": 0.5,
+          "duration_hours": 3.0,
+          "depth_ppm": 14222.522342502098,
+          "error_ppm": 226.5930198279693,
+          "events": 2,
+          "depth_ratio": 0.42805290609302227
+        },
+        "events": [
+          {
+            "cycle": -1,
+            "depth_ppm": 14449.115362330067,
+            "measurement_ppm": 122.06690832414087,
+            "band_error_ppm": 384.38891955624854,
+            "samples": 90,
+            "contribution": 0.5079659927532976,
+            "omitted_depth_ppm": 13995.929322674128
+          },
+          {
+            "cycle": 1,
+            "depth_ppm": 13995.929322674128,
+            "measurement_ppm": 121.95277374254567,
+            "band_error_ppm": 482.4767500769305,
+            "samples": 90,
+            "contribution": 0.49203400724670243,
+            "omitted_depth_ppm": 14449.115362330067
+          }
+        ],
+        "support": "very_limited",
+        "duration_floor_ppm": 486.91088821793176,
+        "regularized_ppm": 447.1405257624183,
+        "effective_events": 1.9994924725004075,
+        "dominance": 0.5079659927532976,
+        "max_omission_change_ppm": 226.59301982796933,
+        "split_depths_ppm": null
+      },
+      "targeted": {
+        "signal": {
+          "phase": 0.5,
+          "duration_hours": 3.0,
+          "depth_ppm": 14222.522342502098,
+          "error_ppm": 226.5930198279693,
+          "events": 2,
+          "depth_ratio": 0.42805290609302227
+        },
+        "events": [
+          {
+            "cycle": -1,
+            "depth_ppm": 14449.115362330067,
+            "measurement_ppm": 122.06690832414087,
+            "band_error_ppm": 384.38891955624854,
+            "samples": 90,
+            "contribution": 0.5079659927532976,
+            "omitted_depth_ppm": 13995.929322674128
+          },
+          {
+            "cycle": 1,
+            "depth_ppm": 13995.929322674128,
+            "measurement_ppm": 121.95277374254567,
+            "band_error_ppm": 482.4767500769305,
+            "samples": 90,
+            "contribution": 0.49203400724670243,
+            "omitted_depth_ppm": 14449.115362330067
+          }
+        ],
+        "support": "very_limited",
+        "duration_floor_ppm": 486.91088821793176,
+        "regularized_ppm": 447.1405257624183,
+        "effective_events": 1.9994924725004075,
+        "dominance": 0.5079659927532976,
+        "max_omission_change_ppm": 226.59301982796933,
+        "split_depths_ppm": null
+      },
+      "secondary_excluded": {
+        "signal": {
+          "phase": 0.3,
+          "duration_hours": 6.0,
+          "depth_ppm": -277.8045768468962,
+          "error_ppm": 59.102173747332735,
+          "events": 2,
+          "depth_ratio": -0.00836103846994106
+        },
+        "events": [
+          {
+            "cycle": -1,
+            "depth_ppm": -321.0191662990081,
+            "measurement_ppm": 83.73816075614579,
+            "band_error_ppm": 171.22741948599088,
+            "samples": 178,
+            "contribution": 0.5777787571799587,
+            "omitted_depth_ppm": -234.58998739478437
+          },
+          {
+            "cycle": 0,
+            "depth_ppm": -234.58998739478432,
+            "measurement_ppm": 83.42774238715505,
+            "band_error_ppm": 149.37519614659044,
+            "samples": 180,
+            "contribution": 0.42222124282004114,
+            "omitted_depth_ppm": -321.01916629900813
+          }
+        ],
+        "support": "very_limited",
+        "duration_floor_ppm": 397.3035321059339,
+        "regularized_ppm": 356.3406946833503,
+        "effective_events": 1.9527471505320912,
+        "dominance": 0.5777787571799587,
+        "max_omission_change_ppm": 43.21458945211191,
+        "split_depths_ppm": null
+      }
+    }
+  },
+  {
+    "target": "AI Phe",
+    "primary": 1,
+    "support": "inconclusive",
+    "winners": {
+      "unrestricted": {
+        "signal": {
+          "phase": 0.725,
+          "duration_hours": 5.0,
+          "depth_ppm": 1293.8226047385924,
+          "error_ppm": 517.3931477749359,
+          "events": 2,
+          "depth_ratio": 0.003037524763969332
+        },
+        "events": [
+          {
+            "cycle": -1,
+            "depth_ppm": 776.4294569636565,
+            "measurement_ppm": 35.3738316964222,
+            "band_error_ppm": 110.31732997816862,
+            "samples": 149,
+            "contribution": 0.300052516519654,
+            "omitted_depth_ppm": 1811.2157525135283
+          },
+          {
+            "cycle": 0,
+            "depth_ppm": 1811.2157525135285,
+            "measurement_ppm": 35.902641199900074,
+            "band_error_ppm": 100.42386278132548,
+            "samples": 144,
+            "contribution": 0.6999474834803461,
+            "omitted_depth_ppm": 776.4294569636563
+          }
+        ],
+        "support": "very_limited",
+        "duration_floor_ppm": 3255.903436974354,
+        "regularized_ppm": 2921.346416739039,
+        "effective_events": 1.7242628143355183,
+        "dominance": 0.6999474834803461,
+        "max_omission_change_ppm": 517.3931477749361,
+        "split_depths_ppm": null
+      },
+      "targeted": null,
+      "secondary_excluded": null
+    }
+  },
+  {
+    "target": "EBLM J0247\u201351",
+    "primary": 6,
+    "support": "measured",
+    "winners": {
+      "unrestricted": {
+        "signal": {
+          "phase": 0.5,
+          "duration_hours": 4.0,
+          "depth_ppm": 1063.5762231127887,
+          "error_ppm": 64.57556966278172,
+          "events": 4,
+          "depth_ratio": 0.047254653596727675
+        },
+        "events": [
+          {
+            "cycle": -183,
+            "depth_ppm": 870.9085871086986,
+            "measurement_ppm": 69.49689475704719,
+            "band_error_ppm": 71.4110733557794,
+            "samples": 118,
+            "contribution": 0.20471231120600691,
+            "omitted_depth_ppm": 1127.7987684474854
+          },
+          {
+            "cycle": -182,
+            "depth_ppm": 1110.0288976526595,
+            "measurement_ppm": 68.69846178382176,
+            "band_error_ppm": 72.37695721391,
+            "samples": 120,
+            "contribution": 0.2609189810589966,
+            "omitted_depth_ppm": 1048.091998266165
+          },
+          {
+            "cycle": -179,
+            "depth_ppm": 1130.684789194314,
+            "measurement_ppm": 68.65040409218734,
+            "band_error_ppm": 73.55725918370257,
+            "samples": 120,
+            "contribution": 0.2657742728314096,
+            "omitted_depth_ppm": 1041.2067010856138
+          },
+          {
+            "cycle": -177,
+            "depth_ppm": 1142.682618495483,
+            "measurement_ppm": 70.15560374923618,
+            "band_error_ppm": 82.4052182156374,
+            "samples": 116,
+            "contribution": 0.2685944349035869,
+            "omitted_depth_ppm": 1037.2074246518907
+          }
+        ],
+        "support": "moderate",
+        "duration_floor_ppm": 700.9249981964094,
+        "regularized_ppm": 531.5332841316397,
+        "effective_events": 3.9562473917319285,
+        "dominance": 0.2685944349035869,
+        "max_omission_change_ppm": 64.22254533469663,
+        "split_depths_ppm": [
+          990.468742380679,
+          1136.6837038448984
+        ]
+      },
+      "targeted": {
+        "signal": {
+          "phase": 0.5,
+          "duration_hours": 4.0,
+          "depth_ppm": 1063.5762231127887,
+          "error_ppm": 64.57556966278172,
+          "events": 4,
+          "depth_ratio": 0.047254653596727675
+        },
+        "events": [
+          {
+            "cycle": -183,
+            "depth_ppm": 870.9085871086986,
+            "measurement_ppm": 69.49689475704719,
+            "band_error_ppm": 71.4110733557794,
+            "samples": 118,
+            "contribution": 0.20471231120600691,
+            "omitted_depth_ppm": 1127.7987684474854
+          },
+          {
+            "cycle": -182,
+            "depth_ppm": 1110.0288976526595,
+            "measurement_ppm": 68.69846178382176,
+            "band_error_ppm": 72.37695721391,
+            "samples": 120,
+            "contribution": 0.2609189810589966,
+            "omitted_depth_ppm": 1048.091998266165
+          },
+          {
+            "cycle": -179,
+            "depth_ppm": 1130.684789194314,
+            "measurement_ppm": 68.65040409218734,
+            "band_error_ppm": 73.55725918370257,
+            "samples": 120,
+            "contribution": 0.2657742728314096,
+            "omitted_depth_ppm": 1041.2067010856138
+          },
+          {
+            "cycle": -177,
+            "depth_ppm": 1142.682618495483,
+            "measurement_ppm": 70.15560374923618,
+            "band_error_ppm": 82.4052182156374,
+            "samples": 116,
+            "contribution": 0.2685944349035869,
+            "omitted_depth_ppm": 1037.2074246518907
+          }
+        ],
+        "support": "moderate",
+        "duration_floor_ppm": 700.9249981964094,
+        "regularized_ppm": 531.5332841316397,
+        "effective_events": 3.9562473917319285,
+        "dominance": 0.2685944349035869,
+        "max_omission_change_ppm": 64.22254533469663,
+        "split_depths_ppm": [
+          990.468742380679,
+          1136.6837038448984
+        ]
+      },
+      "secondary_excluded": {
+        "signal": {
+          "phase": 0.7,
+          "duration_hours": 4.0,
+          "depth_ppm": -151.76005810403825,
+          "error_ppm": 59.479950617539835,
+          "events": 7,
+          "depth_ratio": -0.006742693959946764
+        },
+        "events": [
+          {
+            "cycle": -183,
+            "depth_ppm": -0.23818512628892563,
+            "measurement_ppm": 68.87420799989712,
+            "band_error_ppm": 73.4824926439511,
+            "samples": 119,
+            "contribution": 0.00022396750534012195,
+            "omitted_depth_ppm": -177.0137036003298
+          },
+          {
+            "cycle": -182,
+            "depth_ppm": -398.22740435169203,
+            "measurement_ppm": 69.4215849621944,
+            "band_error_ppm": 66.3733428810309,
+            "samples": 120,
+            "contribution": 0.37445662414088093,
+            "omitted_depth_ppm": -110.68216706276262
+          },
+          {
+            "cycle": -181,
+            "depth_ppm": 0.5801621125733902,
+            "measurement_ppm": 68.68208989066183,
+            "band_error_ppm": 67.80938103693596,
+            "samples": 120,
+            "contribution": 0.0005455313817047467,
+            "omitted_depth_ppm": -177.15009480680683
+          },
+          {
+            "cycle": -180,
+            "depth_ppm": -40.84782612767679,
+            "measurement_ppm": 68.68208989066183,
+            "band_error_ppm": 72.10591487598643,
+            "samples": 120,
+            "contribution": 0.038409559232029114,
+            "omitted_depth_ppm": -170.2454301000985
+          },
+          {
+            "cycle": -179,
+            "depth_ppm": -97.41635194560061,
+            "measurement_ppm": 68.87916946330294,
+            "band_error_ppm": 73.03889721882886,
+            "samples": 120,
+            "contribution": 0.09160142643888479,
+            "omitted_depth_ppm": -160.81734246377786
+          },
+          {
+            "cycle": -178,
+            "depth_ppm": -291.6888203021717,
+            "measurement_ppm": 68.87916946330294,
+            "band_error_ppm": 68.99011522825823,
+            "samples": 120,
+            "contribution": 0.27427748506611077,
+            "omitted_depth_ppm": -128.43859773768267
+          },
+          {
+            "cycle": -177,
+            "depth_ppm": -234.48198098741102,
+            "measurement_ppm": 78.46127802175829,
+            "band_error_ppm": 80.10738767452922,
+            "samples": 116,
+            "contribution": 0.22048540623504956,
+            "omitted_depth_ppm": -137.97307095680944
+          }
+        ],
+        "support": "extended",
+        "duration_floor_ppm": 529.8494951245989,
+        "regularized_ppm": 338.2586491263689,
+        "effective_events": 3.6506185734714522,
+        "dominance": 0.37445662414088093,
+        "max_omission_change_ppm": 41.077891041275635,
+        "split_depths_ppm": [
+          -132.62847578846922,
+          -166.10874484071502
+        ]
+      }
+    }
+  }
+]

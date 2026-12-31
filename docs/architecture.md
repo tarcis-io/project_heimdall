@@ -239,3 +239,24 @@ The [Phase 8.1 quality assessment](refinement-quality.md) attaches immutable
 core records to each refinement. Engine validation uses only the original
 curve and the group's own fits. A parameter fallback leaves the handoff
 intact. Archive truth and acceptance checks stay in benchmarks.
+
+### Diagnostic vetting
+
+The [Phase 9 API](vetting.md) consumes the normalized snapshot and the
+immutable refinement result. Public evidence types and interval profiles
+live in core. Engine checks share local measurements, and optional checks
+receive immutable diagnostics. The result references the original handoff
+and group order. No diagnostic changes candidate selection. Benchmark
+code alone uses injection truth, catalog labels, residual resampling and
+calibration splits. The service and worker interfaces are unchanged.
+
+### Vetting calibration
+
+The [Phase 9.1 procedure](vetting-calibration.md) shares the Phase 9 scan
+between diagnostics and calibration. Core records retain signed event
+measurements, competing phase hypotheses, immutable domains and empirical
+null maxima. Engine computes the statistics, with no file access or
+catalog labels. A profile is applied explicitly and cannot alter a
+handoff. Benchmark code manages simulations, archival snapshots, profile
+serialization and validation. Per-candidate diagnostics have no access
+to the flux residuals of other candidates.
