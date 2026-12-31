@@ -3,7 +3,7 @@
 Heimdall is a Python framework for analyzing TESS and Kepler light curves.
 The worker downloads and reads archive light curves. The engine filters
 observations, identifies gaps, normalizes each segment and optionally removes
-slow variability. A separate pipeline accepts injected detectors
+slow variability. It measures noise at configurable durations. A separate pipeline accepts injected detectors
 and tracks jobs in memory. Scientific detectors, an HTTP API and distributed
 execution are planned.
 
@@ -60,14 +60,33 @@ Choose a full window width in days. This example uses 12 hours.
 ```python
 from heimdall.engine import Detrender, NumericalCurve
 
-flattened = Detrender(window_days=0.5)(NumericalCurve(result.curve))
+stage = Detrender(window_days=0.5)
+flattened = stage(NumericalCurve(result.curve))
 estimate = flattened.detrending[-1]
 print(len(estimate.skipped_indices))
 ```
 
 For blind searches, compare [experimental protection strategies](docs/detrending.md#blind-detrending)
 using the [paired recovery benchmarks](docs/recovery.md). The default remains
-one-step biweight with an explicit window. Phase 6 is deferred.
+one-step biweight with an explicit window. See
+[time-aware regression and duration families](docs/detrending.md#time-aware-local-regression)
+and the [Phase 5.2 validation results](docs/sensitivity.md).
+
+## Noise characterization
+
+Measure the [residual noise](docs/noise.md) on a detrended snapshot. The
+report includes per-segment diagnostics and pooled duration statistics.
+
+```python
+from heimdall.engine import NoiseCharacterizer
+
+noise = NoiseCharacterizer()(flattened)
+for duration in noise.durations:
+    print(duration.hours, duration.bins, duration.precision_ppm, duration.beta)
+```
+
+Use `Pipeline(detector, stages=(stage,), noise=NoiseCharacterizer())` to
+include the report in an analysis. Transit search remains deferred.
 
 ## Quality checks
 

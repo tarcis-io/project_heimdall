@@ -2,12 +2,19 @@
 
 import argparse
 import json
+from dataclasses import asdict
 from math import isclose
 from pathlib import Path
 from statistics import median
 
 from heimdall.core import Mission, SegmentWarning, Target
-from heimdall.engine import Detrender, NumericalCurve, normalize, preprocess
+from heimdall.engine import (
+    Detrender,
+    NoiseCharacterizer,
+    NumericalCurve,
+    normalize,
+    preprocess,
+)
 from heimdall.worker import Product, fetch_product
 
 ROOT = Path(__file__).parent
@@ -39,7 +46,9 @@ def main() -> None:
             )
         normalized = normalize(report)
         curve = normalized.curve
-        estimate = Detrender(window_days=0.5)(NumericalCurve(curve)).detrending[0]
+        flattened = Detrender(window_days=0.5)(NumericalCurve(curve))
+        estimate = flattened.detrending[0]
+        noise = NoiseCharacterizer()(flattened)
         if len(curve.times) != report.retained or any(
             not isclose(median(curve.fluxes[s.start : s.stop]), 1.0, rel_tol=1e-14)
             for s in normalized.segments
@@ -50,6 +59,12 @@ def main() -> None:
                 dict(
                     target=entry["target"],
                     **observed,
+                    noise=dict(
+                        config=asdict(noise.config),
+                        samples=noise.samples,
+                        excluded=len(noise.excluded_indices),
+                        durations=[asdict(d) for d in noise.durations],
+                    ),
                     detrending=dict(
                         algorithm=estimate.config.algorithm,
                         version=estimate.config.version,

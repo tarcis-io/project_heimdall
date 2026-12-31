@@ -9,7 +9,7 @@ processes would require a transport adapter.
 | Package | Responsibility | Allowed sibling imports |
 | --- | --- | --- |
 | core | Immutable domain objects, provenance, settings and errors | None |
-| engine | Filter, segment, normalize and detrend observations, compose stages and call a detector | core |
+| engine | Filter, segment, normalize and detrend observations, characterize noise, compose stages and call a detector | core |
 | service | Prepare inputs and assign request IDs | core, optionally engine |
 | worker | Acquire archive products, execute pipelines and track job state | core, engine |
 
@@ -159,3 +159,23 @@ Settings.from_env(os.environ).configure_logging()
 Settings changes the heimdall logger level only when explicitly applied.
 Service and worker records carry a `job_id` field for correlation. Configure
 the host formatter to include it. Keep raw observation arrays out of logs.
+
+## Time-aware stages
+
+The engine dispatches local windows to either a flux-only estimator or a
+[time-aware estimator](detrending.md#time-aware-local-regression). Numerical
+arrays and multi-scale execution stay in the engine. Core stores immutable
+per-cadence model diagnostics in `TrendEstimate` using standard-library types.
+The single-curve pipeline remains unchanged. Multi-scale evaluation is an
+explicit engine operation that returns independent curves. The benchmark
+runners use the worker's existing checksum-verified archive adapter.
+
+## Noise reports
+
+The optional pipeline `noise` component observes the final numerical curve
+after all stages and before the injected detector. It returns a separate
+[noise report](noise.md) and leaves the curve, measurement errors and detector
+contract unchanged. Core defines immutable `NoiseReport`, `SegmentNoise` and
+`DurationNoise` records. The engine computes statistics. The pipeline stores
+the component configuration in `ExecutionMetadata.pipeline.noise` and the
+report in `AnalysisResult.noise`. Both fields default to `None`.

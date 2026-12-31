@@ -2,7 +2,9 @@
 
 import json
 import sys
+from math import sqrt
 from pathlib import Path
+from statistics import fmean, median, stdev
 
 import numpy as np
 from astropy.stats import biweight_location  # type: ignore[import-untyped]
@@ -52,6 +54,48 @@ def trend_anchors(
     return result
 
 
+def noise_reference(
+    times: NDArray[np.float64],
+    flux: NDArray[np.float64],
+    errors: NDArray[np.float64],
+    breaks: NDArray[np.intp],
+    cadence: float,
+) -> dict[str, float]:
+    """Direct median windows and scalar statistics on the longest segment."""
+    group = max(np.split(np.arange(len(times)), breaks + 1), key=len)
+    t = times[group]
+    native = flux[group]
+    baseline = np.array([np.median(native[abs(t - center) <= 0.25]) for center in t])
+    residual = ((native / baseline - 1) * 1e6).tolist()
+    sigma = errors[group] / baseline * 1e6
+    midpoint = median(residual)
+    # Use consecutive three-hour intervals, omitting incomplete/sparse bins.
+    hours = (t - t[0]) * 24
+    means = []
+    counts = []
+    selected = []
+    formal = []
+    for j in range(int((hours[-1] + cadence * 24) / 3)):
+        indices = np.flatnonzero((hours >= 3 * j) & (hours < 3 * (j + 1)))
+        if len(indices) * cadence * 24 >= 2.4:
+            values = [residual[k] for k in indices]
+            counts.append(len(values))
+            means.append(fmean(values))
+            selected.extend(values)
+            formal.append(sum(float(sigma[k]) ** 2 for k in indices) / len(values) ** 2)
+    bin_center = median(means)
+    return dict(
+        scatter=stdev(residual),
+        robust=median(abs(x - midpoint) for x in residual) * 1.482602218505602,
+        bins=len(means),
+        samples=len(selected),
+        precision=stdev(means),
+        robust_precision=median(abs(v - bin_center) for v in means) * 1.482602218505602,
+        white=stdev(selected) * sqrt(fmean(1 / n for n in counts)),
+        measurement=sqrt(fmean(formal)),
+    )
+
+
 def measure(path: Path, count: int, column: str) -> dict[str, object]:
     table = np.fromfile(path, dtype=LAYOUT, count=count, offset=20160)
     if path.parent.name == "tess":
@@ -83,6 +127,13 @@ def measure(path: Path, count: int, column: str) -> dict[str, object]:
     edges = np.r_[0, np.flatnonzero(labels[1:] != labels[:-1]) + 1, count]
     return {
         "mask": mask,
+        "noise": noise_reference(
+            times,
+            table[column][kept].astype(np.float64),
+            error[kept].astype(np.float64),
+            breaks,
+            cadence,
+        ),
         "trend_anchors": trend_anchors(
             times, table[column][kept].astype(np.float64), breaks
         ),

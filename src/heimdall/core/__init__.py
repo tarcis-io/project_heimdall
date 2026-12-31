@@ -10,6 +10,7 @@ from .models import (
     NormalizedLightCurve,
     TransitCandidate,
 )
+from .noise import DurationNoise, NoiseReport, SegmentNoise
 from .normalization import (
     NormalizationMetadata,
     NormalizedSegment,
@@ -42,6 +43,7 @@ __all__ = [
     "AnalysisResult",
     "Cadence",
     "DataProvenance",
+    "DurationNoise",
     "ExecutionMetadata",
     "FluxColumn",
     "HeimdallError",
@@ -50,6 +52,7 @@ __all__ = [
     "JobStatus",
     "LightCurve",
     "Mission",
+    "NoiseReport",
     "NormalizationMetadata",
     "NormalizedLightCurve",
     "NormalizedSegment",
@@ -59,6 +62,7 @@ __all__ = [
     "RawObservation",
     "Rejection",
     "RetryableError",
+    "SegmentNoise",
     "SegmentPolicy",
     "SegmentWarning",
     "Settings",

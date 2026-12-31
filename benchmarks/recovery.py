@@ -74,12 +74,25 @@ def score(
         if supported and detected.any()
         else None,
         "outside_dip_ppm": float(max(0.0, lost[~inside].max()) * 1e6),
+        "outside_brightening_ppm": float(max(0.0, -lost[~inside].min()) * 1e6),
+        "peak_amplification": float(lost[inside].max() / profile.max())
+        if supported
+        else None,
+        "outside_rms_ppm": float(np.sqrt(np.mean(lost[~inside] ** 2)) * 1e6),
         "control_bias_ppm": float(np.median(control.fluxes - 1) * 1e6),
         "mad_ppm": float(
             np.median(abs(control.fluxes - np.median(control.fluxes))) * 1e6
         ),
         "unsupported": float(excluded[inside].mean()),
         "seconds": elapsed,
+        "fallback_fraction": len(injected.detrending[-1].fallbacks) / len(profile),
+        "edge_distortion_ppm": float(
+            np.max(
+                abs(lost - profile)[list(injected.detrending[-1].edge_indices)],
+                initial=0,
+            )
+            * 1e6
+        ),
         "unconverged": float(
             np.mean(
                 [

@@ -11,6 +11,7 @@ from heimdall.core import AnalysisConfig, InvalidInput, TrendEstimate
 
 from .arrays import NumericalCurve
 from .estimators import BiweightEstimator, MedianEstimator, TrendEstimator
+from .regression import FitWindow, TimeAwareTrendEstimator
 
 
 class DetrendMethod(StrEnum):
@@ -28,7 +29,7 @@ class Detrender:
     transit_windows: tuple[tuple[float, float], ...] = ()
     max_gap_days: float | None = None
 
-    estimator: TrendEstimator | None = None
+    estimator: TrendEstimator | TimeAwareTrendEstimator | None = None
     protected_days: float = 0.0
     min_per_side: int = 1
 
@@ -61,7 +62,7 @@ class Detrender:
         object.__setattr__(self, "transit_windows", windows)
 
     @property
-    def strategy(self) -> TrendEstimator:
+    def strategy(self) -> TrendEstimator | TimeAwareTrendEstimator:
         if self.estimator is not None:
             return self.estimator
         return (
@@ -117,6 +118,10 @@ class Detrender:
         trend = np.ones(times.size)
         counts = np.zeros(times.size, dtype=np.int64)
         estimator = self.strategy
+        errors = curve.uncertainties
+        degrees = np.zeros(times.size, dtype=int)
+        conditions: list[float | None] = [None] * len(times)
+        fallbacks = []
         iterations = np.zeros(times.size, dtype=int)
         converged = np.zeros(times.size, dtype=bool)
         effective = np.zeros(times.size)
@@ -167,7 +172,21 @@ class Detrender:
                     rows = rows[keep]
                     values = values[keep]
                 values.setflags(write=False)
-                result = estimator.fit(values, self.min_samples)
+                if isinstance(estimator, TimeAwareTrendEstimator):
+                    window = FitWindow(
+                        times[rows],
+                        values,
+                        None if errors is None else errors[rows],
+                        float(times[row]),
+                        self.min_samples,
+                    )
+                    result = estimator.fit_window(window)
+                else:
+                    result = estimator.fit(values, self.min_samples)
+                degrees[row] = result.degree
+                conditions[row] = result.condition
+                if result.fallbacks:
+                    fallbacks.append((row, result.fallbacks))
                 affected = result.excluded + result.downweighted
                 if (
                     result.iterations < 1
@@ -199,6 +218,10 @@ class Detrender:
             edge_indices=tuple(edge_rows),
             excluded_by_fit=tuple(excluded),
             downweighted_by_fit=tuple(downweighted),
+            segment_starts=tuple(edges[:-1]),
+            degrees=tuple(map(int, degrees)),
+            conditions=tuple(conditions),
+            fallbacks=tuple(fallbacks),
         )
 
     def __call__(self, curve: NumericalCurve) -> NumericalCurve:

@@ -7,6 +7,7 @@ import numpy as np
 import pytest
 
 from benchmarks.recovery import cases, score, strategies
+from benchmarks.sensitivity import probes
 from heimdall.core import (
     Cadence,
     DataProvenance,
@@ -93,3 +94,48 @@ def test_injection_grid() -> None:
         assert bool(np.any((profile > 0) & (profile < profile.max()))) == (
             case.shape == "trapezoid"
         )
+
+
+def test_independent_validation_manifest() -> None:
+    known = {
+        (r["mission"], r["catalog_id"])
+        for r in json.loads((ROOT / "products.json").read_text())
+    }
+    sample = json.loads((ROOT.parent / "v2/products.json").read_text())
+    assert {item["mission"] for item in sample} == set(Mission)
+    for item in sample:
+        assert item["split"] == "validation"
+        assert (item["mission"], item["catalog_id"]) not in known
+        assert len(bytes.fromhex(item["sha256"])) == 32
+        target = Target(Mission(item["mission"]), item["catalog_id"])
+        sector = item["sector_or_quarter"] if target.mission == Mission.TESS else None
+        assert Product(target, item["filename"], sector).url.endswith(item["filename"])
+
+
+def test_controlled_sweep() -> None:
+    t = np.arange(1001) / 100
+    y = 1 + 0.02 * np.sin(t)
+    sweep = list(probes(t, y))
+    assert len(sweep) == 36
+    assert sweep == list(probes(t, y))
+    assert {case.axis for case in sweep} == {
+        "duration",
+        "depth",
+        "start",
+        "end",
+        "between",
+        "maximum",
+        "minimum",
+        "rising",
+        "falling",
+    }
+    for case in sweep:
+        curve, profile = case.prepare(t, y)
+        assert profile.max() == pytest.approx(case.ppm / 1e6)
+        assert np.any(profile == 0)
+        if case.axis == "duration":
+            assert case.ppm == 1000 and case.center == 5
+        if case.axis == "between":
+            assert case.center not in curve.times
+        if case.axis == "depth":
+            assert case.shape == "box" and case.center == 5

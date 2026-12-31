@@ -61,6 +61,7 @@ class PipelineConfig:
     detector: AnalysisConfig
     stages: tuple[AnalysisConfig, ...]
     normalization: AnalysisConfig | None = None
+    noise: AnalysisConfig | None = None
 
 
 @dataclass(frozen=True, slots=True)

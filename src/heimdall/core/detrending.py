@@ -27,6 +27,12 @@ class TrendEstimate:
         default=(), repr=False
     )
 
+    degrees: tuple[int, ...] = field(default=(), repr=False)
+    conditions: tuple[float | None, ...] = field(default=(), repr=False)
+    fallbacks: tuple[tuple[int, tuple[str, ...]], ...] = field(default=(), repr=False)
+
+    segment_starts: tuple[int, ...] = field(default=(), repr=False)
+
     @property
     def trend_range(self) -> float:
         return max(self.trend) - min(self.trend)

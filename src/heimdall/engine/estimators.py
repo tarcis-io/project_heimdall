@@ -21,6 +21,9 @@ class WindowFit:
     converged: bool = True
     excluded: tuple[int, ...] = ()
     downweighted: tuple[int, ...] = ()
+    degree: int = 0
+    condition: float | None = None
+    fallbacks: tuple[str, ...] = ()
 
 
 class TrendEstimator(Protocol):
@@ -152,6 +155,30 @@ class IterativeBiweight:
             ),
         )
 
+    def weights(
+        self, delta: Vector, mad: float, min_samples: int
+    ) -> tuple[Vector, Vector]:
+        """Shared Tukey weights and optional one-sided protection factors."""
+        u = np.clip(delta / (self.tuning * mad), -1, 1)
+        weights = (1 - u**2) ** 2
+        factors = np.ones_like(delta)
+        if self.protection is not None:
+            proposed = self.protection.weights(delta / (1.4826 * mad))
+            if proposed.shape != delta.shape or not np.all(
+                (proposed >= 0) & (proposed <= 1)
+            ):
+                raise InvalidInput("Invalid protection weights")
+            # Prefer deepest dips, retaining at least min_samples positive weights.
+            limit = min(
+                int(self.max_fraction * len(delta)),
+                max(0, int(np.count_nonzero(weights)) - min_samples),
+            )
+            candidates = np.flatnonzero((delta < 0) & (proposed < 1) & (weights > 0))
+            chosen = candidates[np.argsort(delta[candidates], kind="stable")[:limit]]
+            factors[chosen] = proposed[chosen]
+            weights *= factors
+        return weights, factors
+
     def fit(self, values: Vector, min_samples: int) -> WindowFit:
         center = float(np.median(values))
         mad = float(np.median(abs(values - center)))
@@ -161,28 +188,7 @@ class IterativeBiweight:
         while step < self.max_iterations:
             step += 1
             delta = values - center
-            u = np.clip(delta / (self.tuning * mad), -1, 1)
-            weights = (1 - u**2) ** 2
-            factors = np.ones_like(values)
-            if self.protection is not None:
-                proposed = self.protection.weights(delta / (1.4826 * mad))
-                if proposed.shape != values.shape or not np.all(
-                    (proposed >= 0) & (proposed <= 1)
-                ):
-                    raise InvalidInput("Invalid protection weights")
-                # Prefer deepest dips, retaining at least min_samples positive weights.
-                limit = min(
-                    int(self.max_fraction * len(values)),
-                    max(0, int(np.count_nonzero(weights)) - min_samples),
-                )
-                candidates = np.flatnonzero(
-                    (delta < 0) & (proposed < 1) & (weights > 0)
-                )
-                chosen = candidates[
-                    np.argsort(delta[candidates], kind="stable")[:limit]
-                ]
-                factors[chosen] = proposed[chosen]
-                weights *= factors
+            weights, factors = self.weights(delta, mad, min_samples)
             change = float(np.dot(delta, weights) / weights.sum())
             center += change
             if abs(change) <= self.tolerance:

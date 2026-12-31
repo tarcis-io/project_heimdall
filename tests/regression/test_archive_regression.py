@@ -27,8 +27,10 @@ from heimdall.core import (
 from heimdall.engine import (
     Detrender,
     DetrendMethod,
+    NoiseCharacterizer,
     NumericalCurve,
     Pipeline,
+    RobustLocalRegression,
     normalize,
     preprocess,
 )
@@ -64,6 +66,7 @@ class Product:
 
 @dataclass(frozen=True)
 class Reference:
+    noise: dict[str, float]
     trend_anchors: list[dict[str, float]]
     mask: int
     retained: int
@@ -424,3 +427,63 @@ def test_blind_recovery_snapshot(
         assert metrics["unsupported"] == 0
         for key, value in expected.items():
             assert metrics[key] == pytest.approx(value, rel=1e-8, abs=1e-8)
+
+
+@pytest.mark.parametrize("degree", [1, 2])
+def test_real_regression_response(
+    product: Product, report: QualityReport, column: FluxColumn, degree: int
+) -> None:
+    """A 61-cadence cutout keeps both missions in the offline CI budget."""
+    result = normalize(report)
+    segment = max(result.segments, key=lambda s: s.sample_count)
+    center = (segment.start + segment.stop) // 2
+    section = slice(center - 30, center + 31)
+    curve = NumericalCurve(
+        LightCurve(result.curve.times[section], result.curve.fluxes[section])
+    )
+    window = 40 * report.observation.cadence_seconds / 86400
+    stage = Detrender(window, estimator=RobustLocalRegression(degree))
+    profile = np.zeros(61)
+    profile[28:33] = 0.003
+    metrics = score(stage, curve, profile)
+    expected = json.loads((ROOT / "local-regression.json").read_text())[product.target][
+        column.name
+    ][str(degree)]
+    assert metrics["unsupported"] == 0
+    for key, value in expected.items():
+        assert metrics[key] == pytest.approx(value, rel=1e-7, abs=1e-6)
+
+
+def test_real_noise(report: QualityReport, expected: Reference) -> None:
+    normalized = normalize(report)
+    stage = Detrender(0.5, DetrendMethod.MEDIAN)
+    curve = stage(NumericalCurve(normalized.curve))
+    noise = NoiseCharacterizer((3.0,))(curve)
+    assert noise.normalization == normalized.metadata.config
+    assert noise.detrending == (stage.config,)
+    assert noise.excluded_indices == curve.detrending[0].skipped_indices
+    assert noise.samples + len(noise.excluded_indices) == report.retained
+    assert [(s.start, s.stop) for s in noise.segments] == [
+        (s.start, s.stop) for s in normalized.segments
+    ]
+    longest = max(noise.segments, key=lambda s: s.stop - s.start)
+    (three,) = longest.durations
+    reference = expected.noise
+    assert three.bins == reference["bins"] and three.samples == reference["samples"]
+    for key, value in (
+        ("scatter", longest.scatter_ppm),
+        ("robust", longest.robust_ppm),
+        ("precision", three.precision_ppm),
+        ("robust_precision", three.robust_ppm),
+        ("white", three.white_ppm),
+        ("measurement", three.measurement_ppm),
+    ):
+        assert value == pytest.approx(reference[key], abs=1e-8, rel=1e-10)
+    assert three.beta == pytest.approx(
+        reference["precision"] / reference["white"], abs=1e-9
+    )
+    assert noise.durations[0].bins == sum(
+        s.durations[0].bins
+        for s in noise.segments
+        if s.durations[0].precision_ppm is not None
+    )

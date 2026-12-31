@@ -43,3 +43,14 @@ recovery:
 
 recovery-evaluation:
 	uv run --locked python -m benchmarks.recovery --split evaluation
+
+# Controlled sweeps keep previously unseen targets separate.
+.PHONY: sensitivity sensitivity-validation profile-detrending
+sensitivity:
+	uv run --locked python -m benchmarks.sensitivity
+
+sensitivity-validation:
+	uv run --locked python -m benchmarks.sensitivity --split validation --strategies biweight-2.0 linear quadratic
+
+profile-detrending:
+	uv run --locked python -m benchmarks.performance --split validation

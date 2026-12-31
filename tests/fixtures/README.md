@@ -99,3 +99,27 @@ each target and column. Compare `retention`, `area` and `outside_dip_ppm`
 before accepting any update. The relative and absolute tolerances are 1e-8.
 These snapshots come from the benchmark runner and complement the independent
 reference anchors. Held-out products stay outside the regression fixtures.
+
+## Time-aware regression snapshots
+
+`local-regression.json` records the responses of the linear and quadratic
+estimators on SAP and PDCSAP from all five development products. The test
+takes 61 samples around the midpoint of the longest segment, applies a full
+width of 40 nominal cadences and injects a five-sample 3,000 ppm box centered
+on row 30. It checks paired depth, area, maximum induced brightening and dip,
+and fallback frequency. Absolute tolerance is 1e-6 and relative tolerance
+is 1e-7. Review numerical changes against the exact polynomial and masked
+transit controls before updating these snapshots. The separate v2 validation
+products are excluded from CI and from snapshot generation.
+
+## Noise characterization
+
+For each column the independent reference script selects the longest
+segment, divides native flux and errors by direct 12-hour rolling medians,
+and computes three-hour bins with scalar standard-library statistics. Frozen
+values include point scatter, scaled MAD, accepted bins and samples, binned
+scatter and scaled MAD, independent-sample prediction and propagated errors.
+Compare ppm estimates to absolute tolerance 1e-8 and relative tolerance
+1e-10. Tests also verify that excluded rows, segment ranges, configuration
+history and pooled support agree with the input. These references exercise
+the median path. The archive benchmark uses the default biweight estimator.

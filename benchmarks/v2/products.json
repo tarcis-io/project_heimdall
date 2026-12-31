@@ -1,0 +1,20 @@
+[
+  {
+    "split": "validation",
+    "target": "KIC 11446443",
+    "mission": "Kepler",
+    "catalog_id": "11446443",
+    "sector_or_quarter": 2,
+    "filename": "kplr011446443-2009259160929_llc.fits",
+    "sha256": "6d41c0b2a8784c922789c5ceb53258b795d7b220c6026ff514d86c81dde65e83"
+  },
+  {
+    "split": "validation",
+    "target": "TIC 25155310",
+    "mission": "TESS",
+    "catalog_id": "25155310",
+    "sector_or_quarter": 2,
+    "filename": "tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+    "sha256": "9bb4e0941db970d4890658ebf0e86b3592d642643c10350723a807ae79a85fbb"
+  }
+]

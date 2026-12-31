@@ -1,6 +1,16 @@
 {
   "pdcsap": {
     "mask": 1130799,
+    "noise": {
+      "scatter": 213.52521185704603,
+      "robust": 47.05693394249872,
+      "bins": 318,
+      "samples": 1925,
+      "precision": 127.42507434892403,
+      "robust_precision": 25.368007502726808,
+      "white": 86.97920453414041,
+      "measurement": 1.337771763090959
+    },
     "trend_anchors": [
       {
         "index": 0,
@@ -386,6 +396,16 @@
   },
   "sap": {
     "mask": 1130799,
+    "noise": {
+      "scatter": 213.48018572591215,
+      "robust": 44.594122759649004,
+      "bins": 318,
+      "samples": 1925,
+      "precision": 124.97215352051968,
+      "robust_precision": 20.600223200904267,
+      "white": 86.96086320088419,
+      "measurement": 1.3244547008125902
+    },
     "trend_anchors": [
       {
         "index": 0,

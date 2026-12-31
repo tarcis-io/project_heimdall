@@ -6,6 +6,7 @@ from uuid import UUID
 
 from .detrending import TrendEstimate
 from .exceptions import InvalidInput
+from .noise import NoiseReport
 from .normalization import NormalizationMetadata, NormalizedSegment
 from .observations import Target
 from .provenance import AnalysisConfig, DataProvenance, ExecutionMetadata
@@ -116,3 +117,4 @@ class AnalysisResult:
     candidates: tuple[TransitCandidate, ...]
     execution: ExecutionMetadata
     detrending: tuple[TrendEstimate, ...] = ()
+    noise: NoiseReport | None = None

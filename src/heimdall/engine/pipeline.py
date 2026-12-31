@@ -16,6 +16,7 @@ from heimdall.core import (
 
 from .arrays import NumericalCurve
 from .contracts import CurveStage, Detector
+from .noise import NoiseCharacterizer
 
 
 @dataclass(frozen=True, slots=True)
@@ -24,6 +25,7 @@ class Pipeline:
 
     detector: Detector
     stages: tuple[CurveStage, ...] = ()
+    noise: NoiseCharacterizer | None = None
 
     def run(self, request: AnalysisRequest) -> AnalysisResult:
         requested = request.config
@@ -41,6 +43,7 @@ class Pipeline:
             effective,
             tuple(stage.config for stage in self.stages),
             normalization=metadata.config if metadata else None,
+            noise=self.noise.config if self.noise else None,
         )
         execution = ExecutionMetadata(
             pipeline,
@@ -57,6 +60,7 @@ class Pipeline:
                 raise InvalidInput("Pipeline stage dropped detrending diagnostics")
             if curve.normalization != metadata:
                 raise InvalidInput("Pipeline stage changed normalization metadata")
+        noise = self.noise(curve) if self.noise else None
         candidates = self.detector.detect(curve)
         return AnalysisResult(
             job_id=request.job_id,
@@ -66,4 +70,5 @@ class Pipeline:
             candidates=candidates,
             execution=execution,
             detrending=curve.detrending,
+            noise=noise,
         )
