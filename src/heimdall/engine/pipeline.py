@@ -16,6 +16,7 @@ from heimdall.core import (
 
 from .arrays import NumericalCurve
 from .contracts import CurveStage, Detector
+from .detection import ContextDetector, DetectionContext
 from .noise import NoiseCharacterizer
 
 
@@ -23,7 +24,7 @@ from .noise import NoiseCharacterizer
 class Pipeline:
     """Run stages in order and pass the final snapshot to the detector."""
 
-    detector: Detector
+    detector: Detector | ContextDetector
     stages: tuple[CurveStage, ...] = ()
     noise: NoiseCharacterizer | None = None
 
@@ -61,7 +62,14 @@ class Pipeline:
             if curve.normalization != metadata:
                 raise InvalidInput("Pipeline stage changed normalization metadata")
         noise = self.noise(curve) if self.noise else None
-        candidates = self.detector.detect(curve)
+        detection = None
+        if isinstance(self.detector, ContextDetector):
+            detection = self.detector.search(
+                DetectionContext(curve, noise, sources=execution.sources)
+            )
+            candidates = detection.candidates
+        else:
+            candidates = self.detector.detect(curve)
         return AnalysisResult(
             job_id=request.job_id,
             target=request.target,
@@ -71,4 +79,5 @@ class Pipeline:
             execution=execution,
             detrending=curve.detrending,
             noise=noise,
+            detection=detection,
         )

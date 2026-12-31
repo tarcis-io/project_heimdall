@@ -1,0 +1,82 @@
+{
+  "16 Cyg A": {
+    "precision": 117.3750356220571,
+    "robust": 32.86836450971417,
+    "support": 456,
+    "trial": {
+      "area": 0.9310089598682117,
+      "artifact": 0.19065068152857026,
+      "hours": 2.0,
+      "ordinary_ratio": 0.7790459798660668,
+      "phase": 0.5,
+      "ppm": 100,
+      "repeats": 3,
+      "retention": 0.9144054963799998,
+      "robust_ratio": 2.78202310951538
+    }
+  },
+  "HAT-P-7": {
+    "precision": 1391.6117249390911,
+    "robust": 51.37410406184941,
+    "support": 456,
+    "trial": {
+      "area": 0.9165044432755756,
+      "artifact": 0.15524382573017803,
+      "hours": 2.0,
+      "ordinary_ratio": 0.06494670362623878,
+      "phase": 0.5,
+      "ppm": 100,
+      "repeats": 3,
+      "retention": 0.9038059426241808,
+      "robust_ratio": 1.7592636584690344
+    }
+  },
+  "Kepler-10": {
+    "precision": 53.503726332673494,
+    "robust": 33.30352118158679,
+    "support": 456,
+    "trial": {
+      "area": 0.9127943688382244,
+      "artifact": 0.1669986369123855,
+      "hours": 2.0,
+      "ordinary_ratio": 1.6653918594726866,
+      "phase": 0.5,
+      "ppm": 100,
+      "repeats": 3,
+      "retention": 0.8910467028588888,
+      "robust_ratio": 2.6755330104599873
+    }
+  },
+  "Kepler-17": {
+    "precision": 3515.676637538288,
+    "robust": 377.6074681372067,
+    "support": 456,
+    "trial": {
+      "area": 0.848525174055949,
+      "artifact": 0.4789095962709489,
+      "hours": 2.0,
+      "ordinary_ratio": 0.024319028452500155,
+      "phase": 0.5,
+      "ppm": 100,
+      "repeats": 3,
+      "retention": 0.8549784017808372,
+      "robust_ratio": 0.22641988676722194
+    }
+  },
+  "pi Men": {
+    "precision": 52.87592832253496,
+    "robust": 23.645073944326608,
+    "support": 29,
+    "trial": {
+      "area": 0.9181624564411441,
+      "artifact": 0.19273727325463955,
+      "hours": 2.0,
+      "ordinary_ratio": 1.7396576285265473,
+      "phase": 0.5,
+      "ppm": 100,
+      "repeats": 3,
+      "retention": 0.9198601207172087,
+      "robust_ratio": 3.8902822756361886
+    }
+  }
+}

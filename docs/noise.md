@@ -103,3 +103,56 @@ products against [independent measurements](../tests/fixtures/README.md#noise-ch
 `make -s benchmark` and `make -s benchmark-evaluation` emit JSON lines with
 the selected sample counts, configuration and pooled duration diagnostics
 for the existing 12-hour biweight baseline. These runs retain unknown events.
+
+## Phase 6.1 diagnostics
+
+Time averaging version 1.1.0 retains the existing zero-offset values in
+`durations`. The new `alignments` on each segment and on the full report
+evaluate fractions 0, 0.25, 0.5 and 0.75 of each bin width. Supply
+`offsets=(0.0,)` to evaluate the original alignment alone. Fractions must
+be distinct in [0, 1) and start with zero. Leading and trailing partial
+bins are discarded for each offset. The pooled report combines segments
+within each offset before summarizing across offsets.
+
+`AlignmentDiagnostics` contains each offset's complete `DurationNoise`,
+the medians of supported ordinary and robust precision estimates, and
+the ordinary precision range and population standard deviation. A single
+supported offset has no dispersion estimate. These overlapping offsets
+reuse the same data. Support is the minimum accepted bin count, conservatively
+set to zero if any offset fails the configured minimum. Available estimates
+remain visible when only some offsets have enough data.
+
+| Support bins | Reliability |
+| --- | --- |
+| 0–4 | insufficient |
+| 5–9 | very low |
+| 10–19 | low |
+| 20–49 | moderate |
+| 50 or more | high |
+
+These labels describe sample support only. They have no confidence-interval
+interpretation. Warnings flag missing offsets, support below 20 and alignment
+dispersion above 20% of median precision. These are review thresholds.
+Segment `coverage` is the usable sample count times cadence divided by
+elapsed time plus one cadence, capped at one. A singleton uses the usable
+fraction of its one row.
+
+With `local_bins=20`, a two-hour duration yields consecutive 40-hour blocks,
+while six hours yields 120-hour blocks. Each starts on the segment clock.
+Only occupied blocks are returned. Each `LocalNoiseEstimate` carries global
+half-open row bounds, first and last timestamps, valid sample count, robust
+point scatter and the same alignment statistics for that duration. Partial
+tails remain visible and cannot borrow samples from the next block.
+Use `block.alignment.estimates[0].hours` for the duration. Local calculations
+are optional and respect all exclusions.
+
+Use `lags_hours=(1, 3, 6)` to request a physical-time correlation profile per
+segment. For each usable origin, find the nearest usable later observation
+to the requested time. Ties favor the earlier observation. The default
+`lag_tolerance=0.1` allows 10% of the lag plus timestamp roundoff. Inspect
+the pair counts alongside Pearson correlations. Fewer than three pairs or
+a constant column yields no coefficient. Pairs may share observations.
+Use the sequence to inspect persistence across lags. No correlation model
+is assumed. Both local blocks and additional lags are disabled by default.
+
+See the [noise-aware comparison](noise-aware.md) for examples and validation.

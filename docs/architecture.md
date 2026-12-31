@@ -104,8 +104,12 @@ in `AnalysisResult.detrending`. No stages are enabled implicitly.
    mismatched detector identity, explicit seed or parameter values before
    running stages. Components must keep their configuration stable during a run.
 4. Call `worker.Job(request).run(pipeline)`. Each stage takes and returns a
-   NumericalCurve. The detector implements `detect(curve)` and returns a tuple
-   of TransitCandidate objects. An empty tuple is successful.
+   NumericalCurve. A detector can implement `detect(curve)` and return a tuple
+   of TransitCandidate objects. An empty tuple is successful. When a detector
+   implements `ContextDetector`, the pipeline calls `search(context)` once
+   with the final curve, optional noise report and source revisions. It stores
+   the returned `DetectionResult` in `result.detection` and exposes the same
+   candidates through `result.candidates`. Legacy results leave detection unset.
 5. Inspect `result.config` for the request and `result.execution.pipeline`
    for the effective detector and ordered stage configurations, including
    defaults. The result preserves the target, job ID and data provenance.
@@ -179,3 +183,42 @@ contract unchanged. Core defines immutable `NoiseReport`, `SegmentNoise` and
 `DurationNoise` records. The engine computes statistics. The pipeline stores
 the component configuration in `ExecutionMetadata.pipeline.noise` and the
 report in `AnalysisResult.noise`. Both fields default to `None`.
+
+## Comparing detrending configurations
+
+`engine.evaluate_detrending` accepts one original snapshot and strategy
+templates. It reuses `detrend_scales` and `NoiseCharacterizer`. Frozen engine
+results retain numerical snapshots. Core owns immutable support, alignment,
+local and lag diagnostics. Only the benchmark package knows injected profiles,
+scores recovery or computes the Pareto frontier. Service and worker contracts
+are unchanged. See [Phase 6.1](noise-aware.md).
+
+
+## Periodic detection
+
+Core owns immutable search settings, periodograms and results. Engine owns
+the search protocols, numerical grids and [Astropy BLS adapter](detection.md).
+The worker continues to load observations and run the pipeline. Catalog
+ephemerides, injection models and scoring live in benchmarks. Service and
+worker have no dependency on the concrete detector implementation.
+
+### Diagnostic ranking
+
+`engine.rank_scales` consumes a detrending evaluation and a BLS detector.
+It returns a frozen `core.RankedSearch` with original searches and grouped
+peak measurements. Each member references its input by scale index, retains
+both original and refined peaks, and carries the window width. Use
+`engine.associate` to compare ranking settings on the same measured peaks.
+The benchmark layer owns trial generation and injection truth. Core's
+`EmpiricalNull` only consumes full-search maxima. See the
+[calibration guide](ranking.md) for the assumptions and limits.
+
+### Candidate handoff and empirical calibration
+
+Core owns immutable candidate budgets, handoffs and versioned calibration
+profiles. The engine records one fitted epoch per period alongside power
+so downstream experiments can diagnose losses before peak retention.
+`CandidateHandoff` references the complete ranked search. Consumers should
+keep its corresponding detrending evaluation for scale lookup. Synthetic
+truth, block resampling, scoring and population summaries remain in
+benchmarks. See the [Phase 7.2 contract](readiness.md).

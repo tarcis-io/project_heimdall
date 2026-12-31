@@ -3,9 +3,9 @@
 Heimdall is a Python framework for analyzing TESS and Kepler light curves.
 The worker downloads and reads archive light curves. The engine filters
 observations, identifies gaps, normalizes each segment and optionally removes
-slow variability. It measures noise at configurable durations. A separate pipeline accepts injected detectors
-and tracks jobs in memory. Scientific detectors, an HTTP API and distributed
-execution are planned.
+slow variability. It measures noise at configurable durations and searches
+for periodic dips with Box Least Squares (BLS). The pipeline accepts custom
+detectors. Jobs run in memory.
 
 ## Development
 
@@ -86,7 +86,38 @@ for duration in noise.durations:
 ```
 
 Use `Pipeline(detector, stages=(stage,), noise=NoiseCharacterizer())` to
-include the report in an analysis. Transit search remains deferred.
+include the report in an analysis. For independent comparisons across
+[several widths and filters](docs/noise-aware.md), use `evaluate_detrending`.
+Run `make noise-recovery` for paired development injections and
+`make noise-recovery-validation` for the separate validation sample.
+
+## Periodic transit search
+
+Search a normalized, detrended curve for one signal at a time.
+
+```python
+from heimdall.engine import BLSDetector, DetectionContext
+
+detector = BLSDetector()
+search = detector.search(DetectionContext(flattened, noise))
+for candidate in search.candidates:
+    print(candidate.period_days, candidate.epoch_bjd_tdb, candidate.fractional_depth)
+```
+
+Inspect `search.peaks` for diagnostic alternatives, including harmonics.
+See the [Phase 7 guide](docs/detection.md) for grid selection, multi-scale
+searches, catalog recovery, false alarms and sensitivity limits.
+
+[Phase 7.1 ranking and calibration](docs/ranking.md) adds optional
+`rank_scales` diagnostics, event contributions, local refinement and
+empirical thresholds. Use `make -s ranking` for the synthetic pilot and
+`make -s ranking-archive` for the full-product comparisons. Both write
+JSON lines. The standard pipeline keeps its original BLS threshold.
+
+Use the [Phase 7.2 guide](docs/readiness.md) to inspect a candidate handoff,
+trace injection losses or reproduce the versioned calibration profiles.
+Run `make readiness` for the offline simulation and `make handoff-archive`
+for the separate catalog check.
 
 ## Quality checks
 
@@ -107,8 +138,8 @@ Run `make check` before submitting changes.
 
 See [architecture and data contracts](docs/architecture.md) for package
 boundaries, observation units, pipeline interfaces, job states and logging.
-The pipeline requires an injected detector. Transit detection remains deferred.
+Pass `BLSDetector()` or a custom detector to `Pipeline`.
 
 The integration suite uses deterministic fakes for empty and populated results.
 Run `uv run --locked pytest --no-cov tests/contracts tests/integration` to exercise
-the interfaces without installing a detector or running a broker.
+the interfaces without running a broker.

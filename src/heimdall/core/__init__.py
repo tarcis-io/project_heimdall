@@ -1,5 +1,14 @@
 """Public domain types and interfaces."""
 
+from .calibration import CalibrationProfile
+from .detection import (
+    BLSConfig,
+    DetectionPeak,
+    DetectionResult,
+    GridSpacing,
+    Periodogram,
+    TransitCandidate,
+)
 from .detrending import TrendEstimate
 from .exceptions import HeimdallError, InvalidInput, InvalidTransition, RetryableError
 from .jobs import JobStatus
@@ -8,9 +17,16 @@ from .models import (
     AnalysisResult,
     LightCurve,
     NormalizedLightCurve,
-    TransitCandidate,
 )
-from .noise import DurationNoise, NoiseReport, SegmentNoise
+from .noise import (
+    AlignmentDiagnostics,
+    DurationNoise,
+    LagCorrelation,
+    LocalNoiseEstimate,
+    NoiseReliability,
+    NoiseReport,
+    SegmentNoise,
+)
 from .normalization import (
     NormalizationMetadata,
     NormalizedSegment,
@@ -35,30 +51,61 @@ from .provenance import (
     PipelineConfig,
 )
 from .settings import Settings
+from .significance import (
+    Association,
+    CandidateBudget,
+    CandidateHandoff,
+    EmpiricalNull,
+    Event,
+    Evidence,
+    PeakScore,
+    RankedSearch,
+    RankingConfig,
+    Statistic,
+)
 
 __all__ = [
     "AlgorithmIdentity",
+    "AlignmentDiagnostics",
     "AnalysisConfig",
     "AnalysisRequest",
     "AnalysisResult",
+    "Association",
+    "BLSConfig",
     "Cadence",
+    "CalibrationProfile",
+    "CandidateBudget",
+    "CandidateHandoff",
     "DataProvenance",
+    "DetectionPeak",
+    "DetectionResult",
     "DurationNoise",
+    "EmpiricalNull",
+    "Event",
+    "Evidence",
     "ExecutionMetadata",
     "FluxColumn",
+    "GridSpacing",
     "HeimdallError",
     "InvalidInput",
     "InvalidTransition",
     "JobStatus",
+    "LagCorrelation",
     "LightCurve",
+    "LocalNoiseEstimate",
     "Mission",
+    "NoiseReliability",
     "NoiseReport",
     "NormalizationMetadata",
     "NormalizedLightCurve",
     "NormalizedSegment",
     "ObservationSegment",
+    "PeakScore",
+    "Periodogram",
     "PipelineConfig",
     "QualityReport",
+    "RankedSearch",
+    "RankingConfig",
     "RawObservation",
     "Rejection",
     "RetryableError",
@@ -66,6 +113,7 @@ __all__ = [
     "SegmentPolicy",
     "SegmentWarning",
     "Settings",
+    "Statistic",
     "Target",
     "TransitCandidate",
     "TrendEstimate",

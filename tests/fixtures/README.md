@@ -123,3 +123,35 @@ Compare ppm estimates to absolute tolerance 1e-8 and relative tolerance
 1e-10. Tests also verify that excluded rows, segment ranges, configuration
 history and pooled support agree with the input. These references exercise
 the median path. The archive benchmark uses the default biweight estimator.
+
+## Phase 6.1 matched controls
+
+`noise-aware.json` contains one PDCSAP reference per development product.
+Run `make -s noise-recovery` and select the one-day biweight, two-hour duration
+and the 100 ppm three-event trial offset by half a cadence. Compare the
+ordinary and robust medians over offsets, minimum support, depth and area
+retention, largest relative artifact and both depth-to-noise ratios. The test
+also recomputes every offset with scalar statistics on the full segment.
+Tolerances are 1e-8 relative for precision and 1e-7 relative or 1e-8 absolute
+for the paired metrics. Review changed values before accepting new references.
+The v3 validation products remain outside this offline suite.
+
+## Periodic search
+
+`tests/regression/test_bls_archive.py` searches all five full PDCSAP products
+at a two-day detrending width. It checks the sample accounting, top period,
+box depth and sampled event count. Catalog comparisons use the v1 manifest.
+The 16 Cyg A peak is an unmatched trigger. The v4 validation products are
+fetched separately by `make detection-validation` and stay outside CI.
+
+The [ranking regression](../regression/test_ranking_archive.py) uses the
+same full 16 Cyg A and pi Men products at two and four days. It checks
+how much each sampled event contributes, group membership, harmonic
+identification and provenance. The independent v5 validation observations
+are available through `make ranking-archive` and stay outside CI.
+
+The Phase 7.2 handoff regression uses complete HAT-P-7 and pi Men products
+offline. It checks trial epochs, local peak ranks, harmonic labels and
+budgeted alternatives even when the detector's acceptance threshold rejects
+every candidate. Kepler-7 and WASP-5 are separate checksum-pinned catalog
+observations under `benchmarks/v6`. Run `make handoff-archive` to include them.

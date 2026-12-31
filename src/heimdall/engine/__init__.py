@@ -2,6 +2,17 @@
 
 from .arrays import NumericalCurve
 from .contracts import CurveStage, Detector
+from .detection import (
+    BLSDetector,
+    ContextDetector,
+    DetectionContext,
+    associate,
+    efficiencies,
+    harmonic_ratio,
+    period_grid,
+    rank_scales,
+    search_scales,
+)
 from .detrending import Detrender, DetrendMethod
 from .estimators import (
     AsymmetricWeighting,
@@ -12,6 +23,11 @@ from .estimators import (
     TransitProtectionStrategy,
     TrendEstimator,
     WindowFit,
+)
+from .evaluation import (
+    ConfigurationEvaluation,
+    DetrendingEvaluation,
+    evaluate_detrending,
 )
 from .multiscale import (
     DEFAULT_FAMILIES,
@@ -28,12 +44,17 @@ from .regression import FitWindow, RobustLocalRegression, TimeAwareTrendEstimato
 
 __all__ = [
     "AsymmetricWeighting",
+    "BLSDetector",
     "BiweightEstimator",
+    "ConfigurationEvaluation",
+    "ContextDetector",
     "CurveStage",
     "DEFAULT_FAMILIES",
+    "DetectionContext",
     "Detector",
     "DetrendMethod",
     "Detrender",
+    "DetrendingEvaluation",
     "DurationFamily",
     "FitWindow",
     "IterativeBiweight",
@@ -51,7 +72,14 @@ __all__ = [
     "TransitProtectionStrategy",
     "TrendEstimator",
     "WindowFit",
+    "associate",
     "detrend_scales",
+    "efficiencies",
+    "evaluate_detrending",
+    "harmonic_ratio",
     "normalize",
+    "period_grid",
     "preprocess",
+    "rank_scales",
+    "search_scales",
 ]

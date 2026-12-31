@@ -54,3 +54,64 @@ sensitivity-validation:
 
 profile-detrending:
 	uv run --locked python -m benchmarks.performance --split validation
+
+# Matched noise and recovery trials. Validation is an explicit separate run.
+.PHONY: noise-recovery noise-recovery-validation
+noise-recovery:
+	uv run --locked python -m benchmarks.noise_aware --split development
+
+noise-recovery-validation:
+	uv run --locked python -m benchmarks.noise_aware --split validation
+
+# Full-product single-signal searches and paired controls.
+.PHONY: detection detection-validation detection-injections
+detection:
+	uv run --locked python -m benchmarks.detection
+
+detection-validation:
+	uv run --locked python -m benchmarks.detection --split validation
+
+detection-injections:
+	uv run --locked python -m benchmarks.injections
+
+.PHONY: detection-archive
+detection-archive:
+	uv run --locked python -m benchmarks.injections --archive
+
+# Independent Phase 7.1 control and injection seeds. Save stdout as JSONL.
+RANKING_WORKERS ?= 1
+.PHONY: ranking ranking-archive
+ranking:
+	uv run --locked python -m benchmarks.ranking --workers $(RANKING_WORKERS) --calibration 120 --controls 60 --injections 120
+
+ranking-archive:
+	uv run --locked python -m benchmarks.ranking_archive
+
+# Phase 7.2 controls and injections use independent, deterministic seed ranges.
+READINESS_DIR ?= benchmarks/cache/readiness
+READINESS_WORKERS ?= 1
+PEAK_COUNT ?= 20
+RETAINED_GROUPS ?= 15
+SELECTED_GROUPS ?= 5
+CALIBRATION_COUNT ?= 500
+VALIDATION_COUNT ?= 250
+INJECTION_COUNT ?= 120
+ALPHA ?= 0.01
+
+.PHONY: calibration detection-losses readiness-summary readiness handoff-archive
+calibration:
+	mkdir -p "$(READINESS_DIR)"
+	uv run --locked python -m benchmarks.calibration --workers $(READINESS_WORKERS) --peaks $(PEAK_COUNT) --controls $(CALIBRATION_COUNT) --validation $(VALIDATION_COUNT) > "$(READINESS_DIR)/controls.jsonl"
+
+detection-losses:
+	mkdir -p "$(READINESS_DIR)"
+	uv run --locked python -m benchmarks.detection_losses --workers $(READINESS_WORKERS) --peaks $(PEAK_COUNT) --retained $(RETAINED_GROUPS) --selected $(SELECTED_GROUPS) --injections $(INJECTION_COUNT) > "$(READINESS_DIR)/injections.jsonl"
+
+readiness-summary:
+	uv run --locked python -m benchmarks.readiness "$(READINESS_DIR)/controls.jsonl" "$(READINESS_DIR)/injections.jsonl" "$(READINESS_DIR)" --alpha $(ALPHA)
+
+readiness: calibration detection-losses
+	$(MAKE) readiness-summary
+
+handoff-archive:
+	uv run --locked python -m benchmarks.handoff

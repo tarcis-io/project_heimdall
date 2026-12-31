@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 from math import isfinite
 from uuid import UUID
 
+from .detection import DetectionResult, TransitCandidate
 from .detrending import TrendEstimate
 from .exceptions import InvalidInput
 from .noise import NoiseReport
@@ -90,23 +91,6 @@ class AnalysisRequest:
 
 
 @dataclass(frozen=True, slots=True)
-class TransitCandidate:
-    """A candidate with period in days and depth expressed as a fraction."""
-
-    period_days: float
-    epoch_bjd_tdb: float
-    fractional_depth: float
-
-    def __post_init__(self) -> None:
-        if not isfinite(self.period_days) or self.period_days <= 0:
-            raise InvalidInput("Period must be finite and positive")
-        if not isfinite(self.epoch_bjd_tdb):
-            raise InvalidInput("Epoch must be finite")
-        if not 0 < self.fractional_depth <= 1:
-            raise InvalidInput("Fractional depth must be in (0, 1]")
-
-
-@dataclass(frozen=True, slots=True)
 class AnalysisResult:
     """Keep requested settings separate from the effective execution metadata."""
 
@@ -118,3 +102,4 @@ class AnalysisResult:
     execution: ExecutionMetadata
     detrending: tuple[TrendEstimate, ...] = ()
     noise: NoiseReport | None = None
+    detection: DetectionResult | None = None

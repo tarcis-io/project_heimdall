@@ -1,0 +1,38 @@
+[
+  {
+    "split": "validation",
+    "target": "Kepler-5",
+    "mission": "Kepler",
+    "catalog_id": "8191672",
+    "sector_or_quarter": 2,
+    "filename": "kplr008191672-2009259160929_llc.fits",
+    "sha256": "5d4d2a31000f56f870785a5e73fbeaad011478f47274b0d743c32cf2950f570f",
+    "reference_transits": [
+      {
+        "name": "Kepler-5 b",
+        "period_days": 3.5484657,
+        "midpoint_jd": 2454955.90144,
+        "duration_hours": 4.56904,
+        "depth_percent": 0.72515
+      }
+    ]
+  },
+  {
+    "split": "validation",
+    "target": "WASP-4",
+    "mission": "TESS",
+    "catalog_id": "402026209",
+    "sector_or_quarter": 2,
+    "filename": "tess2018234235059-s0002-0000000402026209-0121-s_lc.fits",
+    "sha256": "5fa487ee43dba32c196901277234570f781e3d6ff82b8b1cab777617e3f6a783",
+    "reference_transits": [
+      {
+        "name": "WASP-4 b",
+        "period_days": 1.338230994,
+        "midpoint_jd": 2455804.51567913,
+        "duration_hours": 2.16648,
+        "depth_percent": 2.312
+      }
+    ]
+  }
+]

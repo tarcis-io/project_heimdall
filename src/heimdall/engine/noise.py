@@ -9,14 +9,18 @@ import numpy as np
 from numpy.typing import NDArray
 
 from heimdall.core import (
+    AlignmentDiagnostics,
     AnalysisConfig,
     DurationNoise,
     InvalidInput,
+    LocalNoiseEstimate,
     NoiseReport,
     SegmentNoise,
 )
 
 from .arrays import NumericalCurve
+from .noise_diagnostics import alignment
+from .noise_diagnostics import correlation as lag_correlation
 
 type Vector = NDArray[np.float64]
 type Mask = NDArray[np.bool_]
@@ -52,14 +56,14 @@ def _comparison(
 
 
 def _pool(
-    hours: float, segments: tuple[SegmentNoise, ...], index: int
+    hours: float, segments: tuple[SegmentNoise, ...], index: int, offset: int
 ) -> DurationNoise:
     """Pool within-segment variances without joining bins across discontinuities."""
     bins = samples = df = 0
     measured = expected = formal = robust = 0.0
     has_errors = False
     for segment in segments:
-        value = segment.durations[index]
+        value = segment.alignments[index].estimates[offset]
         if (
             value.precision_ppm is not None
             and value.white_ppm is not None
@@ -98,7 +102,33 @@ class NoiseCharacterizer:
     exclude_nonconverged: bool = False
     max_gap_days: float | None = None
 
+    offsets: tuple[float, ...] = (0.0, 0.25, 0.5, 0.75)
+    lags_hours: tuple[float, ...] = ()
+    lag_tolerance: float = 0.1
+    local_bins: int | None = None
+
     def __post_init__(self) -> None:
+        offsets = tuple(map(float, self.offsets))
+        lags = tuple(map(float, self.lags_hours))
+        if (
+            not offsets
+            or offsets[0] != 0
+            or len(set(offsets)) != len(offsets)
+            or any(not 0 <= x < 1 for x in offsets)
+        ):
+            raise InvalidInput("Use distinct offsets in [0,1) starting at zero")
+        if len(set(lags)) != len(lags) or any(
+            not isfinite(h * 3600) or h <= 0 for h in lags
+        ):
+            raise InvalidInput("Use distinct positive finite lags")
+        if not 0 <= self.lag_tolerance < 1:
+            raise InvalidInput("Lag tolerance must be in [0,1)")
+        if self.local_bins is not None and (
+            type(self.local_bins) is not int or self.local_bins < self.min_bins
+        ):
+            raise InvalidInput("Local windows must accommodate the minimum bin count")
+        object.__setattr__(self, "offsets", offsets)
+        object.__setattr__(self, "lags_hours", lags)
         durations = tuple(map(float, self.durations_hours))
         if (
             not durations
@@ -120,8 +150,12 @@ class NoiseCharacterizer:
     def config(self) -> AnalysisConfig:
         return AnalysisConfig(
             "time-averaging",
-            "1.0.0",
+            "1.1.0",
             parameters=(
+                ("offsets", json.dumps(self.offsets)),
+                ("lags_hours", json.dumps(self.lags_hours)),
+                ("lag_tolerance", str(self.lag_tolerance)),
+                ("local_bins", str(self.local_bins)),
                 ("durations_hours", json.dumps(self.durations_hours)),
                 ("min_bins", str(self.min_bins)),
                 ("min_coverage", str(self.min_coverage)),
@@ -170,14 +204,21 @@ class NoiseCharacterizer:
             cadence = cadence_by_start.get(a, cadence)
             segments.append(self._segment(curve, a, b, valid[a:b], cadence))
         parts = tuple(segments)
-        pooled = tuple(_pool(h, parts, i) for i, h in enumerate(self.durations_hours))
+        pooled = tuple(
+            alignment(
+                self.offsets,
+                tuple(_pool(h, parts, i, j) for j in range(len(self.offsets))),
+            )
+            for i, h in enumerate(self.durations_hours)
+        )
         return NoiseReport(
             self.config,
             curve.normalization.config if curve.normalization else None,
             tuple(fit.config for fit in curve.detrending),
             parts,
-            pooled,
+            tuple(a.estimates[0] for a in pooled),
             tuple(map(int, np.flatnonzero(~valid))),
+            pooled,
         )
 
     def _segment(
@@ -205,6 +246,10 @@ class NoiseCharacterizer:
             difference = _mad(right - left) / sqrt(2)
             if np.ptp(left) > 0 and np.ptp(right) > 0:
                 correlation = float(np.corrcoef(left, right)[0, 1])
+        aligned = tuple(
+            self._aligned(h, seconds, valid, data, cadence, variances)
+            for h in self.durations_hours
+        )
         return SegmentNoise(
             a,
             b,
@@ -217,9 +262,78 @@ class NoiseCharacterizer:
             difference,
             correlation,
             formal,
+            tuple(d.estimates[0] for d in aligned),
+            aligned,
             tuple(
-                self._duration(h, seconds, valid, data, cadence, variances)
-                for h in self.durations_hours
+                lag_correlation(seconds[valid], data, h, self.lag_tolerance)
+                for h in self.lags_hours
+            ),
+            self._local(curve, a, seconds, valid, residual, cadence),
+            min(1.0, len(data) * cadence / (seconds[-1] + cadence))
+            if cadence
+            else float(len(data)),
+        )
+
+    def _local(
+        self,
+        curve: NumericalCurve,
+        a: int,
+        seconds: Vector,
+        valid: Mask,
+        residual: Vector,
+        cadence: float | None,
+    ) -> tuple[LocalNoiseEstimate, ...]:
+        """Anchor every block to the segment clock, including incomplete tails."""
+        errors = curve.uncertainties
+        times = curve.times
+        local = []
+        if self.local_bins is not None:
+            for h in self.durations_hours:
+                span = self.local_bins * h * 3600
+                groups = np.floor((seconds + _TIME_EPS) / span)
+                cuts = np.r_[0, np.flatnonzero(np.diff(groups)) + 1, len(seconds)]
+                for lo, hi in zip(cuts[:-1], cuts[1:], strict=True):
+                    mask = valid[lo:hi]
+                    values = residual[lo:hi][mask]
+                    origin = groups[lo] * span
+                    local_times = seconds[lo:hi] - origin
+                    local_var = (
+                        None
+                        if errors is None
+                        else (errors[a + lo : a + hi][mask] * 1e6) ** 2
+                    )
+                    local.append(
+                        LocalNoiseEstimate(
+                            int(a + lo),
+                            int(a + hi),
+                            float(times[a + lo]),
+                            float(times[a + hi - 1]),
+                            len(values),
+                            _mad(values) if len(values) > 1 else None,
+                            self._aligned(
+                                h, local_times, mask, values, cadence, local_var, span
+                            ),
+                        )
+                    )
+        return tuple(local)
+
+    def _aligned(
+        self,
+        hours: float,
+        seconds: Vector,
+        valid: Mask,
+        data: Vector,
+        cadence: float | None,
+        variances: Vector | None,
+        limit: float = float("inf"),
+    ) -> AlignmentDiagnostics:
+        return alignment(
+            self.offsets,
+            tuple(
+                self._duration(
+                    hours, seconds, valid, data, cadence, variances, offset, limit
+                )
+                for offset in self.offsets
             ),
         )
 
@@ -231,15 +345,20 @@ class NoiseCharacterizer:
         data: Vector,
         cadence: float | None,
         variances: Vector | None,
+        offset: float,
+        limit: float,
     ) -> DurationNoise:
         width = hours * 3600
         if cadence is None or width + _TIME_EPS < cadence or not data.size:
             return DurationNoise(hours, 0, 0, None, None, None, None)
         # Anchor to the original segment start even when that row is masked.
         # Only allocate bins that have observations, even for long gaps.
-        ids = np.floor((seconds[valid] + _TIME_EPS) / width)
+        ids = np.floor((seconds[valid] + _TIME_EPS) / width - offset)
         labels, first, counts = np.unique(ids, return_index=True, return_counts=True)
-        complete = (labels + 1) * width <= seconds[-1] + cadence + _TIME_EPS
+        complete = (labels >= 0) & (
+            (labels + 1 + offset) * width
+            <= min(limit, seconds[-1] + cadence) + _TIME_EPS
+        )
         keep = complete & (counts * cadence + _TIME_EPS >= self.min_coverage * width)
         sizes = counts[keep]
         bins = len(sizes)
