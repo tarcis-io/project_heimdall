@@ -12,6 +12,7 @@ requires-python = ">=3.12"
 dependencies = [
     "astropy>=8.0.3",
     "numpy>=2.6.0",
+    "scipy>=1.16",
 ]
 
 [dependency-groups]
@@ -21,6 +22,9 @@ dev = [
     "pytest>=8.3",
     "pytest-cov>=7.1.0",
     "ruff>=0.11",
+]
+reference = [
+    "dynesty>=3,<4",
 ]
 
 [tool.setuptools.packages.find]

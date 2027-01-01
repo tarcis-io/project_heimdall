@@ -1,0 +1,190 @@
+{
+  "archive_settings": {
+    "limb": {
+      "u1": 0.3,
+      "u2": 0.2
+    },
+    "dilution": 0.0,
+    "baseline": "linear",
+    "exposure_seconds": null,
+    "samples": 7,
+    "max_evaluations": 100,
+    "profile": true
+  },
+  "parameter_order": [
+    "period_days",
+    "epoch_bjd_tdb",
+    "radius_ratio",
+    "impact",
+    "scaled_axis"
+  ],
+  "checks": {
+    "complete": true,
+    "handoff": true,
+    "resolved_exposures": true,
+    "binary_warning": true
+  },
+  "experimental_targets": {
+    "convergence_95_percent": true,
+    "median_radius_error_below_5_percent": false,
+    "archive_radius_within_10_percent": true,
+    "archive_impact_within_point_one": false,
+    "archive_axis_within_10_percent": false,
+    "one_sigma_coverage_58_to_78_percent": false
+  },
+  "reference_agreement": {
+    "planets": 5,
+    "radius_within_10_percent": 5,
+    "impact_within_point_one": 2,
+    "axis_within_10_percent": 3
+  },
+  "injection_status": {
+    "converged": 92,
+    "iteration_limit": 4
+  },
+  "median_standardized_bias": [
+    -0.010471347541381987,
+    0.17438537027299975,
+    0.001891475504499751,
+    1.944020672927914e-05,
+    0.0005219978336586312
+  ],
+  "coverage_groups": {
+    "all": {
+      "total": 96,
+      "converged": 92,
+      "with_covariance": 90,
+      "improved_rms": 92,
+      "median_relative_radius_error": 0.054435578298770576,
+      "coverage": [
+        0.5222222222222223,
+        0.4777777777777778,
+        0.7555555555555555,
+        0.7333333333333333,
+        0.7777777777777778
+      ],
+      "warnings": 83
+    },
+    "white": {
+      "total": 48,
+      "converged": 46,
+      "with_covariance": 45,
+      "improved_rms": 46,
+      "median_relative_radius_error": 0.028608072005761355,
+      "coverage": [
+        0.6222222222222222,
+        0.5777777777777777,
+        0.8,
+        0.8222222222222222,
+        0.8444444444444444
+      ],
+      "warnings": 37
+    },
+    "correlated": {
+      "total": 48,
+      "converged": 46,
+      "with_covariance": 45,
+      "improved_rms": 46,
+      "median_relative_radius_error": 0.08076246612531796,
+      "coverage": [
+        0.4222222222222222,
+        0.37777777777777777,
+        0.7111111111111111,
+        0.6444444444444445,
+        0.7111111111111111
+      ],
+      "warnings": 46
+    },
+    "grazing": {
+      "total": 32,
+      "converged": 28,
+      "with_covariance": 28,
+      "improved_rms": 28,
+      "median_relative_radius_error": 0.48487092954912214,
+      "coverage": [
+        0.6071428571428571,
+        0.5,
+        0.6785714285714286,
+        0.7142857142857143,
+        0.8214285714285714
+      ],
+      "warnings": 28
+    },
+    "sparse": {
+      "total": 48,
+      "converged": 45,
+      "with_covariance": 44,
+      "improved_rms": 45,
+      "median_relative_radius_error": 0.09642229089693137,
+      "coverage": [
+        0.6136363636363636,
+        0.45454545454545453,
+        0.8409090909090909,
+        0.7954545454545454,
+        0.8181818181818182
+      ],
+      "warnings": 45
+    },
+    "TESS": {
+      "total": 48,
+      "converged": 48,
+      "with_covariance": 48,
+      "improved_rms": 48,
+      "median_relative_radius_error": 0.03776789147859547,
+      "coverage": [
+        0.4166666666666667,
+        0.2916666666666667,
+        0.7083333333333334,
+        0.7083333333333334,
+        0.7291666666666666
+      ],
+      "warnings": 42
+    },
+    "Kepler": {
+      "total": 48,
+      "converged": 44,
+      "with_covariance": 42,
+      "improved_rms": 44,
+      "median_relative_radius_error": 0.06374060242560833,
+      "coverage": [
+        0.6428571428571429,
+        0.6904761904761905,
+        0.8095238095238095,
+        0.7619047619047619,
+        0.8333333333333334
+      ],
+      "warnings": 41
+    },
+    "non_grazing": {
+      "total": 64,
+      "converged": 64,
+      "with_covariance": 62,
+      "improved_rms": 64,
+      "median_relative_radius_error": 0.016573792694621076,
+      "coverage": [
+        0.4838709677419355,
+        0.46774193548387094,
+        0.7903225806451613,
+        0.7419354838709677,
+        0.7580645161290323
+      ],
+      "warnings": 55
+    },
+    "six_events": {
+      "total": 48,
+      "converged": 47,
+      "with_covariance": 46,
+      "improved_rms": 47,
+      "median_relative_radius_error": 0.035420564746014085,
+      "coverage": [
+        0.43478260869565216,
+        0.5,
+        0.6739130434782609,
+        0.6739130434782609,
+        0.7391304347826086
+      ],
+      "warnings": 38
+    }
+  },
+  "uncertainty": "uncalibrated"
+}

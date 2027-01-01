@@ -196,3 +196,24 @@ in the products, and the widths are fixed diagnostic choices. These
 given-ephemeris tests make no claim of blind recovery. EBLM J0247–51 (sector 2, 19,737 rows) uses the published epoch and period,
 with a fixed four-hour box, to test a shallower secondary. None of these
 targets trains an empirical profile.
+
+## Phase 10.1 geometry controls
+
+The [physical manifest](../../benchmarks/v10_1/products.json) records the MAST
+URLs, full-file SHA-256 digests, Kepler passband, literature references
+and asymmetric impact errors for the three unmodified FITS files in
+`physical/`. Kepler-447 tests blind grazing recovery. TrES-2 compares a
+short-cadence month to the long-cadence quarter containing it. These are
+regression controls. The existing AI Phe observation tests sparse support.
+The [experiment guide](../../docs/modeling-quality.md) describes the
+independent simulations and the injections on original flux samples.
+
+## Phase 11.1 contact geometry
+
+The [additional manifest](../../benchmarks/v11_1/products.json) pins
+two more unmodified MAST light curves in `physical/` by SHA-256.
+[Kepler-76](https://iopscience.iop.org/article/10.3847/1538-3881/ab1b30)
+tests near-contact geometry in Kepler Q2 long cadence.
+[TOI-564](https://arxiv.org/abs/1912.10186) tests a grazing system in
+TESS Sector 8. Both tests start from a blind search. Literature
+parameters are contextual and never enter the likelihood or priors.

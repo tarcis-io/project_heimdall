@@ -1,0 +1,8 @@
+[
+  {"target":"HAT-P-7","version":"v1","reference":"KOI DR25","source":"https://exoplanetarchive.ipac.caltech.edu/overview/HAT-P-7%20b","radius_ratio":0.075522,"impact":0.224,"scaled_axis":4.602},
+  {"target":"Kepler-10","version":"v1","reference":"KOI DR25","source":"https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-10%20b","radius_ratio":0.012545,"impact":0.022,"scaled_axis":3.65398},
+  {"target":"pi Men","version":"v1","reference":"Larsen et al. 2026","source":"https://exoplanetarchive.ipac.caltech.edu/overview/pi%20Men%20c","radius_ratio":0.0171,"impact":0.61,"scaled_axis":13.0},
+  {"target":"WASP-5","version":"v6","reference":"Patel & Espinoza 2022","source":"https://exoplanetarchive.ipac.caltech.edu/overview/WASP-5%20b","radius_ratio":0.111,"impact":0.361,"scaled_axis":5.40},
+  {"target":"WASP-121","version":"v4","reference":"Patel & Espinoza 2022","source":"https://exoplanetarchive.ipac.caltech.edu/overview/WASP-121%20b","radius_ratio":0.1217,"impact":0.091,"scaled_axis":3.81},
+  {"target":"KIC 10661783","version":"v9","reference":"eclipsing binary control","source":"https://iopscience.iop.org/article/10.3847/1538-3881/aa8fd6"}
+]

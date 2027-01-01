@@ -1,0 +1,5967 @@
+{
+  "summary": {
+    "all": {
+      "total": 96,
+      "converged": 92,
+      "with_covariance": 90,
+      "improved_rms": 92,
+      "median_relative_radius_error": 0.054435578298770576,
+      "coverage": [
+        0.5222222222222223,
+        0.4777777777777778,
+        0.7555555555555555,
+        0.7333333333333333,
+        0.7777777777777778
+      ],
+      "warnings": 83
+    },
+    "white": {
+      "total": 48,
+      "converged": 46,
+      "with_covariance": 45,
+      "improved_rms": 46,
+      "median_relative_radius_error": 0.028608072005761355,
+      "coverage": [
+        0.6222222222222222,
+        0.5777777777777777,
+        0.8,
+        0.8222222222222222,
+        0.8444444444444444
+      ],
+      "warnings": 37
+    },
+    "correlated": {
+      "total": 48,
+      "converged": 46,
+      "with_covariance": 45,
+      "improved_rms": 46,
+      "median_relative_radius_error": 0.08076246612531796,
+      "coverage": [
+        0.4222222222222222,
+        0.37777777777777777,
+        0.7111111111111111,
+        0.6444444444444445,
+        0.7111111111111111
+      ],
+      "warnings": 46
+    },
+    "grazing": {
+      "total": 32,
+      "converged": 28,
+      "with_covariance": 28,
+      "improved_rms": 28,
+      "median_relative_radius_error": 0.48487092954912214,
+      "coverage": [
+        0.6071428571428571,
+        0.5,
+        0.6785714285714286,
+        0.7142857142857143,
+        0.8214285714285714
+      ],
+      "warnings": 28
+    },
+    "sparse": {
+      "total": 48,
+      "converged": 45,
+      "with_covariance": 44,
+      "improved_rms": 45,
+      "median_relative_radius_error": 0.09642229089693137,
+      "coverage": [
+        0.6136363636363636,
+        0.45454545454545453,
+        0.8409090909090909,
+        0.7954545454545454,
+        0.8181818181818182
+      ],
+      "warnings": 45
+    },
+    "TESS": {
+      "total": 48,
+      "converged": 48,
+      "with_covariance": 48,
+      "improved_rms": 48,
+      "median_relative_radius_error": 0.03776789147859547,
+      "coverage": [
+        0.4166666666666667,
+        0.2916666666666667,
+        0.7083333333333334,
+        0.7083333333333334,
+        0.7291666666666666
+      ],
+      "warnings": 42
+    },
+    "Kepler": {
+      "total": 48,
+      "converged": 44,
+      "with_covariance": 42,
+      "improved_rms": 44,
+      "median_relative_radius_error": 0.06374060242560833,
+      "coverage": [
+        0.6428571428571429,
+        0.6904761904761905,
+        0.8095238095238095,
+        0.7619047619047619,
+        0.8333333333333334
+      ],
+      "warnings": 41
+    }
+  },
+  "trials": [
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.004593079,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070037655736764,
+      "epoch_bjd_tdb": 2457001.0080134254,
+      "radius_ratio": 0.025202064025712564,
+      "impact": 0.9664478520889735,
+      "scaled_axis": 2.6024285083238765,
+      "hours": 3.3314838679228247,
+      "warnings": [
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 112.92451877657493,
+      "box_rms_ppm": 124.14267823423407,
+      "lag_one": -0.12254244129075827,
+      "reduced_chi_square": 0.9996002179067932,
+      "integration_ppm": 0.0008051417310639408,
+      "profile": [
+        {
+          "radius_ratio": 0.02384889565096512,
+          "delta_chi_square": 0.49715528723487523
+        },
+        {
+          "radius_ratio": 0.026555232400460007,
+          "delta_chi_square": 0.5477592487309266
+        }
+      ],
+      "errors": [
+        0.0013892437243310824,
+        0.004195963632413111,
+        0.0013531683747474443,
+        0.012940675109276264,
+        0.39116790858849854
+      ],
+      "seed": 10000000,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.006593079,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0009623442632360479,
+        "epoch_bjd_tdb": 0.0014203465543687344,
+        "radius_ratio": 0.005202064025712563,
+        "impact": 0.7164478520889735,
+        "scaled_axis": -6.397571491676123
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2187,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998023555,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071852552525054,
+      "epoch_bjd_tdb": 2457000.9949289355,
+      "radius_ratio": 0.02024528811928789,
+      "impact": 0.178986356043276,
+      "scaled_axis": 10.267438632589474,
+      "hours": 2.299732654214208,
+      "warnings": [
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 499.7364445534686,
+      "box_rms_ppm": 501.85753842939926,
+      "lag_one": -0.0019347736083125033,
+      "reduced_chi_square": 1.0067719007385783,
+      "integration_ppm": 0.000539722488923644,
+      "profile": [
+        {
+          "radius_ratio": 0.015491278155260302,
+          "delta_chi_square": 37.94429841569763
+        },
+        {
+          "radius_ratio": 0.024999298083315476,
+          "delta_chi_square": 5.18216056446272
+        }
+      ],
+      "errors": [
+        0.0005049742067824092,
+        0.0015319931858932035,
+        0.004754009964027587,
+        7.927846595122603,
+        14.842336802396892
+      ],
+      "seed": 10000001,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000023555,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0008525525250537846,
+        "epoch_bjd_tdb": -0.0050946194678545,
+        "radius_ratio": 0.00024528811928788835,
+        "impact": -0.07101364395672399,
+        "scaled_axis": 1.2674386325894744
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0156287937,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0717554095742385,
+      "epoch_bjd_tdb": 2457001.01558253,
+      "radius_ratio": 0.02479294942173376,
+      "impact": 0.9381775070869917,
+      "scaled_axis": 3.345717642634536,
+      "hours": 3.021321118622795,
+      "warnings": [
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 90.94006741385992,
+      "box_rms_ppm": 100.39738453595774,
+      "lag_one": 0.5353434096130082,
+      "reduced_chi_square": 0.6482766642068448,
+      "integration_ppm": 0.0018918003830137309,
+      "profile": [
+        {
+          "radius_ratio": 0.023089774254315673,
+          "delta_chi_square": 0.2910105121063111
+        },
+        {
+          "radius_ratio": 0.026496124589151848,
+          "delta_chi_square": 2.0737875702768207
+        }
+      ],
+      "errors": [
+        0.001141202728649707,
+        0.0034650682205881844,
+        0.001703175167418088,
+        0.049603479796890795,
+        1.1547187218603927
+      ],
+      "seed": 10000002,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0176287936,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0007554095742383637,
+        "epoch_bjd_tdb": -0.00204626377671957,
+        "radius_ratio": 0.00479294942173376,
+        "impact": 0.6881775070869917,
+        "scaled_axis": -5.654282357365464
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2186,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9987818734,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.073058186803849,
+      "epoch_bjd_tdb": 2457000.996088636,
+      "radius_ratio": 0.02163554997417488,
+      "impact": 0.5085104771798084,
+      "scaled_axis": 7.408863052623783,
+      "hours": 2.8211733651192654,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 497.8782338308824,
+      "box_rms_ppm": 502.5464030281243,
+      "lag_one": 0.7365785911986665,
+      "reduced_chi_square": 0.9993022780811697,
+      "integration_ppm": 0.000230417129820637,
+      "profile": [
+        {
+          "radius_ratio": 0.018732050314485847,
+          "delta_chi_square": 13.997156609295416
+        },
+        {
+          "radius_ratio": 0.024539049633863913,
+          "delta_chi_square": 5.012526128717582
+        }
+      ],
+      "errors": [
+        0.0005524285909562501,
+        0.0016736096595846742,
+        0.0029034996596890342,
+        1.1729117865084266,
+        5.819842878720993
+      ],
+      "seed": 10000003,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0007818732,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.002058186803848727,
+        "epoch_bjd_tdb": -0.004693237133324146,
+        "radius_ratio": 0.0016355499741748797,
+        "impact": 0.25851047717980835,
+        "scaled_axis": -1.5911369473762171
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 49,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.011933571,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.072862904442347,
+      "epoch_bjd_tdb": 2457001.015727863,
+      "radius_ratio": 0.025504492249891625,
+      "impact": 0.9737682306757934,
+      "scaled_axis": 2.848561584865968,
+      "hours": 2.8271421976428424,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 111.02667395096034,
+      "box_rms_ppm": 116.22066796060052,
+      "lag_one": -0.23697974770397134,
+      "reduced_chi_square": 1.0486444342049128,
+      "integration_ppm": 0.00041552461471638935,
+      "profile": [
+        {
+          "radius_ratio": 0.02163861025687796,
+          "delta_chi_square": 0.2903025230451064
+        },
+        {
+          "radius_ratio": 0.02937037424290529,
+          "delta_chi_square": 0.0354312964539929
+        }
+      ],
+      "errors": [
+        0.008414901397256876,
+        0.005905290894745591,
+        0.003865881993013664,
+        0.020455317930063808,
+        0.7709824040405753
+      ],
+      "seed": 10000004,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.013933571,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0018629044423468244,
+        "epoch_bjd_tdb": 0.001794292125850916,
+        "radius_ratio": 0.0055044922498916245,
+        "impact": 0.7237682306757934,
+        "scaled_axis": -6.151438415134032
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 729,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9983083955,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070493203510229,
+      "epoch_bjd_tdb": 2457001.000780644,
+      "radius_ratio": 0.020066237707819113,
+      "impact": 0.11204435656330754,
+      "scaled_axis": 9.372285372890296,
+      "hours": 2.5427197286558862,
+      "warnings": [
+        "sparse_events",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 487.3870439069399,
+      "box_rms_ppm": 489.31840799948367,
+      "lag_one": 0.08225530468103351,
+      "reduced_chi_square": 0.9620618288017982,
+      "integration_ppm": 0.00013419687583393625,
+      "profile": [
+        {
+          "radius_ratio": 0.009631751563802615,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 0.03050072385183561,
+          "delta_chi_square": 8.10894928973596
+        }
+      ],
+      "errors": [
+        0.003194650695208038,
+        0.0021989946770845014,
+        0.010434486144016498,
+        28.773084448136842,
+        30.045072635249124
+      ],
+      "seed": 10000005,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0003083954,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0005067964897711441,
+        "epoch_bjd_tdb": 0.00047224853187799454,
+        "radius_ratio": 6.623770781911259e-05,
+        "impact": -0.13795564343669248,
+        "scaled_axis": 0.3722853728902962
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 50,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998478919,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0639978015350167,
+      "epoch_bjd_tdb": 2457001.008749041,
+      "radius_ratio": 0.023342700003407102,
+      "impact": 0.6493130190968285,
+      "scaled_axis": 6.756947937980759,
+      "hours": 2.759156273193775,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 78.89912111361384,
+      "box_rms_ppm": 103.2567961023027,
+      "lag_one": 0.39686764308264744,
+      "reduced_chi_square": 0.5271909986873902,
+      "integration_ppm": 0.0009533830391816878,
+      "profile": [
+        {
+          "radius_ratio": -0.11442851264869477,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 0.16111391265550898,
+          "delta_chi_square": 0.11594186225372738
+        }
+      ],
+      "errors": [
+        0.006292298401766631,
+        0.0034863085565881202,
+        0.13777121265210188,
+        31.916856713826295,
+        233.56013871726535
+      ],
+      "seed": 10000006,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0004789187,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.007002198464983511,
+        "epoch_bjd_tdb": 0.008270122110843658,
+        "radius_ratio": 0.0033427000034071015,
+        "impact": 0.3993130190968285,
+        "scaled_axis": -2.243052062019241
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 729,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9985748194,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0590357343716033,
+      "epoch_bjd_tdb": 2457001.0065565375,
+      "radius_ratio": 0.021206364357362943,
+      "impact": 0.062411232811732616,
+      "scaled_axis": 10.651612516812955,
+      "hours": 2.2397731940839125,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 535.2294752224302,
+      "box_rms_ppm": 538.3020287715452,
+      "lag_one": 0.7745311245147203,
+      "reduced_chi_square": 1.1602058941448563,
+      "integration_ppm": 0.0005692740723262091,
+      "profile": [
+        {
+          "radius_ratio": 0.012368921294335616,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 0.03004380742039027,
+          "delta_chi_square": 23.729619217756067
+        }
+      ],
+      "errors": [
+        0.003131631820352057,
+        0.002148092357780924,
+        0.008837443063027327,
+        41.727658357854196,
+        27.488726669470477
+      ],
+      "seed": 10000007,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0005748193,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.01196426562839692,
+        "epoch_bjd_tdb": 0.005981718190014362,
+        "radius_ratio": 0.0012063643573629428,
+        "impact": -0.1875887671882674,
+        "scaled_axis": 1.6516125168129552
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9983649645,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070919942800064,
+      "epoch_bjd_tdb": 2457001.0007360564,
+      "radius_ratio": 0.08003799106570508,
+      "impact": 0.5661463623888655,
+      "scaled_axis": 8.853438937248457,
+      "hours": 2.446640611084513,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 112.4677619728709,
+      "box_rms_ppm": 606.2160288452914,
+      "lag_one": -0.21077318788475083,
+      "reduced_chi_square": 0.999807840811929,
+      "integration_ppm": 0.010281444362547631,
+      "profile": [
+        {
+          "radius_ratio": 0.07869650461095799,
+          "delta_chi_square": 0.7871577385620441
+        },
+        {
+          "radius_ratio": 0.08137947752045217,
+          "delta_chi_square": 1.3287541263091072
+        }
+      ],
+      "errors": [
+        7.363888830809806e-05,
+        0.00021703182122573785,
+        0.0013414864547470885,
+        0.11493891549478708,
+        0.8280392392147777
+      ],
+      "seed": 10000008,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0003649644,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -8.005719993597893e-05,
+        "epoch_bjd_tdb": 0.0003710919991135597,
+        "radius_ratio": 3.799106570508137e-05,
+        "impact": 0.016146362388865465,
+        "scaled_axis": -0.1465610627515428
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998127723,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0711600924856035,
+      "epoch_bjd_tdb": 2457000.999808753,
+      "radius_ratio": 0.07955963128105306,
+      "impact": 0.5120596155317689,
+      "scaled_axis": 9.266997875271953,
+      "hours": 2.4141148167675945,
+      "warnings": [],
+      "rms_ppm": 493.48200644081993,
+      "box_rms_ppm": 790.1679363811078,
+      "lag_one": -0.0033916918541864404,
+      "reduced_chi_square": 0.9822154457461243,
+      "integration_ppm": 0.0006640082927944491,
+      "profile": [
+        {
+          "radius_ratio": 0.07914419540227301,
+          "delta_chi_square": 1.0978898512612432
+        },
+        {
+          "radius_ratio": 0.07997506715983312,
+          "delta_chi_square": 1.0953431248435663
+        }
+      ],
+      "errors": [
+        5.875878006027743e-05,
+        0.00017785151913879229,
+        0.0004154358787800612,
+        0.03818234136349778,
+        0.24082598718739573
+      ],
+      "seed": 10000009,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000127723,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0001600924856033359,
+        "epoch_bjd_tdb": -0.00031897006556391716,
+        "radius_ratio": -0.0004403687189469402,
+        "impact": -0.037940384468231114,
+        "scaled_axis": 0.2669978752719526
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0135956192,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0708593013733436,
+      "epoch_bjd_tdb": 2457001.0158903063,
+      "radius_ratio": 0.07924888944452199,
+      "impact": 0.47278140292418697,
+      "scaled_axis": 9.495322822601478,
+      "hours": 2.4041683271947147,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 93.85910661533876,
+      "box_rms_ppm": 633.358416908958,
+      "lag_one": 0.5495209342609789,
+      "reduced_chi_square": 0.6963270467751435,
+      "integration_ppm": 0.006475132208194623,
+      "profile": [
+        {
+          "radius_ratio": 0.07779770984648927,
+          "delta_chi_square": 0.8531382089583417
+        },
+        {
+          "radius_ratio": 0.08070006904255471,
+          "delta_chi_square": 1.3188592669609278
+        }
+      ],
+      "errors": [
+        7.375628376162591e-05,
+        0.00022652733785104133,
+        0.0014511795980327192,
+        0.17542333815391323,
+        0.9962380072325672
+      ],
+      "seed": 10000010,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.015595619,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00014069862665655464,
+        "epoch_bjd_tdb": 0.0002946872264146805,
+        "radius_ratio": -0.0007511105554780101,
+        "impact": -0.07721859707581308,
+        "scaled_axis": 0.4953228226014783
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981301376,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709220567482856,
+      "epoch_bjd_tdb": 2457001.000174463,
+      "radius_ratio": 0.07962915702912926,
+      "impact": 0.5317866086772134,
+      "scaled_axis": 9.152388796645367,
+      "hours": 2.4167410530048286,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 472.26680426111307,
+      "box_rms_ppm": 772.6551805147453,
+      "lag_one": 0.7278208456686682,
+      "reduced_chi_square": 0.8995782687749179,
+      "integration_ppm": 0.0007012641578540979,
+      "profile": [
+        {
+          "radius_ratio": 0.07921819986876523,
+          "delta_chi_square": 1.019624803857596
+        },
+        {
+          "radius_ratio": 0.08004011418949329,
+          "delta_chi_square": 1.0632654169946818
+        }
+      ],
+      "errors": [
+        5.937620041297103e-05,
+        0.00017999897640490214,
+        0.0004109571603640301,
+        0.03500715527890162,
+        0.23280885113368813
+      ],
+      "seed": 10000011,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0001301374,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -7.794325171461836e-05,
+        "epoch_bjd_tdb": 4.4325366616249084e-05,
+        "radius_ratio": -0.00037084297087074114,
+        "impact": -0.018213391322786654,
+        "scaled_axis": 0.15238879664536675
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 46,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999659059,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070519053760212,
+      "epoch_bjd_tdb": 2457001.002261245,
+      "radius_ratio": 0.07863860262996407,
+      "impact": 0.3866900564722794,
+      "scaled_axis": 9.968859347073417,
+      "hours": 2.3752071746533696,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 96.10348289790548,
+      "box_rms_ppm": 782.1668339037592,
+      "lag_one": -0.2614580542813894,
+      "reduced_chi_square": 0.7973919924079741,
+      "integration_ppm": 0.009573518089389665,
+      "profile": [
+        {
+          "radius_ratio": 0.07599243286327821,
+          "delta_chi_square": 25.691150184096674
+        },
+        {
+          "radius_ratio": 0.08128477239664993,
+          "delta_chi_square": 1.6244247401874325
+        }
+      ],
+      "errors": [
+        0.0004530001107189029,
+        0.00027028882753745017,
+        0.0026461697666858605,
+        0.4388259539170906,
+        1.9534636137174755
+      ],
+      "seed": 10000012,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001659059,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00048094623978833795,
+        "epoch_bjd_tdb": 0.0006021861918270588,
+        "radius_ratio": -0.0013613973700359328,
+        "impact": -0.16330994352772066,
+        "scaled_axis": 0.9688593470734173
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 685,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9989614473,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0713118619316178,
+      "epoch_bjd_tdb": 2457001.000635042,
+      "radius_ratio": 0.08032849114524698,
+      "impact": 0.5609920790576949,
+      "scaled_axis": 8.971604030641204,
+      "hours": 2.423592230481921,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 502.19886355362337,
+      "box_rms_ppm": 812.4004946695657,
+      "lag_one": -0.010118976046732444,
+      "reduced_chi_square": 1.0222457604134154,
+      "integration_ppm": 0.00028623803327576525,
+      "profile": [
+        {
+          "radius_ratio": 0.07962277878136298,
+          "delta_chi_square": 0.798872628436925
+        },
+        {
+          "radius_ratio": 0.08103420350913099,
+          "delta_chi_square": 0.9364677140050617
+        }
+      ],
+      "errors": [
+        0.00035817511191762867,
+        0.00025334244846195696,
+        0.0007057123638840019,
+        0.05323673173333579,
+        0.3826640973460746
+      ],
+      "seed": 10000013,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000961447,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00031186193161758524,
+        "epoch_bjd_tdb": -0.00032640527933835983,
+        "radius_ratio": 0.0003284911452469813,
+        "impact": 0.010992079057694837,
+        "scaled_axis": -0.028395969358795625
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 47,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0131344446,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0717028579113475,
+      "epoch_bjd_tdb": 2457001.014679689,
+      "radius_ratio": 0.07946864008178303,
+      "impact": 0.5829440721838335,
+      "scaled_axis": 8.740592424626938,
+      "hours": 2.449041937101897,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 86.04586807828501,
+      "box_rms_ppm": 530.4307278459808,
+      "lag_one": 0.5775560176046765,
+      "reduced_chi_square": 0.6359336557515433,
+      "integration_ppm": 0.011048918113765183,
+      "profile": [
+        {
+          "radius_ratio": 0.07719721178746487,
+          "delta_chi_square": 0.6747286061953659
+        },
+        {
+          "radius_ratio": 0.08174006837610119,
+          "delta_chi_square": 1.5685688158384927
+        }
+      ],
+      "errors": [
+        0.0004601223461852335,
+        0.00036430453143543334,
+        0.0022714282943181625,
+        0.18400763510079796,
+        1.3814173490813486
+      ],
+      "seed": 10000014,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0151344445,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0007028579113472766,
+        "epoch_bjd_tdb": -0.000454755499958992,
+        "radius_ratio": -0.0005313599182169698,
+        "impact": 0.03294407218383344,
+        "scaled_axis": -0.25940757537306247
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.99914448,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071676318099996,
+      "epoch_bjd_tdb": 2457001.000539548,
+      "radius_ratio": 0.07771251846942327,
+      "impact": 0.43866318400846904,
+      "scaled_axis": 9.564235532145613,
+      "hours": 2.4220652490885146,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 513.5243068590801,
+      "box_rms_ppm": 725.5022321096344,
+      "lag_one": 0.7465615635503693,
+      "reduced_chi_square": 1.0688516905304435,
+      "integration_ppm": 0.0006944643748951762,
+      "profile": [
+        {
+          "radius_ratio": 0.07693183034421625,
+          "delta_chi_square": 1.1496419868900603
+        },
+        {
+          "radius_ratio": 0.0784932065946303,
+          "delta_chi_square": 1.346739373077753
+        }
+      ],
+      "errors": [
+        0.0003585228421698804,
+        0.0002529636696420834,
+        0.0007806881252070215,
+        0.09661259234599379,
+        0.49315825112508627
+      ],
+      "seed": 10000015,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.00114448,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0006763180999960205,
+        "epoch_bjd_tdb": -0.0006049317307770252,
+        "radius_ratio": -0.0022874815305767293,
+        "impact": -0.111336815991531,
+        "scaled_axis": 0.564235532145613
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 59,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0072553195,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0714101040572714,
+      "epoch_bjd_tdb": 2457001.008452391,
+      "radius_ratio": 0.3235903744515764,
+      "impact": 1.2785065643767142,
+      "scaled_axis": 8.244865458668416,
+      "hours": 0.9869632829357194,
+      "warnings": [
+        "underresolved",
+        "grazing",
+        "ambiguous_geometry",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 104.17927420174455,
+      "box_rms_ppm": 2041.4885419255363,
+      "lag_one": -0.05455365563793229,
+      "reduced_chi_square": 1.058773064184746,
+      "integration_ppm": 0.011570960856133183,
+      "profile": [
+        {
+          "radius_ratio": -651.8615268079693,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 652.5087075568724,
+          "delta_chi_square": null
+        }
+      ],
+      "errors": [
+        0.000279007773971142,
+        0.0007787999457270925,
+        652.1851171824209,
+        674.985039606568,
+        127.44599765603006
+      ],
+      "seed": 10000016,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0092553194,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00041010405727126553,
+        "epoch_bjd_tdb": -0.0008029285818338394,
+        "radius_ratio": 0.24359037445157639,
+        "impact": 0.26850656437671416,
+        "scaled_axis": -0.755134541331584
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998067888,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712945272621197,
+      "epoch_bjd_tdb": 2457000.999550093,
+      "radius_ratio": 0.3292375799183124,
+      "impact": 1.2824397823655196,
+      "scaled_axis": 8.923029446093235,
+      "hours": 0.9291565572148666,
+      "warnings": [
+        "grazing",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 488.2616829304893,
+      "box_rms_ppm": 2060.3251866865185,
+      "lag_one": -0.02672835444085961,
+      "reduced_chi_square": 0.9730824562229738,
+      "integration_ppm": 0.0001449756981131145,
+      "profile": [
+        {
+          "radius_ratio": -136.96153427260174,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 137.62000943243834,
+          "delta_chi_square": null
+        }
+      ],
+      "errors": [
+        0.00019932815523642148,
+        0.0006035147055958317,
+        137.29077185252004,
+        142.16796653919909,
+        33.977891029517835
+      ],
+      "seed": 10000017,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000067888,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00029452726211953717,
+        "epoch_bjd_tdb": -0.0005177948623895645,
+        "radius_ratio": 0.24923757991831236,
+        "impact": 0.2724397823655196,
+        "scaled_axis": -0.0769705539067651
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 58,
+      "status": "iteration_limit",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.001338095,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "seed": 10000018,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.003338095,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      }
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998709403,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0708038948522103,
+      "epoch_bjd_tdb": 2457000.9996856586,
+      "radius_ratio": 0.04952918706748157,
+      "impact": 0.951032067201423,
+      "scaled_axis": 9.947652378986822,
+      "hours": 1.0520102713166444,
+      "warnings": [
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 489.86559142725787,
+      "box_rms_ppm": 1989.0050381730046,
+      "lag_one": 0.7253978002569603,
+      "reduced_chi_square": 0.9794859842166166,
+      "integration_ppm": 7.552980463287895e-05,
+      "profile": [
+        {
+          "radius_ratio": 0.04703182701488797,
+          "delta_chi_square": 2.196835637832919
+        },
+        {
+          "radius_ratio": 0.05202654712007517,
+          "delta_chi_square": 0.37982266992003133
+        }
+      ],
+      "errors": [
+        0.00021776378270459552,
+        0.0006592176822039947,
+        0.0024973600525936028,
+        0.010351619987919268,
+        0.6702247314383712
+      ],
+      "seed": 10000019,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000709403,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0001961051477898934,
+        "epoch_bjd_tdb": -0.0010237442329525948,
+        "radius_ratio": -0.03047081293251843,
+        "impact": -0.05896793279857704,
+        "scaled_axis": 0.9476523789868221
+      },
+      "covered": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.013825553,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0738901974996673,
+      "epoch_bjd_tdb": 2457001.014104359,
+      "radius_ratio": 0.04190594446521927,
+      "impact": 0.5333245504785314,
+      "scaled_axis": 30.684243601706164,
+      "hours": 0.6851944302534289,
+      "warnings": [
+        "sparse_events",
+        "underresolved",
+        "correlated_residuals",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 61.16282729501832,
+      "box_rms_ppm": 2084.8912825181765,
+      "lag_one": -0.28664453521238964,
+      "reduced_chi_square": 0.493589843136698,
+      "integration_ppm": 0.01913769587247316,
+      "profile": [
+        {
+          "radius_ratio": -9.703599861445324,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 9.787411750375762,
+          "delta_chi_square": null
+        }
+      ],
+      "errors": [
+        0.00512770220792728,
+        0.01509910566742636,
+        9.745505805910543,
+        1900.54051379596,
+        42947.52127685695
+      ],
+      "seed": 10000020,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.015825553,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0028901974996671242,
+        "epoch_bjd_tdb": -0.001721194013953209,
+        "radius_ratio": -0.03809405553478073,
+        "impact": -0.47667544952146856,
+        "scaled_axis": 21.684243601706164
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 283,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981356165,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070604803482408,
+      "epoch_bjd_tdb": 2457001.0016490896,
+      "radius_ratio": 0.06896825900012936,
+      "impact": 0.9921823683982972,
+      "scaled_axis": 9.259653638241533,
+      "hours": 1.013978982410216,
+      "warnings": [
+        "sparse_events",
+        "grazing",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 481.71901438595705,
+      "box_rms_ppm": 2035.0649999439559,
+      "lag_one": 0.01722132449964284,
+      "reduced_chi_square": 0.9587015780487119,
+      "integration_ppm": 0.00017568102528287,
+      "profile": [
+        {
+          "radius_ratio": -0.03920477291243349,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 0.1771412909126922,
+          "delta_chi_square": 0.03700308648387818
+        }
+      ],
+      "errors": [
+        0.0012858046645090725,
+        0.0009088395429367654,
+        0.10817303191256285,
+        0.1691283773109963,
+        3.780785132236404
+      ],
+      "seed": 10000021,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0001356164,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0003951965175921224,
+        "epoch_bjd_tdb": 0.0015134732238948345,
+        "radius_ratio": -0.011031740999870643,
+        "impact": -0.0178176316017028,
+        "scaled_axis": 0.25965363824153265
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0014132727,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071517720380649,
+      "epoch_bjd_tdb": 2457001.0028250003,
+      "radius_ratio": 0.04202753526543463,
+      "impact": 0.7876192309455102,
+      "scaled_axis": 21.39362209681833,
+      "hours": 0.7489409937124097,
+      "warnings": [
+        "sparse_events",
+        "underresolved",
+        "correlated_residuals",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 45.93227241955236,
+      "box_rms_ppm": 1757.5340929274669,
+      "lag_one": -0.20004456466375814,
+      "reduced_chi_square": 0.27837291210316273,
+      "integration_ppm": 0.0040909240439646055,
+      "profile": [
+        {
+          "radius_ratio": -53.686432544310954,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 53.77048761484182,
+          "delta_chi_square": null
+        }
+      ],
+      "errors": [
+        0.03659447794672801,
+        0.0201563357045176,
+        53.72846007957639,
+        3775.086418329351,
+        163953.926805995
+      ],
+      "seed": 10000022,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0034132726,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0005177203806487896,
+        "epoch_bjd_tdb": -0.0005882722325623035,
+        "radius_ratio": -0.03797246473456537,
+        "impact": -0.22238076905448978,
+        "scaled_axis": 12.39362209681833
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 284,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9991427516,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0734853156130844,
+      "epoch_bjd_tdb": 2457000.998128062,
+      "radius_ratio": 0.393106214658285,
+      "impact": 1.3488240894563515,
+      "scaled_axis": 9.18829442183026,
+      "hours": 0.900403349125165,
+      "warnings": [
+        "sparse_events",
+        "grazing",
+        "correlated_residuals",
+        "profile_unresolved"
+      ],
+      "rms_ppm": 491.608425907497,
+      "box_rms_ppm": 2076.2510591674436,
+      "lag_one": 0.7408298437377064,
+      "reduced_chi_square": 0.9983533355083951,
+      "integration_ppm": 9.185752158913374e-05,
+      "profile": [
+        {
+          "radius_ratio": -75.66578331277452,
+          "delta_chi_square": null
+        },
+        {
+          "radius_ratio": 76.4519957420911,
+          "delta_chi_square": null
+        }
+      ],
+      "errors": [
+        0.001183859587757435,
+        0.0008369497358178055,
+        76.05888952743281,
+        78.07931190984029,
+        60.72120887865738
+      ],
+      "seed": 10000023,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0011427514,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0024853156130841825,
+        "epoch_bjd_tdb": -0.0030146893113851547,
+        "radius_ratio": 0.313106214658285,
+        "impact": 0.33882408945635145,
+        "scaled_axis": 0.18829442183026046
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.015162416,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0728651019104283,
+      "epoch_bjd_tdb": 2457001.0120584727,
+      "radius_ratio": 0.019822571984451157,
+      "impact": 0.005138097906217933,
+      "scaled_axis": 10.063336040492072,
+      "hours": 2.38302286088464,
+      "warnings": [
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 130.25412752807668,
+      "box_rms_ppm": 133.66433466718527,
+      "lag_one": 0.05084198208866641,
+      "reduced_chi_square": 1.329942404764819,
+      "integration_ppm": 0.0037994839496846566,
+      "profile": [],
+      "errors": [
+        0.0012695666339303843,
+        0.003903072513772978,
+        0.011214233390052092,
+        700.1432690103203,
+        35.71081223026012
+      ],
+      "seed": 10000024,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0171624157,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.001865101910428102,
+        "epoch_bjd_tdb": -0.005103942938148975,
+        "radius_ratio": -0.00017742801554884377,
+        "impact": -0.24486190209378206,
+        "scaled_axis": 1.0633360404920715
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2187,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981080075,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070253334356297,
+      "epoch_bjd_tdb": 2457001.004151945,
+      "radius_ratio": 0.01982673857104784,
+      "impact": 0.2329665681490497,
+      "scaled_axis": 8.514851999784188,
+      "hours": 2.7422017722151684,
+      "warnings": [],
+      "rms_ppm": 486.4638536737627,
+      "box_rms_ppm": 489.0885415906399,
+      "lag_one": -0.04424199071927916,
+      "reduced_chi_square": 0.9540039926200495,
+      "integration_ppm": 0.00040804037926278625,
+      "profile": [],
+      "errors": [
+        0.0005654282832657964,
+        0.0017124011895307068,
+        0.004004390284947878,
+        5.093614477090496,
+        10.503662247403028
+      ],
+      "seed": 10000025,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0001080073,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0007466656437031816,
+        "epoch_bjd_tdb": 0.004043937660753727,
+        "radius_ratio": -0.00017326142895215946,
+        "impact": -0.017033431850950298,
+        "scaled_axis": -0.48514800021581195
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.004476124,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070909263721845,
+      "epoch_bjd_tdb": 2457001.0110444697,
+      "radius_ratio": 0.02528098278984645,
+      "impact": 0.9505446415035427,
+      "scaled_axis": 3.1090067672286703,
+      "hours": 3.054110546600843,
+      "warnings": [
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 95.56857163517134,
+      "box_rms_ppm": 112.10037568864234,
+      "lag_one": 0.5931990431901292,
+      "reduced_chi_square": 0.7159456180416902,
+      "integration_ppm": 0.0015863602653709563,
+      "profile": [],
+      "errors": [
+        0.0011469510391745395,
+        0.0034012952404502096,
+        0.0014161463534702464,
+        0.028285091733758528,
+        0.7517137197867746
+      ],
+      "seed": 10000026,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.006476124,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -9.073627815503471e-05,
+        "epoch_bjd_tdb": 0.004568345844745636,
+        "radius_ratio": 0.005280982789846449,
+        "impact": 0.7005446415035427,
+        "scaled_axis": -5.890993232771329
+      },
+      "covered": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2186,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998845975,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.068260548029108,
+      "epoch_bjd_tdb": 2457001.0091234725,
+      "radius_ratio": 0.022651167280357275,
+      "impact": 0.941021530696302,
+      "scaled_axis": 3.1418548795500567,
+      "hours": 3.140039636998145,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 469.7960535759542,
+      "box_rms_ppm": 472.4045792648682,
+      "lag_one": 0.7344688734253907,
+      "reduced_chi_square": 0.8897527222772006,
+      "integration_ppm": 2.2194579507583967e-05,
+      "profile": [],
+      "errors": [
+        0.0012779167037239624,
+        0.0038688776958554676,
+        0.0012252543987788936,
+        0.03039195303287184,
+        0.6859984640166819
+      ],
+      "seed": 10000027,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000845975,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.002739451970892315,
+        "epoch_bjd_tdb": 0.008277497719973326,
+        "radius_ratio": 0.002651167280357275,
+        "impact": 0.691021530696302,
+        "scaled_axis": -5.858145120449944
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 50,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0158906914,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.07436197707031,
+      "epoch_bjd_tdb": 2457001.0139529402,
+      "radius_ratio": 0.02144324760332982,
+      "impact": 0.6218558571633932,
+      "scaled_axis": 6.547588182515066,
+      "hours": 2.9274666663333373,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 117.98659473810018,
+      "box_rms_ppm": 128.29745554315565,
+      "lag_one": -0.1614305568224902,
+      "reduced_chi_square": 1.1789326336291233,
+      "integration_ppm": 0.0010323899513053902,
+      "profile": [],
+      "errors": [
+        0.007693460671694293,
+        0.0059341668177690715,
+        0.043598354051835694,
+        12.17000908050643,
+        77.92650499627372
+      ],
+      "seed": 10000028,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0178906913,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0033619770703099405,
+        "epoch_bjd_tdb": -0.003937751054763794,
+        "radius_ratio": 0.0014432476033298183,
+        "impact": 0.3718558571633932,
+        "scaled_axis": -2.4524118174849336
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 729,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9982925593,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.08194092752878,
+      "epoch_bjd_tdb": 2457001.0004716855,
+      "radius_ratio": 0.03654429840034047,
+      "impact": 0.9884503360164982,
+      "scaled_axis": 2.917446651219277,
+      "hours": 2.68260594621714,
+      "warnings": [
+        "sparse_events",
+        "grazing"
+      ],
+      "rms_ppm": 503.8195232199128,
+      "box_rms_ppm": 508.9044543231105,
+      "lag_one": -0.019766235003949854,
+      "reduced_chi_square": 1.0280281535090365,
+      "integration_ppm": 1.4857004515533845e-06,
+      "profile": [],
+      "errors": [
+        0.006356583305848105,
+        0.004494899398613822,
+        0.06052876021711871,
+        0.10935054264437416,
+        1.5372366907765975
+      ],
+      "seed": 10000029,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000292559,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.010940927528779731,
+        "epoch_bjd_tdb": 0.00017912639304995537,
+        "radius_ratio": 0.01654429840034047,
+        "impact": 0.7384503360164982,
+        "scaled_axis": -6.082553348780722
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 50,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.016005594,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.068791772249596,
+      "epoch_bjd_tdb": 2457001.0246892544,
+      "radius_ratio": 0.022783233266355542,
+      "impact": 0.9280715175774414,
+      "scaled_axis": 3.799732434096041,
+      "hours": 2.7411754195453653,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 111.48985096763823,
+      "box_rms_ppm": 116.17392524200099,
+      "lag_one": 0.6115168831923861,
+      "reduced_chi_square": 1.052675039700727,
+      "integration_ppm": 0.0008155360831096914,
+      "profile": [],
+      "errors": [
+        0.007634087344723356,
+        0.006257250109224808,
+        0.005278778128832351,
+        0.21719024628506348,
+        4.96994057610709
+      ],
+      "seed": 10000030,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0180055937,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0022082277504043013,
+        "epoch_bjd_tdb": 0.006683660671114922,
+        "radius_ratio": 0.0027832332663555413,
+        "impact": 0.6780715175774414,
+        "scaled_axis": -5.2002675659039586
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 729,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9980153884,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0844542229316825,
+      "epoch_bjd_tdb": 2457001.0075978795,
+      "radius_ratio": 0.02425987838648068,
+      "impact": 0.37186199985906454,
+      "scaled_axis": 10.844410201591348,
+      "hours": 2.077638805060227,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 492.93525677646153,
+      "box_rms_ppm": 511.7593651182772,
+      "lag_one": 0.7371466016586398,
+      "reduced_chi_square": 0.984089927861769,
+      "integration_ppm": 0.0004060317637666344,
+      "profile": [],
+      "errors": [
+        0.0022059081850185013,
+        0.0015626056293302055,
+        0.006354495621461012,
+        3.697270433361098,
+        17.020085390627507
+      ],
+      "seed": 10000031,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0000153882,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.013454222931682303,
+        "epoch_bjd_tdb": 0.007582491263747215,
+        "radius_ratio": 0.004259878386480679,
+        "impact": 0.12186199985906454,
+        "scaled_axis": 1.844410201591348
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0123695275,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709200230621656,
+      "epoch_bjd_tdb": 2457001.0142985224,
+      "radius_ratio": 0.07761720666759472,
+      "impact": 4.184846859166519e-09,
+      "scaled_axis": 10.758625428504846,
+      "hours": 2.353783306133722,
+      "warnings": [
+        "boundary",
+        "degenerate"
+      ],
+      "rms_ppm": 117.86646400131913,
+      "box_rms_ppm": 607.532408693329,
+      "lag_one": -0.046540916347093585,
+      "reduced_chi_square": 1.098097598839429,
+      "integration_ppm": 0.010150509877071556,
+      "profile": [],
+      "errors": [],
+      "seed": 10000032,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0143695273,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -7.997693783456938e-05,
+        "epoch_bjd_tdb": -7.10049644112587e-05,
+        "radius_ratio": -0.002382793332405278,
+        "impact": -0.5499999958151531,
+        "scaled_axis": 1.7586254285048462
+      },
+      "covered": []
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981329376,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070981436504979,
+      "epoch_bjd_tdb": 2457001.000318658,
+      "radius_ratio": 0.08054752107892696,
+      "impact": 0.5935857942515538,
+      "scaled_axis": 8.68113461176388,
+      "hours": 2.450258819548963,
+      "warnings": [],
+      "rms_ppm": 485.34356097288656,
+      "box_rms_ppm": 791.8017141004062,
+      "lag_one": 0.01374053682301048,
+      "reduced_chi_square": 0.9500854344506284,
+      "integration_ppm": 0.0004896276717403225,
+      "profile": [],
+      "errors": [
+        6.154427620999492e-05,
+        0.00018636483520059126,
+        0.00039667274773090664,
+        0.026232388337874286,
+        0.20389589674282926
+      ],
+      "seed": 10000033,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0001329374,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -1.856349502116217e-05,
+        "epoch_bjd_tdb": 0.00018572062253952026,
+        "radius_ratio": 0.0005475210789269574,
+        "impact": 0.04358579425155373,
+        "scaled_axis": -0.31886538823611943
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0089302547,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709309962850844,
+      "epoch_bjd_tdb": 2457001.0108373663,
+      "radius_ratio": 0.0805415178304013,
+      "impact": 0.583210798239269,
+      "scaled_axis": 8.744342595182482,
+      "hours": 2.450356451801259,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 94.87730134009843,
+      "box_rms_ppm": 640.855099748007,
+      "lag_one": 0.6477274587087428,
+      "reduced_chi_square": 0.7115166685530586,
+      "integration_ppm": 0.009742143425306438,
+      "profile": [],
+      "errors": [
+        7.573283306548137e-05,
+        0.00023527398580012736,
+        0.0012103226262210661,
+        0.09598738656362071,
+        0.7216498076522997
+      ],
+      "seed": 10000034,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0109302546,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -6.900371491580515e-05,
+        "epoch_bjd_tdb": -9.28882509469986e-05,
+        "radius_ratio": 0.0005415178304012946,
+        "impact": 0.03321079823926898,
+        "scaled_axis": -0.25565740481751753
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9986396083,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0710925193737464,
+      "epoch_bjd_tdb": 2457001.0004572645,
+      "radius_ratio": 0.07975120480432953,
+      "impact": 0.561106775288452,
+      "scaled_axis": 8.92562009243135,
+      "hours": 2.434027247408708,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 488.59428667563316,
+      "box_rms_ppm": 777.9690287173474,
+      "lag_one": 0.7408362284197565,
+      "reduced_chi_square": 0.9628549871206843,
+      "integration_ppm": 0.0004576796719391041,
+      "profile": [],
+      "errors": [
+        6.073470823379426e-05,
+        0.00018388945862550906,
+        0.00040596687643965247,
+        0.030871637402189744,
+        0.22085116352684298
+      ],
+      "seed": 10000035,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000639608,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 9.251937374621377e-05,
+        "epoch_bjd_tdb": -0.00018234364688396454,
+        "radius_ratio": -0.0002487951956704759,
+        "impact": 0.011106775288451942,
+        "scaled_axis": -0.07437990756864998
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 46,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.015655215,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0715165380429976,
+      "epoch_bjd_tdb": 2457001.017473214,
+      "radius_ratio": 0.08031297477066844,
+      "impact": 0.5730375068147208,
+      "scaled_axis": 8.926337081044673,
+      "hours": 2.4166297390698315,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 108.155743466911,
+      "box_rms_ppm": 747.5443112330453,
+      "lag_one": -0.13721785454309526,
+      "reduced_chi_square": 1.0099335263973204,
+      "integration_ppm": 0.007754193398490372,
+      "profile": [],
+      "errors": [
+        0.0005859756534801998,
+        0.00040491966897512747,
+        0.0036525220099475142,
+        0.3142116863871567,
+        2.3726259962964136
+      ],
+      "seed": 10000036,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0176552148,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0005165380429974498,
+        "epoch_bjd_tdb": -0.00018200092017650604,
+        "radius_ratio": 0.00031297477066843937,
+        "impact": 0.02303750681472072,
+        "scaled_axis": -0.07366291895532662
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9984094244,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0710338882264776,
+      "epoch_bjd_tdb": 2457001.0004861997,
+      "radius_ratio": 0.07977831443802962,
+      "impact": 0.4957844462731865,
+      "scaled_axis": 9.342201735106574,
+      "hours": 2.416570081784229,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 496.2117034103045,
+      "box_rms_ppm": 811.0565231457887,
+      "lag_one": -0.04744301540157788,
+      "reduced_chi_square": 0.9979974798022461,
+      "integration_ppm": 0.0007572652505061228,
+      "profile": [],
+      "errors": [
+        0.00034207575695585423,
+        0.00024182489550010812,
+        0.0007197666164949477,
+        0.06992689233563451,
+        0.4210814808402524
+      ],
+      "seed": 10000037,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0004094243,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 3.388822647742984e-05,
+        "epoch_bjd_tdb": 7.67754390835762e-05,
+        "radius_ratio": -0.00022168556197038614,
+        "impact": -0.054215553726813526,
+        "scaled_axis": 0.34220173510657403
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 47,
+      "status": "converged",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0096416995,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070759361613174,
+      "epoch_bjd_tdb": 2457001.0122233788,
+      "radius_ratio": 0.07725663019929778,
+      "impact": 2.9694963433403635e-08,
+      "scaled_axis": 10.701158717402738,
+      "hours": 2.365548088153679,
+      "warnings": [
+        "sparse_events",
+        "boundary",
+        "correlated_residuals",
+        "degenerate"
+      ],
+      "rms_ppm": 94.2823010196333,
+      "box_rms_ppm": 543.020891260883,
+      "lag_one": 0.5801334069044238,
+      "reduced_chi_square": 0.7635054046439457,
+      "integration_ppm": 0.007536657409268344,
+      "profile": [],
+      "errors": [],
+      "seed": 10000038,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0116416994,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00024063838682630845,
+        "epoch_bjd_tdb": 0.0005816794000566006,
+        "radius_ratio": -0.0027433698007022222,
+        "impact": -0.5499999703050366,
+        "scaled_axis": 1.7011587174027376
+      },
+      "covered": []
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9984611813,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.07115557555384,
+      "epoch_bjd_tdb": 2457001.00128133,
+      "radius_ratio": 0.07947585243110727,
+      "impact": 0.5799411143455137,
+      "scaled_axis": 8.765090901247191,
+      "hours": 2.4468516346539784,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 476.18311810410444,
+      "box_rms_ppm": 844.9704551356169,
+      "lag_one": 0.71355177536715,
+      "reduced_chi_square": 0.9190590742073877,
+      "integration_ppm": 0.0005767609723150713,
+      "profile": [],
+      "errors": [
+        0.00036775326415989243,
+        0.00026007323111231233,
+        0.0007019535285787388,
+        0.049769574952859816,
+        0.37246504131608626
+      ],
+      "seed": 10000039,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000461181,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0001555755538396042,
+        "epoch_bjd_tdb": 0.0008201487362384796,
+        "radius_ratio": -0.0005241475688927272,
+        "impact": 0.02994111434551361,
+        "scaled_axis": -0.23490909875280863
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 57,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0116417655,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709002637482383,
+      "epoch_bjd_tdb": 2457001.014131468,
+      "radius_ratio": 0.08870175192862027,
+      "impact": 1.021275975205323,
+      "scaled_axis": 9.330898747553297,
+      "hours": 0.9543162632666291,
+      "warnings": [
+        "underresolved",
+        "grazing",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 98.60863139072825,
+      "box_rms_ppm": 1969.1399349358396,
+      "lag_one": -0.22074032120609402,
+      "reduced_chi_square": 0.9622374036994679,
+      "integration_ppm": 0.010441574271879972,
+      "profile": [],
+      "errors": [
+        0.00028021477394884315,
+        0.0007980358359388803,
+        1.178051139018714,
+        1.5391473010331642,
+        21.37568165130575
+      ],
+      "seed": 10000040,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0136417653,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -9.973625176185053e-05,
+        "epoch_bjd_tdb": 0.0004897024482488632,
+        "radius_ratio": 0.008701751928620272,
+        "impact": 0.011275975205323086,
+        "scaled_axis": 0.33089874755329696
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998177551,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0707484469465034,
+      "epoch_bjd_tdb": 2457001.0008410024,
+      "radius_ratio": 0.05936621734207242,
+      "impact": 0.9769052532381322,
+      "scaled_axis": 9.864779927174839,
+      "hours": 0.9795497699497255,
+      "warnings": [
+        "grazing"
+      ],
+      "rms_ppm": 499.0840688801868,
+      "box_rms_ppm": 2053.65814630133,
+      "lag_one": 0.03332420065774753,
+      "reduced_chi_square": 1.0166975323590992,
+      "integration_ppm": 0.0002137841015326103,
+      "profile": [],
+      "errors": [
+        0.00021883387626151459,
+        0.0006627459556628661,
+        0.028563119762624316,
+        0.05358077782641456,
+        1.7393488363333385
+      ],
+      "seed": 10000041,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000177551,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00025155305349677803,
+        "epoch_bjd_tdb": 0.0006634513847529888,
+        "radius_ratio": -0.020633782657927584,
+        "impact": -0.033094746761867855,
+        "scaled_axis": 0.8647799271748386
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 58,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.001600539,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0711677554814196,
+      "epoch_bjd_tdb": 2457001.0033999244,
+      "radius_ratio": 0.07716635482031887,
+      "impact": 1.006903129416585,
+      "scaled_axis": 9.037581609489099,
+      "hours": 0.9999460812187098,
+      "warnings": [
+        "underresolved",
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 73.47447442843101,
+      "box_rms_ppm": 1958.6975190699893,
+      "lag_one": 0.241178572419415,
+      "reduced_chi_square": 0.5303402892394672,
+      "integration_ppm": 0.012413521877085998,
+      "profile": [],
+      "errors": [
+        0.00026551773065398626,
+        0.0008497847855937822,
+        0.6698739059210058,
+        0.9402899516345677,
+        16.25432493009063
+      ],
+      "seed": 10000042,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0036005387,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0001677554814194515,
+        "epoch_bjd_tdb": -0.000200614333152771,
+        "radius_ratio": -0.002833645179681127,
+        "impact": -0.0030968705834149013,
+        "scaled_axis": 0.03758160948909861
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9986290406,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0697276156632625,
+      "epoch_bjd_tdb": 2457001.004568827,
+      "radius_ratio": 0.31625739367373884,
+      "impact": 1.2739914406633128,
+      "scaled_axis": 7.5048631403215635,
+      "hours": 1.0494915135720322,
+      "warnings": [
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 486.78911552712094,
+      "box_rms_ppm": 2085.5381938947417,
+      "lag_one": 0.7302125107322134,
+      "reduced_chi_square": 0.9672217928044694,
+      "integration_ppm": 9.16106079884571e-05,
+      "profile": [],
+      "errors": [
+        0.0002529417907003752,
+        0.0007659228768092224,
+        133.48708363035783,
+        137.98439359054228,
+        18.560579681514554
+      ],
+      "seed": 10000043,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0006290404,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0012723843367377086,
+        "epoch_bjd_tdb": 0.003939786460250616,
+        "radius_ratio": 0.23625739367373882,
+        "impact": 0.2639914406633128,
+        "scaled_axis": -1.4951368596784365
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.015311619,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.073528196865561,
+      "epoch_bjd_tdb": 2457001.0167137864,
+      "radius_ratio": 0.3300947698081843,
+      "impact": 1.2820148373291214,
+      "scaled_axis": 8.849801868081185,
+      "hours": 0.9505319297608797,
+      "warnings": [
+        "sparse_events",
+        "underresolved",
+        "grazing",
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 78.75288781215407,
+      "box_rms_ppm": 1735.3605609367905,
+      "lag_one": -0.01526320752798186,
+      "reduced_chi_square": 0.818321732196672,
+      "integration_ppm": 0.007175598892850132,
+      "profile": [],
+      "errors": [
+        0.0027519614413433003,
+        0.0015490109131416705,
+        2683.9588680104057,
+        2781.6825878061377,
+        687.536866241564
+      ],
+      "seed": 10000044,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0173116187,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0025281968655606057,
+        "epoch_bjd_tdb": -0.0005978322587907314,
+        "radius_ratio": 0.2500947698081843,
+        "impact": 0.27201483732912135,
+        "scaled_axis": -0.15019813191881504
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 284,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9991883333,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070504031594675,
+      "epoch_bjd_tdb": 2457001.002432341,
+      "radius_ratio": 0.04925211485557741,
+      "impact": 0.9393610063675336,
+      "scaled_axis": 12.249670187300238,
+      "hours": 0.8980279968918834,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 476.26607806913756,
+      "box_rms_ppm": 1999.515833155339,
+      "lag_one": -0.06798474399290022,
+      "reduced_chi_square": 0.9370115360276017,
+      "integration_ppm": 0.00018236578913644053,
+      "profile": [],
+      "errors": [
+        0.0010928078413211556,
+        0.0007723283693010268,
+        0.002289211033753212,
+        0.016353899916528292,
+        1.4050388434049808
+      ],
+      "seed": 10000045,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001188333,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0004959684053251756,
+        "epoch_bjd_tdb": 0.0012440080754458904,
+        "radius_ratio": -0.030747885144422595,
+        "impact": -0.0706389936324664,
+        "scaled_axis": 3.2496701873002376
+      },
+      "covered": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0049012676,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0728185498331397,
+      "epoch_bjd_tdb": 2457001.005466164,
+      "radius_ratio": 0.03858966938680474,
+      "impact": 0.44760174475448244,
+      "scaled_axis": 26.572405359979218,
+      "hours": 0.8282202032718633,
+      "warnings": [
+        "sparse_events",
+        "underresolved",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 77.8375672614345,
+      "box_rms_ppm": 2011.7908367745645,
+      "lag_one": 0.252654624105895,
+      "reduced_chi_square": 0.799410074072142,
+      "integration_ppm": 0.022731764359740225,
+      "profile": [],
+      "errors": [
+        0.017451127979801494,
+        0.010706189212051992,
+        4.051482777796877,
+        1157.7115936273992,
+        17061.80682799522
+      ],
+      "seed": 10000046,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0069012675,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00181854983313956,
+        "epoch_bjd_tdb": -0.0014351033605635166,
+        "radius_ratio": -0.04141033061319526,
+        "impact": -0.5623982552455176,
+        "scaled_axis": 17.572405359979218
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 282,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998329628,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070175322070477,
+      "epoch_bjd_tdb": 2457001.0007920437,
+      "radius_ratio": 0.05224740059991517,
+      "impact": 0.9468009840355334,
+      "scaled_axis": 10.60696832492733,
+      "hours": 1.0196115320234016,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 446.9095151946234,
+      "box_rms_ppm": 1954.1080315477197,
+      "lag_one": 0.7188503690422692,
+      "reduced_chi_square": 0.8252502324624345,
+      "integration_ppm": 0.00026776958428342823,
+      "profile": [],
+      "errors": [
+        0.001117761294753078,
+        0.000789959871022757,
+        0.0030425118243075093,
+        0.013959489896493326,
+        0.9940904047145994
+      ],
+      "seed": 10000047,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0003296277,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0008246779295233431,
+        "epoch_bjd_tdb": 0.0004624160937964916,
+        "radius_ratio": -0.02775259940008483,
+        "impact": -0.06319901596446664,
+        "scaled_axis": 1.6069683249273297
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.002718253,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070700767803052,
+      "epoch_bjd_tdb": 2457001.007170395,
+      "radius_ratio": 0.021106376493694515,
+      "impact": 0.829157996544778,
+      "scaled_axis": 4.749463145959864,
+      "hours": 2.997554777904003,
+      "warnings": [
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 112.56690954454545,
+      "box_rms_ppm": 124.28199867333761,
+      "lag_one": -0.12231905166356673,
+      "reduced_chi_square": 0.993279176945008,
+      "integration_ppm": 0.0005625339083437098,
+      "profile": [],
+      "errors": [
+        0.0013434913994354227,
+        0.00397677332982268,
+        0.00855077864259853,
+        0.9548243284305561,
+        11.285376026555479
+      ],
+      "seed": 10000048,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.004718253,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00029923219694838465,
+        "epoch_bjd_tdb": 0.00245214207097888,
+        "radius_ratio": 0.001106376493694515,
+        "impact": 0.579157996544778,
+        "scaled_axis": -4.250536854040136
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2185,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9989349637,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071347716511864,
+      "epoch_bjd_tdb": 2457001.0004937574,
+      "radius_ratio": 0.02049177867236284,
+      "impact": 0.0613802108548228,
+      "scaled_axis": 9.104912531203485,
+      "hours": 2.6306142895027236,
+      "warnings": [],
+      "rms_ppm": 500.6511623048028,
+      "box_rms_ppm": 501.58766440009686,
+      "lag_one": 0.0037539092960780845,
+      "reduced_chi_square": 1.010468110891094,
+      "integration_ppm": 0.00042795900156988864,
+      "profile": [],
+      "errors": [
+        0.000518032050575429,
+        0.001563437664178728,
+        0.004121348829266443,
+        20.444103687164443,
+        11.29200162887262
+      ],
+      "seed": 10000049,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0009349636,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.000347716511863716,
+        "epoch_bjd_tdb": -0.0004412061534821987,
+        "radius_ratio": 0.0004917786723628408,
+        "impact": -0.18861978914517719,
+        "scaled_axis": 0.10491253120348532
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 149,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0039377697,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0702943278981865,
+      "epoch_bjd_tdb": 2457001.0084177544,
+      "radius_ratio": 0.02107104663825631,
+      "impact": 0.603558285883388,
+      "scaled_axis": 7.677356808817626,
+      "hours": 2.5288882132643207,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 98.15711407064805,
+      "box_rms_ppm": 105.38082011458104,
+      "lag_one": 0.664765517384504,
+      "reduced_chi_square": 0.755254649284014,
+      "integration_ppm": 0.0009516502030848528,
+      "profile": [],
+      "errors": [
+        0.001007352017530161,
+        0.0030589559432618613,
+        0.04560047782088398,
+        13.921087119374647,
+        98.52990741161605
+      ],
+      "seed": 10000050,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0059377695,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0007056721018137146,
+        "epoch_bjd_tdb": 0.0024799848906695843,
+        "radius_ratio": 0.001071046638256308,
+        "impact": 0.353558285883388,
+        "scaled_axis": -1.3226431911823742
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2187,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9987304076,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0741426107115855,
+      "epoch_bjd_tdb": 2457000.996497881,
+      "radius_ratio": 0.020938845276499637,
+      "impact": 0.7208489201409061,
+      "scaled_axis": 6.6552927368691925,
+      "hours": 2.5714151049528726,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 488.0397438478665,
+      "box_rms_ppm": 491.964490534002,
+      "lag_one": 0.7458376542873024,
+      "reduced_chi_square": 0.960194958847418,
+      "integration_ppm": 0.00014148127114310682,
+      "profile": [],
+      "errors": [
+        0.0006818670845895653,
+        0.002062677318610846,
+        0.002516020752110985,
+        0.4705852622601465,
+        4.557501533053969
+      ],
+      "seed": 10000051,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0007304074,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.003142610711585281,
+        "epoch_bjd_tdb": -0.004232526291161776,
+        "radius_ratio": 0.0009388452764996363,
+        "impact": 0.47084892014090607,
+        "scaled_axis": -2.3447072631308075
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 50,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999769631,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.058659387095946,
+      "epoch_bjd_tdb": 2457001.004732139,
+      "radius_ratio": 0.018071554182061373,
+      "impact": 0.08819748021584566,
+      "scaled_axis": 8.845959386483655,
+      "hours": 2.685145584248341,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 126.3675535385731,
+      "box_rms_ppm": 128.80279851016869,
+      "lag_one": -0.056161052063076804,
+      "reduced_chi_square": 1.3523677665416785,
+      "integration_ppm": 0.0016280599091089698,
+      "profile": [],
+      "errors": [
+        0.016118522455867878,
+        0.01064774607902815,
+        0.03787777406335059,
+        149.54719669899595,
+        115.2258499883819
+      ],
+      "seed": 10000052,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0017696307,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.012340612904054193,
+        "epoch_bjd_tdb": 0.002962508238852024,
+        "radius_ratio": -0.0019284458179386274,
+        "impact": -0.16180251978415433,
+        "scaled_axis": -0.15404061351634546
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 729,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9982451354,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0678159249110797,
+      "epoch_bjd_tdb": 2457000.9995745844,
+      "radius_ratio": 0.020015892487435485,
+      "impact": 0.1252784019914005,
+      "scaled_axis": 10.035167572972929,
+      "hours": 2.368348823733066,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 512.9145919911966,
+      "box_rms_ppm": 515.5477889909174,
+      "lag_one": 0.007948220026824602,
+      "reduced_chi_square": 1.0654795836438575,
+      "integration_ppm": 0.0005314136908296518,
+      "profile": [],
+      "errors": [
+        0.0031687243419634813,
+        0.0022637283581622607,
+        0.00807729112306097,
+        19.928374096634638,
+        25.224924583880025
+      ],
+      "seed": 10000053,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0002451353,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0031840750889204905,
+        "epoch_bjd_tdb": -0.0006705508567392826,
+        "radius_ratio": 1.5892487435484326e-05,
+        "impact": -0.1247215980085995,
+        "scaled_axis": 1.035167572972929
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 49,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0097682117,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0798521331609825,
+      "epoch_bjd_tdb": 2457001.006449853,
+      "radius_ratio": 0.02595603752350621,
+      "impact": 0.9579766863117907,
+      "scaled_axis": 2.9006040130988375,
+      "hours": 3.165524485868809,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 92.41696546627851,
+      "box_rms_ppm": 102.82210269906975,
+      "lag_one": 0.5677381517902986,
+      "reduced_chi_square": 0.7265692357530737,
+      "integration_ppm": 0.0006928676521411603,
+      "profile": [],
+      "errors": [
+        0.007170973917571943,
+        0.005006644895985635,
+        0.0020377114005592917,
+        0.02674168431528116,
+        0.7718543292818517
+      ],
+      "seed": 10000054,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0117682116,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.008852133160982323,
+        "epoch_bjd_tdb": -0.005318358540534973,
+        "radius_ratio": 0.005956037523506208,
+        "impact": 0.7079766863117907,
+        "scaled_axis": -6.099395986901163
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 728,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998878948,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.058051108001732,
+      "epoch_bjd_tdb": 2457001.008920743,
+      "radius_ratio": 0.02159494867083784,
+      "impact": 0.02578494453679177,
+      "scaled_axis": 8.636979545311627,
+      "hours": 2.768877684273875,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 478.69462703682206,
+      "box_rms_ppm": 488.2384490627642,
+      "lag_one": 0.7356130830354466,
+      "reduced_chi_square": 0.9280675463391118,
+      "integration_ppm": 0.0003451486874084253,
+      "profile": [],
+      "errors": [
+        0.0028650972482896276,
+        0.0020468480133337664,
+        0.00669719658845533,
+        75.35025780653278,
+        16.521737106201524
+      ],
+      "seed": 10000055,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000878948,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.01294889199826832,
+        "epoch_bjd_tdb": 0.00804179534316063,
+        "radius_ratio": 0.001594948670837839,
+        "impact": -0.22421505546320822,
+        "scaled_axis": -0.36302045468837285
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.009839435,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0710778545269344,
+      "epoch_bjd_tdb": 2457001.011816583,
+      "radius_ratio": 0.08219449818851654,
+      "impact": 0.7051385526727199,
+      "scaled_axis": 7.6961595450219535,
+      "hours": 2.5179574391780295,
+      "warnings": [],
+      "rms_ppm": 104.95820220928032,
+      "box_rms_ppm": 679.5885056854144,
+      "lag_one": -0.16860971492067306,
+      "reduced_chi_square": 0.8707494295057504,
+      "integration_ppm": 0.012728615716994796,
+      "profile": [],
+      "errors": [
+        7.745481785199761e-05,
+        0.00024333194512387739,
+        0.0008509590491909526,
+        0.03929673321193503,
+        0.40939437578884724
+      ],
+      "seed": 10000056,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.011839435,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 7.78545269342068e-05,
+        "epoch_bjd_tdb": -2.2851862013339996e-05,
+        "radius_ratio": 0.0021944981885165388,
+        "impact": 0.1551385526727198,
+        "scaled_axis": -1.3038404549780465
+      },
+      "covered": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981944254,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709334716087433,
+      "epoch_bjd_tdb": 2457001.000459445,
+      "radius_ratio": 0.0800853428178134,
+      "impact": 0.5486148104510779,
+      "scaled_axis": 9.014473139245471,
+      "hours": 2.4301569228066167,
+      "warnings": [],
+      "rms_ppm": 510.66960073326123,
+      "box_rms_ppm": 802.6509709635653,
+      "lag_one": -0.002144546120024773,
+      "reduced_chi_square": 1.051826545822709,
+      "integration_ppm": 0.0007213369901393207,
+      "profile": [],
+      "errors": [
+        6.120272159172242e-05,
+        0.00018528536996616156,
+        0.0004140936023145676,
+        0.03286352013751905,
+        0.22783436698620746
+      ],
+      "seed": 10000057,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000194425,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -6.652839125687038e-05,
+        "epoch_bjd_tdb": 0.0002650199458003044,
+        "radius_ratio": 8.534281781340247e-05,
+        "impact": -0.0013851895489221944,
+        "scaled_axis": 0.01447313924547089
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.011721121,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712050874760353,
+      "epoch_bjd_tdb": 2457001.0131294196,
+      "radius_ratio": 0.0785876261088609,
+      "impact": 0.47567924240808623,
+      "scaled_axis": 9.485136107792183,
+      "hours": 2.401710303148371,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 126.86972277990404,
+      "box_rms_ppm": 621.2841600074095,
+      "lag_one": 0.6522161121047142,
+      "reduced_chi_square": 1.272261584324163,
+      "integration_ppm": 0.008134297346806818,
+      "profile": [],
+      "errors": [
+        8.431611997724381e-05,
+        0.0002634985372040954,
+        0.0019790596772830183,
+        0.2409441573665357,
+        1.380305245142044
+      ],
+      "seed": 10000058,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.013721121,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00020508747603509292,
+        "epoch_bjd_tdb": -0.0005917013622820377,
+        "radius_ratio": -0.0014123738911391015,
+        "impact": -0.07432075759191381,
+        "scaled_axis": 0.48513610779218297
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2058,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998691757,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0708055887747716,
+      "epoch_bjd_tdb": 2457001.001266594,
+      "radius_ratio": 0.08082906691088654,
+      "impact": 0.6175822635777658,
+      "scaled_axis": 8.461901303936862,
+      "hours": 2.470222114736209,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 500.5819468811237,
+      "box_rms_ppm": 780.8895286157266,
+      "lag_one": 0.7677660429748526,
+      "reduced_chi_square": 1.010677792548952,
+      "integration_ppm": 0.0005827474058861526,
+      "profile": [],
+      "errors": [
+        6.30721011021502e-05,
+        0.00019095133170858944,
+        0.0003903233257624873,
+        0.023255573562358252,
+        0.19180549141921943
+      ],
+      "seed": 10000059,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000691757,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00019441122522856347,
+        "epoch_bjd_tdb": 0.0005748369731009007,
+        "radius_ratio": 0.0008290669108865362,
+        "impact": 0.06758226357776576,
+        "scaled_axis": -0.5380986960631375
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 46,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.000340661,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712771662823277,
+      "epoch_bjd_tdb": 2457001.0022713887,
+      "radius_ratio": 0.0808477451520108,
+      "impact": 0.6335128914739794,
+      "scaled_axis": 8.35328896534468,
+      "hours": 2.4714185124497843,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 109.93899462803658,
+      "box_rms_ppm": 797.933165158933,
+      "lag_one": 0.0356937385864856,
+      "reduced_chi_square": 1.0435112553150876,
+      "integration_ppm": 0.009673660317233157,
+      "profile": [],
+      "errors": [
+        0.00046738199985589757,
+        0.0002961860980341754,
+        0.002036099780517008,
+        0.13309348261325993,
+        1.1447879469717335
+      ],
+      "seed": 10000060,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.002340661,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0002771662823275456,
+        "epoch_bjd_tdb": -6.92722387611866e-05,
+        "radius_ratio": 0.0008477451520108037,
+        "impact": 0.08351289147397933,
+        "scaled_axis": -0.6467110346553202
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 685,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9989801818,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.07100368096636,
+      "epoch_bjd_tdb": 2457001.0010896195,
+      "radius_ratio": 0.07965023114730073,
+      "impact": 0.5259360036415853,
+      "scaled_axis": 9.1543835123543,
+      "hours": 2.424731405545238,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 481.561407292456,
+      "box_rms_ppm": 792.9941428782124,
+      "lag_one": 0.06373919597457449,
+      "reduced_chi_square": 0.9399553340860418,
+      "integration_ppm": 0.0005015386994600135,
+      "profile": [],
+      "errors": [
+        0.000350649057810197,
+        0.00024788402172178586,
+        0.0007142040190497957,
+        0.062235843723074946,
+        0.405861066015878
+      ],
+      "seed": 10000061,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0009801816,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 3.6809663597203723e-06,
+        "epoch_bjd_tdb": 0.00010943785309791565,
+        "radius_ratio": -0.0003497688526992726,
+        "impact": -0.02406399635841472,
+        "scaled_axis": 0.15438351235430048
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 47,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0077691115,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0708291419121987,
+      "epoch_bjd_tdb": 2457001.0100829857,
+      "radius_ratio": 0.07793555226441574,
+      "impact": 0.34290819774946124,
+      "scaled_axis": 10.104380155427789,
+      "hours": 2.378080411268172,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 66.7456636907059,
+      "box_rms_ppm": 772.3909478363581,
+      "lag_one": 0.31027909736147796,
+      "reduced_chi_square": 0.3826466195378332,
+      "integration_ppm": 0.00739529937288097,
+      "profile": [],
+      "errors": [
+        0.0005139732298162511,
+        0.00035308244557451517,
+        0.0025920232039381287,
+        0.5066894836178903,
+        1.9481787946678166
+      ],
+      "seed": 10000062,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0097691114,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00017085808780148426,
+        "epoch_bjd_tdb": 0.00031387433409690857,
+        "radius_ratio": -0.002064447735584257,
+        "impact": -0.2070918022505388,
+        "scaled_axis": 1.1043801554277888
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999215659,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0703980137736107,
+      "epoch_bjd_tdb": 2457001.001767323,
+      "radius_ratio": 0.08038284171889905,
+      "impact": 0.5799250257437322,
+      "scaled_axis": 8.774467295961868,
+      "hours": 2.4465364739024893,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 518.5196850732564,
+      "box_rms_ppm": 803.3826715416977,
+      "lag_one": 0.7462766640126686,
+      "reduced_chi_square": 1.0897476358795257,
+      "integration_ppm": 0.0005258711244238157,
+      "profile": [],
+      "errors": [
+        0.0003765190072202451,
+        0.0002663533591511414,
+        0.000720058946747606,
+        0.05032244243522877,
+        0.3771310690277306
+      ],
+      "seed": 10000063,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001215659,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.000601986226389517,
+        "epoch_bjd_tdb": 0.0005516638047993183,
+        "radius_ratio": 0.0003828417188990463,
+        "impact": 0.029925025743732125,
+        "scaled_axis": -0.22553270403813208
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 57,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0128128133,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070807412740438,
+      "epoch_bjd_tdb": 2457001.0149470656,
+      "radius_ratio": 0.04687253255979218,
+      "impact": 0.9389036074108922,
+      "scaled_axis": 11.600561560392205,
+      "hours": 0.9397076264916904,
+      "warnings": [
+        "underresolved"
+      ],
+      "rms_ppm": 85.57048905290294,
+      "box_rms_ppm": 2044.9489549543277,
+      "lag_one": -0.13673017453850253,
+      "reduced_chi_square": 0.7246034548870137,
+      "integration_ppm": 0.006363714444290736,
+      "profile": [],
+      "errors": [
+        0.0002812080511695498,
+        0.0008343241848750969,
+        0.005249706210597764,
+        0.05709596457276065,
+        4.535362110682963
+      ],
+      "seed": 10000064,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.014812813,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00019258725956206035,
+        "epoch_bjd_tdb": 0.00013425247743725777,
+        "radius_ratio": -0.03312746744020782,
+        "impact": -0.07109639258910783,
+        "scaled_axis": 2.6005615603922045
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 850,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9991829894,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071283838588155,
+      "epoch_bjd_tdb": 2457001.0003001136,
+      "radius_ratio": 0.05603832759171975,
+      "impact": 0.9665806055027649,
+      "scaled_axis": 10.194818154763212,
+      "hours": 0.9836844714467395,
+      "warnings": [
+        "grazing"
+      ],
+      "rms_ppm": 489.18534552423864,
+      "box_rms_ppm": 2004.909302497851,
+      "lag_one": -0.003287618338636705,
+      "reduced_chi_square": 0.976744090921097,
+      "integration_ppm": 0.00016747725428700733,
+      "profile": [],
+      "errors": [
+        0.00020609313123648773,
+        0.0006240234028283554,
+        0.014539495445547347,
+        0.032544119952087676,
+        1.30500630248825
+      ],
+      "seed": 10000065,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001182989,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0002838385881549499,
+        "epoch_bjd_tdb": -0.0008828756399452686,
+        "radius_ratio": -0.023961672408280253,
+        "impact": -0.043419394497235086,
+        "scaled_axis": 1.1948181547632117
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 57,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0128515903,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.07069560699133,
+      "epoch_bjd_tdb": 2457001.015379026,
+      "radius_ratio": 0.32712033081446323,
+      "impact": 1.2808134467428844,
+      "scaled_axis": 7.942451386075474,
+      "hours": 1.040348188174659,
+      "warnings": [
+        "underresolved",
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 64.6923724043869,
+      "box_rms_ppm": 2025.9424553293409,
+      "lag_one": 0.2672510850934242,
+      "reduced_chi_square": 0.41415082238984235,
+      "integration_ppm": 0.010004462036583561,
+      "profile": [],
+      "errors": [
+        0.0002745590801754698,
+        0.000803480985249756,
+        676.8417245402611,
+        700.8265817981955,
+        158.54223096540076
+      ],
+      "seed": 10000066,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.01485159,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0003043930086703561,
+        "epoch_bjd_tdb": 0.000527435913681984,
+        "radius_ratio": 0.24712033081446322,
+        "impact": 0.27081344674288443,
+        "scaled_axis": -1.057548613924526
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998120232,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712832528461944,
+      "epoch_bjd_tdb": 2457000.9990347433,
+      "radius_ratio": 0.04561088396926481,
+      "impact": 0.9334022107232386,
+      "scaled_axis": 11.7899915816757,
+      "hours": 0.9409943778758973,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 465.9725240886646,
+      "box_rms_ppm": 2036.73171590181,
+      "lag_one": 0.7316402902238851,
+      "reduced_chi_square": 0.8862678068823133,
+      "integration_ppm": 0.00031050040316671357,
+      "profile": [],
+      "errors": [
+        0.00020659016837644512,
+        0.0006250825218683868,
+        0.0012330910111581221,
+        0.012118841672439248,
+        0.9528390019557568
+      ],
+      "seed": 10000067,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000120232,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0002832528461942374,
+        "epoch_bjd_tdb": -0.0010854885913431644,
+        "radius_ratio": -0.03438911603073519,
+        "impact": -0.07659778927676142,
+        "scaled_axis": 2.7899915816757
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "iteration_limit",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0139424023,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "seed": 10000068,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.015942402,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      }
+    },
+    {
+      "events": 2,
+      "samples": 284,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9991841153,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0714484334976713,
+      "epoch_bjd_tdb": 2457000.999589638,
+      "radius_ratio": 0.03496742976591773,
+      "impact": 0.1681843385723522,
+      "scaled_axis": 28.277820148130726,
+      "hours": 0.8475712592431996,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 515.8261308086912,
+      "box_rms_ppm": 2089.2104138034933,
+      "lag_one": -0.09325733926935639,
+      "reduced_chi_square": 1.0991382343551772,
+      "integration_ppm": 0.002808697385781045,
+      "profile": [],
+      "errors": [
+        0.0009016288754650608,
+        0.000618275501512563,
+        0.008816835053209062,
+        9.040387884340747,
+        44.10163229163194
+      ],
+      "seed": 10000069,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001184115,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00044843349767109686,
+        "epoch_bjd_tdb": -0.0015944773331284523,
+        "radius_ratio": -0.04503257023408227,
+        "impact": -0.8418156614276477,
+        "scaled_axis": 19.277820148130726
+      },
+      "covered": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 20,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0099887177,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0691649843467186,
+      "epoch_bjd_tdb": 2457001.012661176,
+      "radius_ratio": 0.04051470680692118,
+      "impact": 0.586678659526412,
+      "scaled_axis": 26.646187308240634,
+      "hours": 0.7564778977042527,
+      "warnings": [
+        "sparse_events",
+        "underresolved",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 91.55117025228294,
+      "box_rms_ppm": 1986.9943259751333,
+      "lag_one": 0.229222488632562,
+      "reduced_chi_square": 1.0582849462831434,
+      "integration_ppm": 0.026066147906789183,
+      "profile": [],
+      "errors": [
+        0.05332219350382804,
+        0.01911719166882116,
+        8.651930062355596,
+        1405.517337475816,
+        32732.99888618024
+      ],
+      "seed": 10000070,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0119887176,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0018350156532815909,
+        "epoch_bjd_tdb": 0.0006724582053720951,
+        "radius_ratio": -0.03948529319307882,
+        "impact": -0.42332134047358805,
+        "scaled_axis": 17.646187308240634
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 284,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999140674,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0749898694112443,
+      "epoch_bjd_tdb": 2457000.997176549,
+      "radius_ratio": 0.34276234772443215,
+      "impact": 1.301853786574174,
+      "scaled_axis": 6.704147165802265,
+      "hours": 1.1753786679347475,
+      "warnings": [
+        "sparse_events",
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 511.4041341330985,
+      "box_rms_ppm": 2040.738964145064,
+      "lag_one": 0.7314255887656761,
+      "reduced_chi_square": 1.080373956479891,
+      "integration_ppm": 2.609024107869118e-07,
+      "profile": [],
+      "errors": [
+        0.001680445898362974,
+        0.00118830465524186,
+        157.54436192949538,
+        162.1665880399016,
+        58.71457222691105
+      ],
+      "seed": 10000071,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0011406736,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.003989869411244129,
+        "epoch_bjd_tdb": -0.003964124713093042,
+        "radius_ratio": 0.26276234772443213,
+        "impact": 0.29185378657417393,
+        "scaled_axis": -2.295852834197735
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 150,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.016402019,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.073070561612891,
+      "epoch_bjd_tdb": 2457001.0160610643,
+      "radius_ratio": 0.019162788170287996,
+      "impact": 0.004357163928590394,
+      "scaled_axis": 9.20864454327027,
+      "hours": 2.6035650012808227,
+      "warnings": [],
+      "rms_ppm": 117.82743351544494,
+      "box_rms_ppm": 123.42309248005208,
+      "lag_one": -0.11802700557033712,
+      "reduced_chi_square": 1.087351510717152,
+      "integration_ppm": 0.0035242049278849663,
+      "profile": [],
+      "errors": [
+        0.0012087501216611217,
+        0.0038170902089097163,
+        0.011460163994634334,
+        872.0843865049089,
+        34.416497345790724
+      ],
+      "seed": 10000072,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.018402019,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0020705616128906534,
+        "epoch_bjd_tdb": -0.002340954728424549,
+        "radius_ratio": -0.0008372118297120049,
+        "impact": -0.2456428360714096,
+        "scaled_axis": 0.20864454327026927
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2187,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998733004,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0710516883496433,
+      "epoch_bjd_tdb": 2457000.9990532896,
+      "radius_ratio": 0.020384623063595814,
+      "impact": 0.13835553067316186,
+      "scaled_axis": 9.68562148231626,
+      "hours": 2.4535319237728364,
+      "warnings": [
+        "ambiguous_geometry"
+      ],
+      "rms_ppm": 507.7696917885627,
+      "box_rms_ppm": 508.5586580119843,
+      "lag_one": 0.03768968529141242,
+      "reduced_chi_square": 1.0393997069110166,
+      "integration_ppm": 0.0005195976982008688,
+      "profile": [],
+      "errors": [
+        0.0005184050140858719,
+        0.00159349480814109,
+        0.004454553980414024,
+        9.685145532278133,
+        13.042188876773663
+      ],
+      "seed": 10000073,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000733004,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 5.168834964308644e-05,
+        "epoch_bjd_tdb": -0.0016797143034636974,
+        "radius_ratio": 0.00038462306359581325,
+        "impact": -0.11164446932683814,
+        "scaled_axis": 0.6856214823162592
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 150,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.016998301,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0705473826797984,
+      "epoch_bjd_tdb": 2457001.0168565195,
+      "radius_ratio": 0.020074792389671466,
+      "impact": 0.007167797220062046,
+      "scaled_axis": 9.047747561444503,
+      "hours": 2.6502232564919592,
+      "warnings": [
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 101.40531108812068,
+      "box_rms_ppm": 104.59733585917108,
+      "lag_one": 0.6167466585751475,
+      "reduced_chi_square": 0.8053757140412381,
+      "integration_ppm": 0.003310501761610851,
+      "profile": [],
+      "errors": [
+        0.0012210201268363263,
+        0.0033046907179550447,
+        0.009610441168530064,
+        423.5097026716995,
+        27.000782550717993
+      ],
+      "seed": 10000074,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0189983007,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0004526173202017425,
+        "epoch_bjd_tdb": -0.0021417811512947083,
+        "radius_ratio": 7.479238967146584e-05,
+        "impact": -0.24283220277993794,
+        "scaled_axis": 0.04774756144450265
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2185,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998934553,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071542259764811,
+      "epoch_bjd_tdb": 2457001.0069374256,
+      "radius_ratio": 0.020511015511209936,
+      "impact": 0.04969499248666752,
+      "scaled_axis": 10.605889722769625,
+      "hours": 2.2586479272415096,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 495.21081860872283,
+      "box_rms_ppm": 500.9403663651105,
+      "lag_one": 0.7260153507013342,
+      "reduced_chi_square": 0.9886268531082305,
+      "integration_ppm": 0.0005817796244755868,
+      "profile": [],
+      "errors": [
+        0.0004796440143160933,
+        0.00143602503692183,
+        0.004573074851080613,
+        28.070326027312547,
+        14.649230603798204
+      ],
+      "seed": 10000075,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000934553,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0005422597648108152,
+        "epoch_bjd_tdb": 0.006002872716635466,
+        "radius_ratio": 0.0005110155112099356,
+        "impact": -0.20030500751333247,
+        "scaled_axis": 1.605889722769625
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 49,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0136785065,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.079924874191259,
+      "epoch_bjd_tdb": 2457001.010869607,
+      "radius_ratio": 0.024036084185810897,
+      "impact": 0.8961580250217754,
+      "scaled_axis": 4.397298899191942,
+      "hours": 2.7143215855001834,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 115.75679559339429,
+      "box_rms_ppm": 126.50008029594024,
+      "lag_one": -0.26077176984717465,
+      "reduced_chi_square": 1.139899566973077,
+      "integration_ppm": 0.0007080785957569447,
+      "profile": [],
+      "errors": [
+        0.008453278027620692,
+        0.00407766791793261,
+        0.0163296154615448,
+        0.9930745483034596,
+        18.413557990553613
+      ],
+      "seed": 10000076,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0156785063,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00892487419125887,
+        "epoch_bjd_tdb": -0.0048088994808495045,
+        "radius_ratio": 0.004036084185810897,
+        "impact": 0.6461580250217754,
+        "scaled_axis": -4.602701100808058
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 730,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9983814065,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0696128546376964,
+      "epoch_bjd_tdb": 2457000.9972931277,
+      "radius_ratio": 0.01978136274399196,
+      "impact": 0.13261958496885295,
+      "scaled_axis": 9.018898314594578,
+      "hours": 2.6348497118268575,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 501.0079454007935,
+      "box_rms_ppm": 502.1494053588097,
+      "lag_one": -0.022986520095620255,
+      "reduced_chi_square": 1.016568886485153,
+      "integration_ppm": 0.0003941903470305874,
+      "profile": [],
+      "errors": [
+        0.0033002382671230984,
+        0.0023241374566968383,
+        0.007723900854925308,
+        18.009136290779715,
+        21.49450606055481
+      ],
+      "seed": 10000077,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0003814064,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0013871453623037766,
+        "epoch_bjd_tdb": -0.0030882786959409714,
+        "radius_ratio": -0.00021863725600804185,
+        "impact": -0.11738041503114705,
+        "scaled_axis": 0.018898314594578025
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 50,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0024089413,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0705378294024483,
+      "epoch_bjd_tdb": 2457001.009089752,
+      "radius_ratio": 0.02253413641576167,
+      "impact": 0.9209765116293179,
+      "scaled_axis": 3.6613723167096164,
+      "hours": 2.948622355097263,
+      "warnings": [
+        "sparse_events",
+        "ambiguous_geometry",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 79.08802422989353,
+      "box_rms_ppm": 97.24592470483185,
+      "lag_one": 0.3757991874761782,
+      "reduced_chi_square": 0.5297184600769163,
+      "integration_ppm": 0.0006881782921297486,
+      "profile": [],
+      "errors": [
+        0.009838663317671184,
+        0.005701277785750573,
+        0.01257625590952298,
+        0.6514173896018011,
+        13.394230378409867
+      ],
+      "seed": 10000078,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.004408941,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0004621705975518253,
+        "epoch_bjd_tdb": 0.004680810961872339,
+        "radius_ratio": 0.002534136415761671,
+        "impact": 0.6709765116293179,
+        "scaled_axis": -5.338627683290383
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 728,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999131973,
+        "fractional_depth": 0.00038
+      },
+      "box_hours": 2.428956883052322,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0527902527658632,
+      "epoch_bjd_tdb": 2457001.0244642394,
+      "radius_ratio": 0.024147328001389686,
+      "impact": 0.9655253136585592,
+      "scaled_axis": 4.719692331858392,
+      "hours": 1.7256214590684493,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 450.6889266568047,
+      "box_rms_ppm": 460.71938592475004,
+      "lag_one": 0.7146244010233509,
+      "reduced_chi_square": 0.8226521850840265,
+      "integration_ppm": 2.361488782298693e-05,
+      "profile": [],
+      "errors": [
+        0.006311966725886393,
+        0.004463346326294302,
+        0.0029672192201638916,
+        0.02926685666950898,
+        1.7371695880745088
+      ],
+      "seed": 10000079,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0011319728,
+        "radius_ratio": 0.02,
+        "impact": 0.25,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.01820974723413693,
+        "epoch_bjd_tdb": 0.023332266602665186,
+        "radius_ratio": 0.004147328001389686,
+        "impact": 0.7155253136585592,
+        "scaled_axis": -4.280307668141608
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0069547947,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709803503883033,
+      "epoch_bjd_tdb": 2457001.0090030776,
+      "radius_ratio": 0.08012243173269687,
+      "impact": 0.5491710927785987,
+      "scaled_axis": 9.057559248948136,
+      "hours": 2.4178148351092776,
+      "warnings": [],
+      "rms_ppm": 93.37162575535194,
+      "box_rms_ppm": 675.4530080284795,
+      "lag_one": -0.15551676996630956,
+      "reduced_chi_square": 0.689112731180923,
+      "integration_ppm": 0.010514620507606764,
+      "profile": [],
+      "errors": [
+        7.84270664327433e-05,
+        0.00024004033249725392,
+        0.0012272978881653933,
+        0.11054081440007922,
+        0.7679339925342972
+      ],
+      "seed": 10000080,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0089547946,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -1.9649611696870295e-05,
+        "epoch_bjd_tdb": 4.828302189707756e-05,
+        "radius_ratio": 0.0001224317326968677,
+        "impact": -0.0008289072214013871,
+        "scaled_axis": 0.057559248948136243
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2058,
+      "status": "converged",
+      "uncertainty": "uncalibrated",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.999099649,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709981174167233,
+      "epoch_bjd_tdb": 2457001.001242138,
+      "radius_ratio": 0.08002284552705606,
+      "impact": 0.5534790072667889,
+      "scaled_axis": 9.025177003669926,
+      "hours": 2.4196396172929373,
+      "warnings": [],
+      "rms_ppm": 493.8036284871307,
+      "box_rms_ppm": 790.8007640682443,
+      "lag_one": -0.05296639456039868,
+      "reduced_chi_square": 0.9834921790838248,
+      "integration_ppm": 0.0007088910569663653,
+      "profile": [],
+      "errors": [
+        5.987808001106099e-05,
+        0.00018135400205446342,
+        0.0004066114507755415,
+        0.03171591353927211,
+        0.22362095484601355
+      ],
+      "seed": 10000081,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.001099649,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -1.8825832768243345e-06,
+        "epoch_bjd_tdb": 0.00014248909428715706,
+        "radius_ratio": 2.2845527056059023e-05,
+        "impact": 0.003479007266788847,
+        "scaled_axis": 0.025177003669925924
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 140,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0097611104,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0709959610773665,
+      "epoch_bjd_tdb": 2457001.011836253,
+      "radius_ratio": 0.0787713954890147,
+      "impact": 0.4146082949188631,
+      "scaled_axis": 9.81592458822655,
+      "hours": 2.3865411032654387,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 106.42507948260366,
+      "box_rms_ppm": 671.9516829668227,
+      "lag_one": 0.631658028349818,
+      "reduced_chi_square": 0.8952583875355642,
+      "integration_ppm": 0.008168267728869694,
+      "profile": [],
+      "errors": [
+        7.253683612877647e-05,
+        0.00022744644388932264,
+        0.0017096966273413023,
+        0.2568443481842445,
+        1.2383944353114023
+      ],
+      "seed": 10000082,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0117611103,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -4.038922633675668e-06,
+        "epoch_bjd_tdb": 7.514283061027527e-05,
+        "radius_ratio": -0.0012286045109853039,
+        "impact": -0.13539170508113696,
+        "scaled_axis": 0.8159245882265491
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 2057,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9982822044,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712690136017793,
+      "epoch_bjd_tdb": 2457000.999643456,
+      "radius_ratio": 0.08070372454946301,
+      "impact": 0.6223740127003213,
+      "scaled_axis": 8.438189963556269,
+      "hours": 2.46786714411425,
+      "warnings": [
+        "correlated_residuals"
+      ],
+      "rms_ppm": 499.45535045146255,
+      "box_rms_ppm": 784.7288203408256,
+      "lag_one": 0.7363289980625517,
+      "reduced_chi_square": 1.0061377766148583,
+      "integration_ppm": 0.0005901826805043697,
+      "profile": [],
+      "errors": [
+        6.335760539207334e-05,
+        0.00019182343090901307,
+        0.00039061136243316444,
+        0.022856978387855092,
+        0.19111200149894694
+      ],
+      "seed": 10000083,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0002822042,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00026901360177911116,
+        "epoch_bjd_tdb": -0.0006387480534613132,
+        "radius_ratio": 0.0007037245494630057,
+        "impact": 0.07237401270032129,
+        "scaled_axis": -0.5618100364437311
+      },
+      "covered": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 47,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0062217936,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.071029256194455,
+      "epoch_bjd_tdb": 2457001.0079006315,
+      "radius_ratio": 0.07870959053889656,
+      "impact": 0.4661171267147893,
+      "scaled_axis": 9.464552752801096,
+      "hours": 2.4186208658876374,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 103.87185051343529,
+      "box_rms_ppm": 660.1931913463247,
+      "lag_one": -0.009589308960088659,
+      "reduced_chi_square": 0.9267178042160382,
+      "integration_ppm": 0.005411257331111585,
+      "profile": [],
+      "errors": [
+        0.0005585995325553193,
+        0.0003725029214668925,
+        0.002357749422861873,
+        0.2871430822528857,
+        1.5605558248222826
+      ],
+      "seed": 10000084,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0082217935,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 2.9256194455040685e-05,
+        "epoch_bjd_tdb": -0.0003211619332432747,
+        "radius_ratio": -0.0012904094611034395,
+        "impact": -0.08388287328521077,
+        "scaled_axis": 0.46455275280109554
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998646314,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0713250209387524,
+      "epoch_bjd_tdb": 2457001.0003973553,
+      "radius_ratio": 0.07989119485802608,
+      "impact": 0.5438429003315085,
+      "scaled_axis": 9.069236599115863,
+      "hours": 2.4223105211994653,
+      "warnings": [
+        "sparse_events"
+      ],
+      "rms_ppm": 484.95032739245147,
+      "box_rms_ppm": 781.2054035875651,
+      "lag_one": -0.03801984775790436,
+      "reduced_chi_square": 0.9532129899326415,
+      "integration_ppm": 0.0004735446479386951,
+      "profile": [],
+      "errors": [
+        0.0003525926001087073,
+        0.0002493811296523979,
+        0.0007038749976256238,
+        0.057036833810580195,
+        0.3913697841988291
+      ],
+      "seed": 10000085,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0006463137,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0003250209387521963,
+        "epoch_bjd_tdb": -0.00024895835667848587,
+        "radius_ratio": -0.00010880514197392221,
+        "impact": -0.006157099668491539,
+        "scaled_axis": 0.06923659911586277
+      },
+      "covered": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 47,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0073725847,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.072097525367289,
+      "epoch_bjd_tdb": 2457001.008956995,
+      "radius_ratio": 0.08104212901158889,
+      "impact": 0.6122759327559342,
+      "scaled_axis": 8.547336744682113,
+      "hours": 2.45710535690704,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 74.27189713638838,
+      "box_rms_ppm": 739.8676852658367,
+      "lag_one": 0.39505227083728106,
+      "reduced_chi_square": 0.4738062702836222,
+      "integration_ppm": 0.003762361866499475,
+      "profile": [],
+      "errors": [
+        0.0005159748662293894,
+        0.0003576890066396805,
+        0.0015964027122369578,
+        0.10919348980634971,
+        0.8864311002555152
+      ],
+      "seed": 10000086,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0093725845,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0010975253672889096,
+        "epoch_bjd_tdb": -0.00041558966040611267,
+        "radius_ratio": 0.0010421290115888854,
+        "impact": 0.06227593275593413,
+        "scaled_axis": -0.4526632553178871
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 686,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.998543949,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 2.28585500545512,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0712523811896593,
+      "epoch_bjd_tdb": 2457001.0008392516,
+      "radius_ratio": 0.0800076907830573,
+      "impact": 0.5141544855410366,
+      "scaled_axis": 9.330929598919884,
+      "hours": 2.3959928278873512,
+      "warnings": [
+        "sparse_events",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 477.4034184982717,
+      "box_rms_ppm": 809.719075446733,
+      "lag_one": 0.6976941681240455,
+      "reduced_chi_square": 0.9237756009439975,
+      "integration_ppm": 0.0006409727193457115,
+      "profile": [],
+      "errors": [
+        0.00034305594998160525,
+        0.00024226185297028855,
+        0.0007153304875137444,
+        0.06476578218450602,
+        0.4142238095776649
+      ],
+      "seed": 10000087,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0005439487,
+        "radius_ratio": 0.08,
+        "impact": 0.55,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.00025238118965908996,
+        "epoch_bjd_tdb": 0.0002953028306365013,
+        "radius_ratio": 7.690783057304196e-06,
+        "impact": -0.035845514458963446,
+        "scaled_axis": 0.3309295989198837
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 58,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.007682933,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070715543202721,
+      "epoch_bjd_tdb": 2457001.0102856015,
+      "radius_ratio": 0.3180129987537351,
+      "impact": 1.271943616966086,
+      "scaled_axis": 8.552183563948757,
+      "hours": 0.9584167286181049,
+      "warnings": [
+        "underresolved",
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 108.12160137840469,
+      "box_rms_ppm": 2055.0372404933796,
+      "lag_one": -0.36580632319732903,
+      "reduced_chi_square": 1.1484354331107338,
+      "integration_ppm": 0.013039567980932532,
+      "profile": [],
+      "errors": [
+        0.0002653092413052886,
+        0.0007532289112173497,
+        671.3214698645786,
+        695.8721098964834,
+        86.9564339255787
+      ],
+      "seed": 10000088,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.009682933,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00028445679727928663,
+        "epoch_bjd_tdb": 0.0006026686169207096,
+        "radius_ratio": 0.2380129987537351,
+        "impact": 0.26194361696608603,
+        "scaled_axis": -0.44781643605124266
+      },
+      "covered": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 849,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9981800206,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0707947350234845,
+      "epoch_bjd_tdb": 2457001.0014920523,
+      "radius_ratio": 0.3193174551719383,
+      "impact": 1.274209162911046,
+      "scaled_axis": 7.695893572633158,
+      "hours": 1.057571238431204,
+      "warnings": [
+        "grazing"
+      ],
+      "rms_ppm": 501.55300489911,
+      "box_rms_ppm": 2038.3196298688904,
+      "lag_one": 0.008996614004135135,
+      "reduced_chi_square": 1.026781484606271,
+      "integration_ppm": 1.929789661403447e-05,
+      "profile": [],
+      "errors": [
+        0.00023135949864380902,
+        0.000700480420436631,
+        113.56826125893859,
+        117.61007974380462,
+        18.518350696787877
+      ],
+      "seed": 10000089,
+      "mission": "TESS",
+      "red": false,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0001800205,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00020526497651562892,
+        "epoch_bjd_tdb": 0.001312031876295805,
+        "radius_ratio": 0.2393174551719383,
+        "impact": 0.2642091629110459,
+        "scaled_axis": -1.3041064273668423
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 57,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.01171337,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.070853061004818,
+      "epoch_bjd_tdb": 2457001.013873467,
+      "radius_ratio": 0.047358657075318056,
+      "impact": 0.9462423905250567,
+      "scaled_axis": 10.726175915705271,
+      "hours": 0.9861195610506668,
+      "warnings": [
+        "underresolved"
+      ],
+      "rms_ppm": 60.55031214787522,
+      "box_rms_ppm": 1943.449889400501,
+      "lag_one": 0.03957036204595636,
+      "reduced_chi_square": 0.36281492564009044,
+      "integration_ppm": 0.010005888118058692,
+      "profile": [],
+      "errors": [
+        0.0002769490276989309,
+        0.0008207052345884647,
+        0.006392775603186013,
+        0.049799771527061186,
+        3.8622608140319445
+      ],
+      "seed": 10000090,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.01371337,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.00014693899518203324,
+        "epoch_bjd_tdb": 0.0001600971445441246,
+        "radius_ratio": -0.032641342924681946,
+        "impact": -0.06375760947494336,
+        "scaled_axis": 1.7261759157052712
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "events": 6,
+      "samples": 850,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9991927645,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.07079388988897,
+      "epoch_bjd_tdb": 2457001.0013126163,
+      "radius_ratio": 0.050540985107565044,
+      "impact": 0.956665584521615,
+      "scaled_axis": 10.918372134724704,
+      "hours": 0.9365154880408068,
+      "warnings": [
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 454.97488014490017,
+      "box_rms_ppm": 2052.879852383132,
+      "lag_one": 0.7154155440458317,
+      "reduced_chi_square": 0.8449067002565973,
+      "integration_ppm": 0.00015129486552467597,
+      "profile": [],
+      "errors": [
+        0.00021067181470372636,
+        0.0006379882862412231,
+        0.005825000297604382,
+        0.018137037470541587,
+        1.059026554171088
+      ],
+      "seed": 10000091,
+      "mission": "TESS",
+      "red": true,
+      "sparse": false,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0011927644,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.0002061101110300001,
+        "epoch_bjd_tdb": 0.00011985190212726593,
+        "radius_ratio": -0.029459014892434958,
+        "impact": -0.05333441547838502,
+        "scaled_axis": 1.918372134724704
+      },
+      "covered": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "iteration_limit",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.012099273,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "seed": 10000092,
+      "mission": "Kepler",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.014099273,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      }
+    },
+    {
+      "events": 2,
+      "samples": 284,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9990240526,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0703334046470534,
+      "epoch_bjd_tdb": 2457001.0023325034,
+      "radius_ratio": 0.3245375294314841,
+      "impact": 1.2796526887282156,
+      "scaled_axis": 8.276988190268817,
+      "hours": 0.9809361147495423,
+      "warnings": [
+        "sparse_events",
+        "grazing"
+      ],
+      "rms_ppm": 477.74187255366877,
+      "box_rms_ppm": 2050.985589381743,
+      "lag_one": -0.01047683977953276,
+      "reduced_chi_square": 0.9428275241988124,
+      "integration_ppm": 0.00018626467035431915,
+      "profile": [],
+      "errors": [
+        0.0013022403758298751,
+        0.000920753662691355,
+        241.31822851261026,
+        249.6839896860823,
+        49.47737516187392
+      ],
+      "seed": 10000093,
+      "mission": "TESS",
+      "red": false,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0010240525,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": -0.000666595352946775,
+        "epoch_bjd_tdb": 0.0013084509409964085,
+        "radius_ratio": 0.2445375294314841,
+        "impact": 0.2696526887282156,
+        "scaled_axis": -0.7230118097311831
+      },
+      "covered": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "events": 2,
+      "samples": 19,
+      "status": "iteration_limit",
+      "uncertainty": "unavailable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457001.0172629044,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "seed": 10000094,
+      "mission": "Kepler",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.0192629043,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      }
+    },
+    {
+      "events": 2,
+      "samples": 282,
+      "status": "converged",
+      "uncertainty": "unreliable",
+      "box": {
+        "period_days": 3.0712,
+        "epoch_bjd_tdb": 2457000.9982894883,
+        "fractional_depth": 0.00608
+      },
+      "box_hours": 0.9434812314539324,
+      "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+      "period_days": 3.0721424460673004,
+      "epoch_bjd_tdb": 2457000.999041642,
+      "radius_ratio": 0.3354236159109793,
+      "impact": 1.2844994946402135,
+      "scaled_axis": 9.563020417026495,
+      "hours": 0.9048461769952991,
+      "warnings": [
+        "sparse_events",
+        "grazing",
+        "correlated_residuals"
+      ],
+      "rms_ppm": 475.05346487947924,
+      "box_rms_ppm": 2026.567413367381,
+      "lag_one": 0.7028737244602046,
+      "reduced_chi_square": 0.9324626234037744,
+      "integration_ppm": 0.0002002615850926759,
+      "profile": [],
+      "errors": [
+        0.0010113647053997098,
+        0.000715307635039417,
+        200.52403133721685,
+        208.11289270233138,
+        62.74156120922192
+      ],
+      "seed": 10000095,
+      "mission": "TESS",
+      "red": true,
+      "sparse": true,
+      "truth": {
+        "period_days": 3.071,
+        "epoch_bjd_tdb": 2457001.000289488,
+        "radius_ratio": 0.08,
+        "impact": 1.01,
+        "scaled_axis": 9.0
+      },
+      "bias": {
+        "period_days": 0.0011424460673001846,
+        "epoch_bjd_tdb": -0.0012478460557758808,
+        "radius_ratio": 0.2554236159109793,
+        "impact": 0.2744994946402135,
+        "scaled_axis": 0.563020417026495
+      },
+      "covered": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

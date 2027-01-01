@@ -1,0 +1,646 @@
+{
+  "checks": {
+    "paired": true,
+    "controls": true,
+    "archive": true,
+    "upstream": true,
+    "prior_predictive": true,
+    "eligible_intervals": true,
+    "diagnostics": true
+  },
+  "experimental_targets": {
+    "resolved_convergence": true,
+    "resolved_radius": true,
+    "resolved_impact": true,
+    "non_grazing_radius": true,
+    "conditional_grazing": false,
+    "false_unresolved": true,
+    "coverage_0.68": false,
+    "coverage_0.9": false,
+    "coverage_0.95": false
+  },
+  "summary": {
+    "replay": {
+      "total": 96,
+      "convergence": {
+        "hits": 0,
+        "total": 96,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.03847694748481595
+        ]
+      },
+      "status": {
+        "unconverged": 96
+      },
+      "proposals": 196608,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 69
+    },
+    "population": {
+      "total": 24,
+      "convergence": {
+        "hits": 0,
+        "total": 24,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.13798057582897535
+        ]
+      },
+      "status": {
+        "unconverged": 23,
+        "insufficient_support": 1
+      },
+      "proposals": 47104,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 15
+    },
+    "mismatch": {
+      "total": 8,
+      "convergence": {
+        "hits": 0,
+        "total": 8,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3244156195108769
+        ]
+      },
+      "status": {
+        "unconverged": 8
+      },
+      "proposals": 16384,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 7
+    },
+    "long_replay": {
+      "total": 8,
+      "convergence": {
+        "hits": 3,
+        "total": 8,
+        "rate": 0.375,
+        "wilson95": [
+          0.13684175946152105,
+          0.6942621454161982
+        ]
+      },
+      "status": {
+        "unconverged": 5,
+        "converged": 3
+      },
+      "proposals": 448000,
+      "median_radius_error": 0.025084006494464406,
+      "median_impact_error": 0.23300318160348543,
+      "mode_disagreement": 0
+    },
+    "resolved": {
+      "total": 8,
+      "convergence": {
+        "hits": 8,
+        "total": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6755843804891231,
+          1.0
+        ]
+      },
+      "status": {
+        "converged": 8
+      },
+      "proposals": 448000,
+      "median_radius_error": 0.000727674530443978,
+      "median_impact_error": 0.0033304080688755233,
+      "mode_disagreement": 0
+    },
+    "grazing": {
+      "total": 9,
+      "convergence": {
+        "hits": 4,
+        "total": 9,
+        "rate": 0.4444444444444444,
+        "wilson95": [
+          0.188775429471914,
+          0.7333526542559703
+        ]
+      },
+      "status": {
+        "unconverged": 5,
+        "converged": 4
+      },
+      "proposals": 504000,
+      "median_radius_error": 0.02547266533326059,
+      "median_impact_error": 0.017691592955380253,
+      "mode_disagreement": 2
+    },
+    "prior_predictive": {
+      "total": 24,
+      "convergence": {
+        "hits": 23,
+        "total": 24,
+        "rate": 0.9583333333333334,
+        "wilson95": [
+          0.7975777375115778,
+          0.9926067346451949
+        ]
+      },
+      "status": {
+        "converged": 23,
+        "unconverged": 1
+      },
+      "proposals": 883200,
+      "median_radius_error": 0.003941102950835829,
+      "median_impact_error": 0.03168331755683468,
+      "mode_disagreement": 0
+    },
+    "archive": {
+      "total": 10,
+      "convergence": {
+        "hits": 0,
+        "total": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ]
+      },
+      "status": {
+        "unconverged": 9,
+        "insufficient_support": 1
+      },
+      "proposals": 18432,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 3
+    },
+    "blind": {
+      "total": 8,
+      "convergence": {
+        "hits": 0,
+        "total": 8,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3244156195108769
+        ]
+      },
+      "status": {
+        "unconverged": 8
+      },
+      "proposals": 16384,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 4
+    },
+    "long_archive": {
+      "total": 2,
+      "convergence": {
+        "hits": 1,
+        "total": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09452865480086611,
+          0.905471345199134
+        ]
+      },
+      "status": {
+        "unconverged": 1,
+        "converged": 1
+      },
+      "proposals": 112000,
+      "median_radius_error": null,
+      "median_impact_error": null,
+      "mode_disagreement": 1
+    }
+  },
+  "previous_converged": [
+    92,
+    96
+  ],
+  "conditional_grazing": {
+    "hits": 2,
+    "total": 4,
+    "rate": 0.5,
+    "wilson95": [
+      0.15003570882017145,
+      0.8499642911798285
+    ]
+  },
+  "end_to_end_grazing": {
+    "hits": 2,
+    "total": 9,
+    "rate": 0.2222222222222222,
+    "wilson95": [
+      0.0632237623122272,
+      0.5474166563271946
+    ]
+  },
+  "false_unresolved": {
+    "hits": 0,
+    "total": 8,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.3244156195108769
+    ]
+  },
+  "invalid_eligible": 0,
+  "difficult_seed": 10101420,
+  "difficult_grazing": 0.0176875,
+  "fixed_coverage": {
+    "period_days": {
+      "0.68": {
+        "hits": 8,
+        "total": 15,
+        "rate": 0.5333333333333333,
+        "wilson95": [
+          0.3011663015105079,
+          0.7519077474025356
+        ],
+        "availability": 0.6,
+        "median_width": 0.00014180577635602987
+      },
+      "0.9": {
+        "hits": 13,
+        "total": 15,
+        "rate": 0.8666666666666667,
+        "wilson95": [
+          0.6211750079348376,
+          0.9626395301086408
+        ],
+        "availability": 0.6,
+        "median_width": 0.00023040507090144047
+      },
+      "0.95": {
+        "hits": 13,
+        "total": 15,
+        "rate": 0.8666666666666667,
+        "wilson95": [
+          0.6211750079348376,
+          0.9626395301086408
+        ],
+        "availability": 0.6,
+        "median_width": 0.00027599197719041513
+      }
+    },
+    "epoch_bjd_tdb": {
+      "0.68": {
+        "hits": 8,
+        "total": 15,
+        "rate": 0.5333333333333333,
+        "wilson95": [
+          0.3011663015105079,
+          0.7519077474025356
+        ],
+        "availability": 0.6,
+        "median_width": 0.00034316536039114
+      },
+      "0.9": {
+        "hits": 13,
+        "total": 15,
+        "rate": 0.8666666666666667,
+        "wilson95": [
+          0.6211750079348376,
+          0.9626395301086408
+        ],
+        "availability": 0.6,
+        "median_width": 0.0005857865326106548
+      },
+      "0.95": {
+        "hits": 13,
+        "total": 15,
+        "rate": 0.8666666666666667,
+        "wilson95": [
+          0.6211750079348376,
+          0.9626395301086408
+        ],
+        "availability": 0.6,
+        "median_width": 0.0006943568587303162
+      }
+    },
+    "radius_ratio": {
+      "0.68": {
+        "hits": 7,
+        "total": 15,
+        "rate": 0.4666666666666667,
+        "wilson95": [
+          0.24809225259746442,
+          0.6988336984894922
+        ],
+        "availability": 0.6,
+        "median_width": 0.001092631815236389
+      },
+      "0.9": {
+        "hits": 10,
+        "total": 15,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.4171312515121298,
+          0.8482389930530875
+        ],
+        "availability": 0.6,
+        "median_width": 0.0019222741582133468
+      },
+      "0.95": {
+        "hits": 11,
+        "total": 15,
+        "rate": 0.7333333333333333,
+        "wilson95": [
+          0.48049110342313245,
+          0.8910272389681717
+        ],
+        "availability": 0.6,
+        "median_width": 0.00232365479658031
+      }
+    },
+    "impact": {
+      "0.68": {
+        "hits": 7,
+        "total": 14,
+        "rate": 0.5,
+        "wilson95": [
+          0.2679886791947528,
+          0.7320113208052473
+        ],
+        "availability": 0.56,
+        "median_width": 0.02184729956858289
+      },
+      "0.9": {
+        "hits": 9,
+        "total": 13,
+        "rate": 0.6923076923076923,
+        "wilson95": [
+          0.4236888781333764,
+          0.873195028383819
+        ],
+        "availability": 0.52,
+        "median_width": 0.034498709541008865
+      },
+      "0.95": {
+        "hits": 10,
+        "total": 13,
+        "rate": 0.7692307692307693,
+        "wilson95": [
+          0.49743126004873084,
+          0.918206209075343
+        ],
+        "availability": 0.52,
+        "median_width": 0.04159527299870547
+      }
+    },
+    "scaled_axis": {
+      "0.68": {
+        "hits": 6,
+        "total": 15,
+        "rate": 0.4,
+        "wilson95": [
+          0.19824228082594664,
+          0.6425355724349229
+        ],
+        "availability": 0.6,
+        "median_width": 0.2986846159230385
+      },
+      "0.9": {
+        "hits": 11,
+        "total": 15,
+        "rate": 0.7333333333333333,
+        "wilson95": [
+          0.48049110342313245,
+          0.8910272389681717
+        ],
+        "availability": 0.6,
+        "median_width": 0.4935126969497947
+      },
+      "0.95": {
+        "hits": 11,
+        "total": 15,
+        "rate": 0.7333333333333333,
+        "wilson95": [
+          0.48049110342313245,
+          0.8910272389681717
+        ],
+        "availability": 0.6,
+        "median_width": 0.5789992006372451
+      }
+    }
+  },
+  "prior_predictive_coverage": {
+    "period_days": {
+      "0.68": {
+        "hits": 15,
+        "total": 22,
+        "rate": 0.6818181818181818,
+        "wilson95": [
+          0.4731822278283934,
+          0.8363961264530752
+        ],
+        "availability": 0.9166666666666666,
+        "median_width": 0.00020693803754934237
+      },
+      "0.9": {
+        "hits": 19,
+        "total": 22,
+        "rate": 0.8636363636363636,
+        "wilson95": [
+          0.6666458812053,
+          0.9525108273576373
+        ],
+        "availability": 0.9166666666666666,
+        "median_width": 0.0003372964429513292
+      },
+      "0.95": {
+        "hits": 19,
+        "total": 22,
+        "rate": 0.8636363636363636,
+        "wilson95": [
+          0.6666458812053,
+          0.9525108273576373
+        ],
+        "availability": 0.9166666666666666,
+        "median_width": 0.00039238332393576325
+      }
+    },
+    "epoch_bjd_tdb": {
+      "0.68": {
+        "hits": 15,
+        "total": 23,
+        "rate": 0.6521739130434783,
+        "wilson95": [
+          0.4488997690689163,
+          0.8118894536301776
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.0003686854615807533
+      },
+      "0.9": {
+        "hits": 19,
+        "total": 23,
+        "rate": 0.8260869565217391,
+        "wilson95": [
+          0.6286194521470434,
+          0.9302145964938723
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.000620910432189703
+      },
+      "0.95": {
+        "hits": 20,
+        "total": 23,
+        "rate": 0.8695652173913043,
+        "wilson95": [
+          0.678721020269818,
+          0.9546242348565529
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.0007307832129299641
+      }
+    },
+    "radius_ratio": {
+      "0.68": {
+        "hits": 13,
+        "total": 23,
+        "rate": 0.5652173913043478,
+        "wilson95": [
+          0.36811049305016963,
+          0.7436563166780135
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.001033741946314587
+      },
+      "0.9": {
+        "hits": 19,
+        "total": 23,
+        "rate": 0.8260869565217391,
+        "wilson95": [
+          0.6286194521470434,
+          0.9302145964938723
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.0016456700491805504
+      },
+      "0.95": {
+        "hits": 21,
+        "total": 23,
+        "rate": 0.9130434782608695,
+        "wilson95": [
+          0.7320359570190598,
+          0.9758205045927666
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.0018910594681943865
+      }
+    },
+    "impact": {
+      "0.68": {
+        "hits": 14,
+        "total": 19,
+        "rate": 0.7368421052631579,
+        "wilson95": [
+          0.5120803155892935,
+          0.8819376166045982
+        ],
+        "availability": 0.7916666666666666,
+        "median_width": 0.11134131804833908
+      },
+      "0.9": {
+        "hits": 6,
+        "total": 6,
+        "rate": 1.0,
+        "wilson95": [
+          0.6096569663469354,
+          1.0
+        ],
+        "availability": 0.25,
+        "median_width": 0.10456048192135278
+      },
+      "0.95": {
+        "hits": 4,
+        "total": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ],
+        "availability": 0.16666666666666666,
+        "median_width": 0.10689632860303483
+      }
+    },
+    "scaled_axis": {
+      "0.68": {
+        "hits": 17,
+        "total": 23,
+        "rate": 0.7391304347826086,
+        "wilson95": [
+          0.5352960945624944,
+          0.8745155411075103
+        ],
+        "availability": 0.9583333333333334,
+        "median_width": 0.5200957650972517
+      },
+      "0.9": {
+        "hits": 15,
+        "total": 18,
+        "rate": 0.8333333333333334,
+        "wilson95": [
+          0.6077750036164077,
+          0.9416352959953425
+        ],
+        "availability": 0.75,
+        "median_width": 0.7261761729563365
+      },
+      "0.95": {
+        "hits": 13,
+        "total": 14,
+        "rate": 0.9285714285714286,
+        "wilson95": [
+          0.6853073044604219,
+          0.9872781138877085
+        ],
+        "availability": 0.5833333333333334,
+        "median_width": 0.7593834465871203
+      }
+    }
+  },
+  "ranks": {
+    "period_days": [
+      4,
+      6,
+      9,
+      2,
+      3
+    ],
+    "epoch_bjd_tdb": [
+      2,
+      5,
+      7,
+      2,
+      8
+    ],
+    "radius_ratio": [
+      6,
+      4,
+      5,
+      4,
+      5
+    ],
+    "impact": [
+      4,
+      7,
+      1,
+      6,
+      6
+    ],
+    "scaled_axis": [
+      7,
+      5,
+      2,
+      6,
+      4
+    ]
+  },
+  "calibration": "uncalibrated"
+}

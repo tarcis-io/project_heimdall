@@ -1,0 +1,295 @@
+[
+  {
+    "events": 38,
+    "samples": 1146,
+    "status": "converged",
+    "uncertainty": "unreliable",
+    "box": {
+      "period_days": 2.204898623788928,
+      "epoch_bjd_tdb": 2455002.8566214307,
+      "fractional_depth": 0.006191546292194524
+    },
+    "box_hours": 3.0,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 2.2047328835857316,
+    "epoch_bjd_tdb": 2455002.8627924784,
+    "radius_ratio": 0.07914122974942846,
+    "impact": 0.630845358624468,
+    "scaled_axis": 3.7542127616966208,
+    "hours": 4.022850933708004,
+    "warnings": [
+      "poor_fit"
+    ],
+    "rms_ppm": 65.81333385411675,
+    "box_rms_ppm": 807.6468270575706,
+    "lag_one": 0.11009969982523925,
+    "reduced_chi_square": 7.558295067817219,
+    "integration_ppm": 0.0196199348989623,
+    "profile": [
+      {
+        "radius_ratio": 0.07902233966916493,
+        "delta_chi_square": 7.152974740223726
+      },
+      {
+        "radius_ratio": 0.07926011982969199,
+        "delta_chi_square": 7.467135303739269
+      }
+    ],
+    "errors": [
+      2.910365742516963e-06,
+      6.676149706429971e-05,
+      0.00011889008026352893,
+      0.0076753969001037035,
+      0.027714436694107288
+    ],
+    "target": "HAT-P-7",
+    "preserved": true,
+    "exposure_seconds": 1625.3467827620793,
+    "difference": {
+      "radius_ratio": 0.0036192297494284514,
+      "impact": 0.406845358624468,
+      "scaled_axis": -0.8477872383033795
+    }
+  },
+  {
+    "events": 98,
+    "samples": 1475,
+    "status": "converged",
+    "uncertainty": "unreliable",
+    "box": {
+      "period_days": 0.8374543510697228,
+      "epoch_bjd_tdb": 2455003.1003601104,
+      "fractional_depth": 0.000157363473825386
+    },
+    "box_hours": 1.5,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 0.8375112683674906,
+    "epoch_bjd_tdb": 2455003.0995843806,
+    "radius_ratio": 0.012417935353643004,
+    "impact": 0.3371066987072082,
+    "scaled_axis": 3.434800118178074,
+    "hours": 1.8109615094399074,
+    "warnings": [
+      "poor_fit"
+    ],
+    "rms_ppm": 60.10237496286046,
+    "box_rms_ppm": 63.56669121546388,
+    "lag_one": -0.12092330235624507,
+    "reduced_chi_square": 3.0765635099237008,
+    "integration_ppm": 0.003816384541721618,
+    "profile": [
+      {
+        "radius_ratio": 0.004104721362594849,
+        "delta_chi_square": 3678.1162264258846
+      },
+      {
+        "radius_ratio": 0.02073114934469116,
+        "delta_chi_square": 48.661427244437164
+      }
+    ],
+    "errors": [
+      2.104565260895572e-05,
+      0.0012773840963845285,
+      0.008313213991048155,
+      11.019061311848876,
+      13.085772494689811
+    ],
+    "target": "Kepler-10",
+    "preserved": true,
+    "exposure_seconds": 1625.3467827620793,
+    "difference": {
+      "radius_ratio": -0.0001270646463569971,
+      "impact": 0.3151066987072082,
+      "scaled_axis": -0.21917988182192572
+    }
+  },
+  {
+    "events": 5,
+    "samples": 2072,
+    "status": "converged",
+    "uncertainty": "unreliable",
+    "box": {
+      "period_days": 6.267450894339213,
+      "epoch_bjd_tdb": 2458325.5052938284,
+      "fractional_depth": 0.00021896331740386336
+    },
+    "box_hours": 3.0,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 6.267654626761396,
+    "epoch_bjd_tdb": 2458325.504195248,
+    "radius_ratio": 0.017383273553437065,
+    "impact": 0.7533731079365894,
+    "scaled_axis": 10.87097018048944,
+    "hours": 3.0207959702246288,
+    "warnings": [
+      "ambiguous_geometry",
+      "profile_unresolved"
+    ],
+    "rms_ppm": 120.31276379908579,
+    "box_rms_ppm": 124.2958222080152,
+    "lag_one": 0.07313569328363632,
+    "reduced_chi_square": 1.837917159370501,
+    "integration_ppm": 9.370060283231396e-05,
+    "profile": [
+      {
+        "radius_ratio": 0.01667114986248373,
+        "delta_chi_square": -0.3192198108595221
+      },
+      {
+        "radius_ratio": 0.0180953972443904,
+        "delta_chi_square": 0.4579933379450267
+      }
+    ],
+    "errors": [
+      0.0003154171116661883,
+      0.0007752972650535866,
+      0.0007121236909533338,
+      0.13963841020261789,
+      2.602638422531491
+    ],
+    "target": "pi Men",
+    "preserved": true,
+    "exposure_seconds": 95.04,
+    "difference": {
+      "radius_ratio": 0.0002832735534370641,
+      "impact": 0.14337310793658942,
+      "scaled_axis": -2.12902981951056
+    }
+  },
+  {
+    "events": 14,
+    "samples": 4129,
+    "status": "converged",
+    "uncertainty": "uncalibrated",
+    "box": {
+      "period_days": 1.6284959088644708,
+      "epoch_bjd_tdb": 2458355.5086407284,
+      "fractional_depth": 0.012600361989460573
+    },
+    "box_hours": 2.0,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 1.628416372290918,
+    "epoch_bjd_tdb": 2458355.50813457,
+    "radius_ratio": 0.10952705280738932,
+    "impact": 0.3198980314081398,
+    "scaled_axis": 5.564347546918229,
+    "hours": 2.393907764055823,
+    "warnings": [],
+    "rms_ppm": 2315.1561780860225,
+    "box_rms_ppm": 2500.656146047534,
+    "lag_one": 0.006815324658522329,
+    "reduced_chi_square": 0.9273778819321861,
+    "integration_ppm": 0.0012369754109897713,
+    "profile": [
+      {
+        "radius_ratio": 0.10868571137075005,
+        "delta_chi_square": 1.0799078125896813
+      },
+      {
+        "radius_ratio": 0.1103683942440286,
+        "delta_chi_square": 1.101259219689382
+      }
+    ],
+    "errors": [
+      3.34126635589133e-05,
+      0.0003023652028146502,
+      0.0008413414366392725,
+      0.10678204347054095,
+      0.20413938212842528
+    ],
+    "target": "WASP-5",
+    "preserved": true,
+    "exposure_seconds": 95.04,
+    "difference": {
+      "radius_ratio": -0.0014729471926106796,
+      "impact": -0.04110196859186016,
+      "scaled_axis": 0.16434754691822828
+    }
+  },
+  {
+    "events": 17,
+    "samples": 6171,
+    "status": "converged",
+    "uncertainty": "unavailable",
+    "box": {
+      "period_days": 1.2748925653122405,
+      "epoch_bjd_tdb": 2458491.9990845984,
+      "fractional_depth": 0.015086236044605494
+    },
+    "box_hours": 2.5,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 1.2749285318384993,
+    "epoch_bjd_tdb": 2458491.998753405,
+    "radius_ratio": 0.12044268849144532,
+    "impact": 1.2134275418176127e-10,
+    "scaled_axis": 3.802309649278485,
+    "hours": 2.9132973928134023,
+    "warnings": [
+      "boundary",
+      "degenerate"
+    ],
+    "rms_ppm": 1125.7783745350791,
+    "box_rms_ppm": 1555.0316654007408,
+    "lag_one": 0.045006640621745184,
+    "reduced_chi_square": 1.1363443021020856,
+    "integration_ppm": 0.0012733868404168902,
+    "profile": [],
+    "errors": [],
+    "target": "WASP-121",
+    "preserved": true,
+    "exposure_seconds": 95.04,
+    "difference": {
+      "radius_ratio": -0.0012573115085546815,
+      "impact": -0.09099999987865724,
+      "scaled_axis": -0.007690350721515138
+    }
+  },
+  {
+    "events": 67,
+    "samples": 2687,
+    "status": "converged",
+    "uncertainty": "unreliable",
+    "box": {
+      "period_days": 1.2312139871178516,
+      "epoch_bjd_tdb": 2455002.981677208,
+      "fractional_depth": 0.14589550861363118
+    },
+    "box_hours": 4.0,
+    "backend": "annular-1.0-gl24/scipy-1.18.1/numpy-2.6.0",
+    "period_days": 1.231365357199839,
+    "epoch_bjd_tdb": 2455002.9782133875,
+    "radius_ratio": 0.4379898491313699,
+    "impact": 0.4502597781612843,
+    "scaled_axis": 2.2797239894171044,
+    "hours": 6.18449627136571,
+    "warnings": [
+      "correlated_residuals",
+      "poor_fit"
+    ],
+    "rms_ppm": 5140.584844821365,
+    "box_rms_ppm": 24291.671670458447,
+    "lag_one": 0.3179083286807057,
+    "reduced_chi_square": 100136.52366882903,
+    "integration_ppm": 0.05156053772825686,
+    "profile": [
+      {
+        "radius_ratio": 0.43739035682104194,
+        "delta_chi_square": 102074.71081754565
+      },
+      {
+        "radius_ratio": 0.43858934144169787,
+        "delta_chi_square": 100393.7899030149
+      }
+    ],
+    "errors": [
+      4.553506245842125e-06,
+      0.00018609040038754688,
+      0.0005994923103279924,
+      0.004631646291309646,
+      0.004693886334702923
+    ],
+    "target": "KIC 10661783",
+    "preserved": true,
+    "exposure_seconds": 1625.3467827620793
+  }
+]

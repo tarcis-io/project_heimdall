@@ -20,7 +20,7 @@ suite checks static imports, including relative and nested imports, for cycles
 and boundary violations. It cannot inspect dynamic imports or attribute access.
 
 Core uses only the standard library. The engine uses NumPy for storage.
-The import rules also allow SciPy and Astropy for future algorithms.
+SciPy provides quadrature and optimization. Astropy supports transit searches.
 Keep HTTP, queues and persistence in service or worker adapters.
 
 ## Observation conventions
@@ -260,3 +260,55 @@ catalog labels. A profile is applied explicitly and cannot alter a
 handoff. Benchmark code manages simulations, archival snapshots, profile
 serialization and validation. Per-candidate diagnostics have no access
 to the flux residuals of other candidates.
+
+### Physical transit modeling
+
+[Phase 10](modeling.md) keeps immutable geometry, fixed photometric inputs,
+optimizer settings and results in core. The engine supplies a `TransitModel`
+protocol, an annular integrator and the local fit. `fit_candidates` reuses
+the refinement context validation and consumes the complete vetting result.
+It keeps the vetting object and appends one fit per input in order, including
+unsuccessful fits. Neither adapter depends on the optimizer or its array types.
+
+### Parameter reliability
+
+[Phase 10.1](modeling-quality.md) shares the original local-window preparation,
+physical objective and solution construction with Phase 10. The engine
+owns coordinate transforms, optimization, profile scans, resampling and
+reliability assessment. Core owns immutable settings, diagnostic records and
+states. The worker validates both Kepler cadence modes when reading local
+FITS products. Each assessment retains its input candidate and the complete
+vetting handoff remains available in the aggregate result.
+
+### Bayesian inference
+
+[Phase 11](inference.md) consumes a Phase 10.1 assessment and the original
+normalized snapshot. Immutable contracts in `core.inference` contain only
+standard-library values. The numerical target, independent-chain kernels,
+diagnostics and summaries live in `engine.inference`. Its only external
+numerical dependencies are NumPy and SciPy. The sampler protocol accepts a
+log-density callable and an independent seed per chain. Callers may provide
+a mutable mapping for complete-chain checkpoints. Persistent storage remains
+the caller's responsibility. No sampler runs by default in the service or
+worker.
+
+[Phase 11.1](population-inference.md) keeps the population sampler opt-in.
+The immutable settings, regional fits, mixing diagnostics and reliability
+dimensions live in `core.inference_quality`. The engine consumes the same
+normalized snapshot and assessment as Phase 11. All FITS access stays
+outside the engine. The benchmark passes observations through the worker
+adapter and records results independently of the service and worker.
+
+[Phase 11.2](umbrella-inference.md) defines immutable window settings and
+posterior evidence in `core.inference_geometry`. The window sampler and
+stationary overlap calculation belong to `engine.inference`. Callers can
+supply a checkpoint directory for numerical state. Only the benchmark
+imports the optional nested-sampling package. FITS ingestion, service
+requests, worker jobs and earlier inference entry points are unchanged.
+
+[Phase 11.3](inference-strategies.md) adds immutable strategy and result
+contracts in `core.inference_strategy`. The engine selects and executes
+MCMC methods and validates independent posterior evidence through the
+`NestedBackend` protocol. Only the benchmark adapter imports dynesty.
+The service and worker do not start inference implicitly. The existing
+Phase 11, 11.1 and 11.2 interfaces remain available for direct comparisons.

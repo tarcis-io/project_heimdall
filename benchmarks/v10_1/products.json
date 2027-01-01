@@ -1,0 +1,52 @@
+[
+  {
+    "target": "Kepler-447",
+    "filename": "kplr011017901-2009259160929_llc.fits",
+    "sha256": "6353e5370ddac74d3197785b0eecb9cb3cee1999a6a60ad6713ba3024f127433",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0110/011017901/kplr011017901-2009259160929_llc.fits",
+    "passband": "Kepler Q2",
+    "source": "https://arxiv.org/abs/1502.03267",
+    "impact": 1.076,
+    "impact_errors": [
+      0.086,
+      0.112
+    ],
+    "hours": 1.135,
+    "period": 7.79430132,
+    "assumptions": "Eccentric reference, circular stress test"
+  },
+  {
+    "target": "TrES-2 short",
+    "filename": "kplr011446443-2009201121230_slc.fits",
+    "sha256": "eae169543a15ab92e5b8ee0d2420218845d3980dc07fddab021bb2d07572773e",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0114/011446443/kplr011446443-2009201121230_slc.fits",
+    "passband": "Kepler Q2",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KIC%2011446443",
+    "impact": 0.8186,
+    "impact_errors": [
+      0.0006,
+      0.0003
+    ],
+    "hours": 1.74259,
+    "period": 2.470613385,
+    "epoch": 2454955.7633008,
+    "assumptions": "KOI catalog ephemeris, same quarter at two cadences"
+  },
+  {
+    "target": "TrES-2 long",
+    "filename": "kplr011446443-2009259160929_llc.fits",
+    "sha256": "6d41c0b2a8784c922789c5ceb53258b795d7b220c6026ff514d86c81dde65e83",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0114/011446443/kplr011446443-2009259160929_llc.fits",
+    "passband": "Kepler Q2",
+    "source": "https://exoplanetarchive.ipac.caltech.edu/overview/KIC%2011446443",
+    "impact": 0.8186,
+    "impact_errors": [
+      0.0006,
+      0.0003
+    ],
+    "hours": 1.74259,
+    "period": 2.470613385,
+    "epoch": 2454955.7633008,
+    "assumptions": "KOI catalog ephemeris, same quarter at two cadences"
+  }
+]

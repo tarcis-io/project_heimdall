@@ -1,0 +1,4226 @@
+{
+  "version": "11.1",
+  "calibration": "uncalibrated",
+  "populations": {
+    "sbc": 250,
+    "fixed": 500,
+    "validation_sbc": 200,
+    "validation_fixed": 400,
+    "grazing": 200,
+    "boundary": 100,
+    "mismatch": 100,
+    "sensitivity": 100
+  },
+  "controls": [
+    {
+      "name": "10101420",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [
+            0.10416666666666667
+          ],
+          [
+            0.171875
+          ]
+        ],
+        "round_trips": [
+          56,
+          95
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "10101518",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [
+            0.3107638888888889
+          ],
+          [
+            0.2552083333333333
+          ]
+        ],
+        "round_trips": [
+          175,
+          143
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "10101197",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          1.0,
+          1.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [
+            0.2065972222222222
+          ],
+          [
+            0.08506944444444445
+          ]
+        ],
+        "round_trips": [
+          117,
+          48
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "10101193",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [
+            0.1388888888888889
+          ],
+          [
+            0.1840277777777778
+          ]
+        ],
+        "round_trips": [
+          76,
+          102
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "10101182",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.9895833333333334,
+          1.0
+        ],
+        "transitions": [
+          2,
+          0
+        ],
+        "half_drift": 0.02083333333333337,
+        "disagreement": 0.01041666666666663,
+        "indicator_ess": 192.0,
+        "swap_rates": [
+          [
+            0.19270833333333334
+          ],
+          [
+            0.2534722222222222
+          ]
+        ],
+        "round_trips": [
+          107,
+          143
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "10101162",
+      "group": "difficult",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [
+            0.13020833333333334
+          ],
+          [
+            0.06597222222222222
+          ]
+        ],
+        "round_trips": [
+          71,
+          35
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "HAT-P-7",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "Kepler-10",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "pi Men",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "WASP-5",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "WASP-121",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "KIC 10661783",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "Kepler-447",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          1.0,
+          1.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "TrES-2 short",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "TrES-2 long",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "AI Phe",
+      "group": "archive",
+      "reason": "insufficient_support",
+      "explored": false,
+      "mixing": null
+    },
+    {
+      "name": "Kepler-76",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          1.0,
+          1.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "16 Cyg A",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "pi Men",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "16 Cyg A",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "pi Men",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "16 Cyg A",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          1.0,
+          1.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "pi Men",
+      "group": "blind",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          1.0,
+          1.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "16 Cyg A",
+      "group": "control",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "pi Men",
+      "group": "control",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.0,
+          0.0
+        ],
+        "transitions": [
+          0,
+          0
+        ],
+        "half_drift": 0.0,
+        "disagreement": 0.0,
+        "indicator_ess": null,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    },
+    {
+      "name": "TOI-564",
+      "group": "archive",
+      "reason": null,
+      "explored": false,
+      "mixing": {
+        "occupancy": [
+          0.46875,
+          0.3125
+        ],
+        "transitions": [
+          5,
+          5
+        ],
+        "half_drift": 0.6041666666666667,
+        "disagreement": 0.15625,
+        "indicator_ess": 4.866973530429896,
+        "swap_rates": [
+          [],
+          []
+        ],
+        "round_trips": [
+          0,
+          0
+        ],
+        "grazing_mass": null
+      }
+    }
+  ],
+  "checks": {
+    "screen": true,
+    "long": true,
+    "extended": true,
+    "difficult": true,
+    "preserved": true,
+    "upstream": true,
+    "support": true,
+    "no_invalid_eligible": true,
+    "no_failed_promoted": true,
+    "no_unresolved_mass": true,
+    "paired": true,
+    "disjoint": true
+  },
+  "stages": {
+    "screen": {
+      "n": 776,
+      "numerical": {
+        "hits": 0,
+        "total": 776,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.00492612858816457
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 776,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.00492612858816457
+        ]
+      },
+      "abstentions": 776,
+      "median_bulk_ess": 3.490308800517738,
+      "median_proposals_per_ess": 333.1091295750551,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 100,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "long": {
+      "n": 40,
+      "numerical": {
+        "hits": 1,
+        "total": 40,
+        "rate": 0.025,
+        "wilson95": [
+          0.004426717407794919,
+          0.1288165948800778
+        ]
+      },
+      "exploration": {
+        "hits": 1,
+        "total": 40,
+        "rate": 0.025,
+        "wilson95": [
+          0.004426717407794919,
+          0.1288165948800778
+        ]
+      },
+      "abstentions": 39,
+      "median_bulk_ess": 200.03414650791248,
+      "median_proposals_per_ess": 287.95130363196574,
+      "relative_radius_error": 0.006554309661609192,
+      "impact_error": 0.01563001205078096,
+      "prior_comparisons": 2,
+      "prior_assessed": 0,
+      "predictive_passes": 1
+    },
+    "extended": {
+      "n": 17,
+      "numerical": {
+        "hits": 14,
+        "total": 17,
+        "rate": 0.8235294117647058,
+        "wilson95": [
+          0.5897007098262422,
+          0.9380898628745102
+        ]
+      },
+      "exploration": {
+        "hits": 10,
+        "total": 17,
+        "rate": 0.5882352941176471,
+        "wilson95": [
+          0.3600507438551554,
+          0.7838921396086861
+        ]
+      },
+      "abstentions": 7,
+      "median_bulk_ess": 852.8771507785317,
+      "median_proposals_per_ess": 236.3763641879414,
+      "relative_radius_error": 0.004057712082733145,
+      "impact_error": 0.024856979233858267,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 10
+    }
+  },
+  "validation": {
+    "resolved": {
+      "n": 7,
+      "numerical": {
+        "hits": 1,
+        "total": 7,
+        "rate": 0.14285714285714285,
+        "wilson95": [
+          0.02567895594897479,
+          0.5131345033190299
+        ]
+      },
+      "exploration": {
+        "hits": 1,
+        "total": 7,
+        "rate": 0.14285714285714285,
+        "wilson95": [
+          0.02567895594897479,
+          0.5131345033190299
+        ]
+      },
+      "abstentions": 6,
+      "median_bulk_ess": 201.47013743407308,
+      "median_proposals_per_ess": 293.9066692608546,
+      "relative_radius_error": 0.0022266707705211886,
+      "impact_error": 0.005909066053736756,
+      "prior_comparisons": 1,
+      "prior_assessed": 0,
+      "predictive_passes": 1
+    },
+    "non_grazing": {
+      "n": 14,
+      "numerical": {
+        "hits": 4,
+        "total": 14,
+        "rate": 0.2857142857142857,
+        "wilson95": [
+          0.11721187910109102,
+          0.546495411724844
+        ]
+      },
+      "exploration": {
+        "hits": 4,
+        "total": 14,
+        "rate": 0.2857142857142857,
+        "wilson95": [
+          0.11721187910109102,
+          0.546495411724844
+        ]
+      },
+      "abstentions": 10,
+      "median_bulk_ess": 255.14780908482635,
+      "median_proposals_per_ess": 258.08972701633127,
+      "relative_radius_error": 0.00439049021606519,
+      "impact_error": 0.0070145076966295905,
+      "prior_comparisons": 2,
+      "prior_assessed": 0,
+      "predictive_passes": 4
+    },
+    "grazing": {
+      "n": 10,
+      "numerical": {
+        "hits": 0,
+        "total": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ]
+      },
+      "abstentions": 10,
+      "median_bulk_ess": 18.36428099252681,
+      "median_proposals_per_ess": 3344.730261287734,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "boundary": {
+      "n": 80,
+      "numerical": {
+        "hits": 1,
+        "total": 80,
+        "rate": 0.0125,
+        "wilson95": [
+          0.0022099186183062243,
+          0.06746432423965451
+        ]
+      },
+      "exploration": {
+        "hits": 1,
+        "total": 80,
+        "rate": 0.0125,
+        "wilson95": [
+          0.0022099186183062243,
+          0.06746432423965451
+        ]
+      },
+      "abstentions": 79,
+      "median_bulk_ess": 3.800005540536316,
+      "median_proposals_per_ess": 315.5535748001614,
+      "relative_radius_error": 0.015177415081480738,
+      "impact_error": 0.007921505353279068,
+      "prior_comparisons": 16,
+      "prior_assessed": 0,
+      "predictive_passes": 1
+    },
+    "mismatch": {
+      "n": 80,
+      "numerical": {
+        "hits": 0,
+        "total": 80,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0458197362645751
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 80,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0458197362645751
+        ]
+      },
+      "abstentions": 80,
+      "median_bulk_ess": 3.7238729435195763,
+      "median_proposals_per_ess": 309.613397722468,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "matched_ma4": {
+      "n": 80,
+      "numerical": {
+        "hits": 0,
+        "total": 80,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0458197362645751
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 80,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0458197362645751
+        ]
+      },
+      "abstentions": 80,
+      "median_bulk_ess": 3.117353645811926,
+      "median_proposals_per_ess": 373.1304151272122,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "sensitivity": {
+      "n": 80,
+      "numerical": {
+        "hits": 1,
+        "total": 80,
+        "rate": 0.0125,
+        "wilson95": [
+          0.0022099186183062243,
+          0.06746432423965451
+        ]
+      },
+      "exploration": {
+        "hits": 1,
+        "total": 80,
+        "rate": 0.0125,
+        "wilson95": [
+          0.0022099186183062243,
+          0.06746432423965451
+        ]
+      },
+      "abstentions": 79,
+      "median_bulk_ess": 3.538966529362791,
+      "median_proposals_per_ess": 325.52366953710964,
+      "relative_radius_error": 0.006554309661609192,
+      "impact_error": 0.01563001205078096,
+      "prior_comparisons": 80,
+      "prior_assessed": 0,
+      "predictive_passes": 1
+    },
+    "sbc": {
+      "n": 200,
+      "numerical": {
+        "hits": 11,
+        "total": 200,
+        "rate": 0.055,
+        "wilson95": [
+          0.0309850208013701,
+          0.0957879244659355
+        ]
+      },
+      "exploration": {
+        "hits": 7,
+        "total": 200,
+        "rate": 0.035,
+        "wilson95": [
+          0.017055324637357108,
+          0.07047146086668134
+        ]
+      },
+      "abstentions": 193,
+      "median_bulk_ess": 3.3422198884223677,
+      "median_proposals_per_ess": 348.44163888636297,
+      "relative_radius_error": 0.005584376099833199,
+      "impact_error": 0.042348612734494195,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 7
+    },
+    "fixed": {
+      "n": 400,
+      "numerical": {
+        "hits": 4,
+        "total": 400,
+        "rate": 0.01,
+        "wilson95": [
+          0.003895420793278812,
+          0.025426966994408242
+        ]
+      },
+      "exploration": {
+        "hits": 4,
+        "total": 400,
+        "rate": 0.01,
+        "wilson95": [
+          0.003895420793278812,
+          0.025426966994408242
+        ]
+      },
+      "abstentions": 396,
+      "median_bulk_ess": 3.6490921428054888,
+      "median_proposals_per_ess": 324.31850389624117,
+      "relative_radius_error": 0.00439049021606519,
+      "impact_error": 0.0070145076966295905,
+      "prior_comparisons": 80,
+      "prior_assessed": 0,
+      "predictive_passes": 4
+    },
+    "longer_fixed": {
+      "n": 24,
+      "numerical": {
+        "hits": 4,
+        "total": 24,
+        "rate": 0.16666666666666666,
+        "wilson95": [
+          0.06678568000728924,
+          0.3585347038786943
+        ]
+      },
+      "exploration": {
+        "hits": 4,
+        "total": 24,
+        "rate": 0.16666666666666666,
+        "wilson95": [
+          0.06678568000728924,
+          0.3585347038786943
+        ]
+      },
+      "abstentions": 20,
+      "median_bulk_ess": 119.11216488163095,
+      "median_proposals_per_ess": 489.241017240317,
+      "relative_radius_error": 0.00439049021606519,
+      "impact_error": 0.0070145076966295905,
+      "prior_comparisons": 2,
+      "prior_assessed": 0,
+      "predictive_passes": 4
+    },
+    "screened_only": {
+      "n": 376,
+      "numerical": {
+        "hits": 0,
+        "total": 376,
+        "rate": 0.0,
+        "wilson95": [
+          8.585895106898237e-19,
+          0.010113689495831945
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 376,
+        "rate": 0.0,
+        "wilson95": [
+          8.585895106898237e-19,
+          0.010113689495831945
+        ]
+      },
+      "abstentions": 376,
+      "median_bulk_ess": 3.5577273988750293,
+      "median_proposals_per_ess": 323.8028559031844,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 78,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "archive": {
+      "n": 12,
+      "numerical": {
+        "hits": 0,
+        "total": 12,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2425007574992425
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 12,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2425007574992425
+        ]
+      },
+      "abstentions": 12,
+      "median_bulk_ess": 3.9039800161331266,
+      "median_proposals_per_ess": 295.0834776918378,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "blind": {
+      "n": 8,
+      "numerical": {
+        "hits": 0,
+        "total": 8,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3244156195108769
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 8,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3244156195108769
+        ]
+      },
+      "abstentions": 8,
+      "median_bulk_ess": 3.839142433621279,
+      "median_proposals_per_ess": 303.1031341508418,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    },
+    "difficult": {
+      "n": 6,
+      "numerical": {
+        "hits": 0,
+        "total": 6,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3903430336530645
+        ]
+      },
+      "exploration": {
+        "hits": 0,
+        "total": 6,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.3903430336530645
+        ]
+      },
+      "abstentions": 6,
+      "median_bulk_ess": 4.129396761184289,
+      "median_proposals_per_ess": 559.1211831938324,
+      "relative_radius_error": null,
+      "impact_error": null,
+      "prior_comparisons": 0,
+      "prior_assessed": 0,
+      "predictive_passes": 0
+    }
+  },
+  "coverage": {
+    "sbc": {
+      "period": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "median_width": 0.00012987279007337094
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "median_width": 0.0001900629559137279
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "median_width": 0.0003074962769746836
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 5,
+              "total": 7,
+              "rate": 0.7142857142857143,
+              "wilson95": [
+                0.35892909014821267,
+                0.9177828342909845
+              ]
+            },
+            "informative": {
+              "hits": 5,
+              "total": 7,
+              "rate": 0.7142857142857143,
+              "wilson95": [
+                0.35892909014821267,
+                0.9177828342909845
+              ]
+            },
+            "median_width": 0.0003640063412064798
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "median_width": 0.00047477095840253725
+          }
+        },
+        "availability": {
+          "hits": 7,
+          "total": 200,
+          "rate": 0.035,
+          "wilson95": [
+            0.017055324637357108,
+            0.07047146086668134
+          ]
+        },
+        "median_bias": 4.795790984313264e-05,
+        "contraction_95": 0.8084177151544844
+      },
+      "epoch": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "median_width": 0.00024381093680858612
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "median_width": 0.00035894662141799927
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "median_width": 0.0005934783257544041
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 5,
+              "total": 7,
+              "rate": 0.7142857142857143,
+              "wilson95": [
+                0.35892909014821267,
+                0.9177828342909845
+              ]
+            },
+            "informative": {
+              "hits": 5,
+              "total": 7,
+              "rate": 0.7142857142857143,
+              "wilson95": [
+                0.35892909014821267,
+                0.9177828342909845
+              ]
+            },
+            "median_width": 0.0007127029821276665
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "median_width": 0.0009412956424057484
+          }
+        },
+        "availability": {
+          "hits": 7,
+          "total": 200,
+          "rate": 0.035,
+          "wilson95": [
+            0.017055324637357108,
+            0.07047146086668134
+          ]
+        },
+        "median_bias": -0.00012979656457901,
+        "contraction_95": 0.906223291825307
+      },
+      "radius": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 3,
+              "total": 7,
+              "rate": 0.42857142857142855,
+              "wilson95": [
+                0.15821692226262685,
+                0.7495457695909742
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 7,
+              "rate": 0.42857142857142855,
+              "wilson95": [
+                0.15821692226262685,
+                0.7495457695909742
+              ]
+            },
+            "median_width": 0.0008588808880175547
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "median_width": 0.0012227710896050986
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "median_width": 0.0018379914917160678
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "median_width": 0.0020489385381376735
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 7,
+              "total": 7,
+              "rate": 1.0,
+              "wilson95": [
+                0.6456611570247934,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 7,
+              "total": 7,
+              "rate": 1.0,
+              "wilson95": [
+                0.6456611570247934,
+                1.0
+              ]
+            },
+            "median_width": 0.00240513099462189
+          }
+        },
+        "availability": {
+          "hits": 7,
+          "total": 200,
+          "rate": 0.035,
+          "wilson95": [
+            0.017055324637357108,
+            0.07047146086668134
+          ]
+        },
+        "median_bias": -1.7722381183513103e-05,
+        "contraction_95": 0.9281074197144676
+      },
+      "impact": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "informative": {
+              "hits": 0,
+              "total": 2,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.6576280471103807
+              ]
+            },
+            "median_width": 0.07451740691930181
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 4,
+              "total": 7,
+              "rate": 0.5714285714285714,
+              "wilson95": [
+                0.2504542304090258,
+                0.8417830777373732
+              ]
+            },
+            "informative": {
+              "hits": 1,
+              "total": 2,
+              "rate": 0.5,
+              "wilson95": [
+                0.09452865480086611,
+                0.905471345199134
+              ]
+            },
+            "median_width": 0.10556192523879826
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 7,
+              "total": 7,
+              "rate": 1.0,
+              "wilson95": [
+                0.6456611570247934,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 2,
+              "rate": 1.0,
+              "wilson95": [
+                0.3423719528896193,
+                1.0
+              ]
+            },
+            "median_width": 0.15678697998947055
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 7,
+              "total": 7,
+              "rate": 1.0,
+              "wilson95": [
+                0.6456611570247934,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 2,
+              "rate": 1.0,
+              "wilson95": [
+                0.3423719528896193,
+                1.0
+              ]
+            },
+            "median_width": 0.17877160033077177
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 7,
+              "total": 7,
+              "rate": 1.0,
+              "wilson95": [
+                0.6456611570247934,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 2,
+              "rate": 1.0,
+              "wilson95": [
+                0.3423719528896193,
+                1.0
+              ]
+            },
+            "median_width": 0.2090857289155662
+          }
+        },
+        "availability": {
+          "hits": 2,
+          "total": 200,
+          "rate": 0.01,
+          "wilson95": [
+            0.0027466006037749346,
+            0.03572248519617954
+          ]
+        },
+        "median_bias": -0.019913416348910862,
+        "contraction_95": 0.3727312269095727
+      },
+      "axis": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 7,
+              "rate": 0.2857142857142857,
+              "wilson95": [
+                0.08221716570901552,
+                0.6410709098517873
+              ]
+            },
+            "informative": {
+              "hits": 1,
+              "total": 6,
+              "rate": 0.16666666666666666,
+              "wilson95": [
+                0.030052585871730285,
+                0.563509436563646
+              ]
+            },
+            "median_width": 0.3543907667393764
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 3,
+              "total": 7,
+              "rate": 0.42857142857142855,
+              "wilson95": [
+                0.15821692226262685,
+                0.7495457695909742
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 6,
+              "rate": 0.3333333333333333,
+              "wilson95": [
+                0.09676933255921684,
+                0.7000116786584712
+              ]
+            },
+            "median_width": 0.5068022651894832
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 5,
+              "total": 6,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.4364905634363539,
+                0.9699474141282696
+              ]
+            },
+            "median_width": 0.7926578427724795
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 5,
+              "total": 6,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.4364905634363539,
+                0.9699474141282696
+              ]
+            },
+            "median_width": 0.8690282789531585
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 6,
+              "total": 7,
+              "rate": 0.8571428571428571,
+              "wilson95": [
+                0.4868654966809702,
+                0.9743210440510253
+              ]
+            },
+            "informative": {
+              "hits": 5,
+              "total": 6,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.4364905634363539,
+                0.9699474141282696
+              ]
+            },
+            "median_width": 0.9367942598420687
+          }
+        },
+        "availability": {
+          "hits": 6,
+          "total": 200,
+          "rate": 0.03,
+          "wilson95": [
+            0.013820125830748327,
+            0.06389511973247333
+          ]
+        },
+        "median_bias": 0.07509631359115776,
+        "contraction_95": 0.5426166952878113
+      }
+    },
+    "fixed": {
+      "period": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.00017163903465289287
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0002538971527652478
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.00041446263697775265
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0004908798092208011
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0006523423632505132
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 400,
+          "rate": 0.01,
+          "wilson95": [
+            0.003895420793278812,
+            0.025426966994408242
+          ]
+        },
+        "median_bias": 7.617574038731867e-05
+      },
+      "epoch": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.0003270192537456751
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.00047652190551161766
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0007824276108294725
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0009348213206976652
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0012137487065047026
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 400,
+          "rate": 0.01,
+          "wilson95": [
+            0.003895420793278812,
+            0.025426966994408242
+          ]
+        },
+        "median_bias": -0.00011359271593391895
+      },
+      "radius": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.0008371834019030647
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0012302805802602915
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0019849439577386274
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.002358948690527024
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.003086301254343754
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 400,
+          "rate": 0.01,
+          "wilson95": [
+            0.003895420793278812,
+            0.025426966994408242
+          ]
+        },
+        "median_bias": -0.00015360775604442156
+      },
+      "impact": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.01988438338901327
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.029803515071587017
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.05099248444317178
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.06203810432292567
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.08450264417770065
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 400,
+          "rate": 0.01,
+          "wilson95": [
+            0.003895420793278812,
+            0.025426966994408242
+          ]
+        },
+        "median_bias": 0.006008288046858434
+      },
+      "axis": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.3323063908070085
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.494834412823157
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.7674583707491913
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.9030953216686299
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 1.1498400733144796
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 400,
+          "rate": 0.01,
+          "wilson95": [
+            0.003895420793278812,
+            0.025426966994408242
+          ]
+        },
+        "median_bias": -0.07026306719384623
+      }
+    },
+    "grazing": {
+      "period": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          }
+        },
+        "availability": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775401687666165
+          ]
+        },
+        "median_bias": null
+      },
+      "epoch": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          }
+        },
+        "availability": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775401687666165
+          ]
+        },
+        "median_bias": null
+      },
+      "radius": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          }
+        },
+        "availability": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775401687666165
+          ]
+        },
+        "median_bias": null
+      },
+      "impact": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          }
+        },
+        "availability": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775401687666165
+          ]
+        },
+        "median_bias": null
+      },
+      "axis": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "informative": {
+              "hits": 0,
+              "total": 0,
+              "rate": null,
+              "wilson95": null
+            },
+            "median_width": null
+          }
+        },
+        "availability": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775401687666165
+          ]
+        },
+        "median_bias": null
+      }
+    },
+    "non_grazing": {
+      "period": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.00017163903465289287
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0002538971527652478
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.00041446263697775265
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0004908798092208011
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0006523423632505132
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 14,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.11721187910109102,
+            0.546495411724844
+          ]
+        },
+        "median_bias": 7.617574038731867e-05
+      },
+      "epoch": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.0003270192537456751
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.00047652190551161766
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0007824276108294725
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0009348213206976652
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.0012137487065047026
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 14,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.11721187910109102,
+            0.546495411724844
+          ]
+        },
+        "median_bias": -0.00011359271593391895
+      },
+      "radius": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.0008371834019030647
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0012302805802602915
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.0019849439577386274
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.002358948690527024
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.003086301254343754
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 14,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.11721187910109102,
+            0.546495411724844
+          ]
+        },
+        "median_bias": -0.00015360775604442156
+      },
+      "impact": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.01988438338901327
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.029803515071587017
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.05099248444317178
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.06203810432292567
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "informative": {
+              "hits": 4,
+              "total": 4,
+              "rate": 1.0,
+              "wilson95": [
+                0.5100999795960008,
+                1.0
+              ]
+            },
+            "median_width": 0.08450264417770065
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 14,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.11721187910109102,
+            0.546495411724844
+          ]
+        },
+        "median_bias": 0.006008288046858434
+      },
+      "axis": {
+        "coverage": {
+          "0.5": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.3323063908070085
+          },
+          "0.68": {
+            "conditional": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "informative": {
+              "hits": 2,
+              "total": 4,
+              "rate": 0.5,
+              "wilson95": [
+                0.15003570882017145,
+                0.8499642911798285
+              ]
+            },
+            "median_width": 0.494834412823157
+          },
+          "0.9": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.7674583707491913
+          },
+          "0.95": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 0.9030953216686299
+          },
+          "0.99": {
+            "conditional": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "informative": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75,
+              "wilson95": [
+                0.30063605244263664,
+                0.9544139373553638
+              ]
+            },
+            "median_width": 1.1498400733144796
+          }
+        },
+        "availability": {
+          "hits": 4,
+          "total": 14,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.11721187910109102,
+            0.546495411724844
+          ]
+        },
+        "median_bias": -0.07026306719384623
+      }
+    }
+  },
+  "ranks": {
+    "screen_diagnostic": {
+      "period": [
+        96,
+        72,
+        82
+      ],
+      "epoch": [
+        90,
+        69,
+        91
+      ],
+      "radius": [
+        99,
+        88,
+        63
+      ],
+      "impact": [
+        112,
+        85,
+        53
+      ],
+      "axis": [
+        72,
+        76,
+        102
+      ]
+    },
+    "validated": {
+      "period": [
+        4,
+        1,
+        0,
+        2
+      ],
+      "epoch": [
+        2,
+        1,
+        0,
+        4
+      ],
+      "radius": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "impact": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "axis": [
+        1,
+        3,
+        0,
+        3
+      ]
+    }
+  },
+  "gates": {
+    "resolved": {
+      "measured": {
+        "hits": 1,
+        "total": 7,
+        "rate": 0.14285714285714285,
+        "wilson95": [
+          0.02567895594897479,
+          0.5131345033190299
+        ]
+      },
+      "target": [
+        0.95,
+        1.0
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing": {
+      "measured": {
+        "hits": 4,
+        "total": 14,
+        "rate": 0.2857142857142857,
+        "wilson95": [
+          0.11721187910109102,
+          0.546495411724844
+        ]
+      },
+      "target": [
+        0.9,
+        1.0
+      ],
+      "status": "inconclusive"
+    },
+    "grazing": {
+      "measured": {
+        "hits": 0,
+        "total": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ]
+      },
+      "target": [
+        0.8,
+        1.0
+      ],
+      "status": "inconclusive"
+    },
+    "conditional_grazing_risk": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.95,
+        1.0
+      ],
+      "status": "inconclusive"
+    },
+    "end_to_end_grazing_risk": {
+      "measured": {
+        "hits": 0,
+        "total": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ]
+      },
+      "target": [
+        0.8,
+        1.0
+      ],
+      "status": "inconclusive"
+    },
+    "false_unresolved": {
+      "measured": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.8571428571428571,
+        "wilson95": [
+          0.4868654966809702,
+          0.9743210440510253
+        ]
+      },
+      "target": [
+        0,
+        0.1
+      ],
+      "status": "inconclusive"
+    },
+    "resolved_relative_radius_error": {
+      "target": 0.03,
+      "measured": 0.0022266707705211886,
+      "n": 1,
+      "status": "inconclusive"
+    },
+    "non_grazing_relative_radius_error": {
+      "target": 0.05,
+      "measured": 0.00439049021606519,
+      "n": 4,
+      "status": "inconclusive"
+    },
+    "non_grazing_impact_error": {
+      "target": 0.1,
+      "measured": 0.0070145076966295905,
+      "n": 4,
+      "status": "inconclusive"
+    },
+    "sbc_radius_0.68": {
+      "measured": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.8571428571428571,
+        "wilson95": [
+          0.4868654966809702,
+          0.9743210440510253
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_radius_0.9": {
+      "measured": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.8571428571428571,
+        "wilson95": [
+          0.4868654966809702,
+          0.9743210440510253
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_radius_0.95": {
+      "measured": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.8571428571428571,
+        "wilson95": [
+          0.4868654966809702,
+          0.9743210440510253
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_impact_0.68": {
+      "measured": {
+        "hits": 1,
+        "total": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.09452865480086611,
+          0.905471345199134
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_impact_0.9": {
+      "measured": {
+        "hits": 2,
+        "total": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.3423719528896193,
+          1.0
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_impact_0.95": {
+      "measured": {
+        "hits": 2,
+        "total": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.3423719528896193,
+          1.0
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_axis_0.68": {
+      "measured": {
+        "hits": 2,
+        "total": 6,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.09676933255921684,
+          0.7000116786584712
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_axis_0.9": {
+      "measured": {
+        "hits": 5,
+        "total": 6,
+        "rate": 0.8333333333333334,
+        "wilson95": [
+          0.4364905634363539,
+          0.9699474141282696
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "sbc_axis_0.95": {
+      "measured": {
+        "hits": 5,
+        "total": 6,
+        "rate": 0.8333333333333334,
+        "wilson95": [
+          0.4364905634363539,
+          0.9699474141282696
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_radius_0.68": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_radius_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_radius_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_impact_0.68": {
+      "measured": {
+        "hits": 2,
+        "total": 4,
+        "rate": 0.5,
+        "wilson95": [
+          0.15003570882017145,
+          0.8499642911798285
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_impact_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_impact_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_axis_0.68": {
+      "measured": {
+        "hits": 2,
+        "total": 4,
+        "rate": 0.5,
+        "wilson95": [
+          0.15003570882017145,
+          0.8499642911798285
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_axis_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "fixed_axis_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_radius_0.68": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_radius_0.9": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_radius_0.95": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_impact_0.68": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_impact_0.9": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_impact_0.95": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_axis_0.68": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_axis_0.9": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "grazing_axis_0.95": {
+      "measured": {
+        "hits": 0,
+        "total": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_radius_0.68": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_radius_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_radius_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_impact_0.68": {
+      "measured": {
+        "hits": 2,
+        "total": 4,
+        "rate": 0.5,
+        "wilson95": [
+          0.15003570882017145,
+          0.8499642911798285
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_impact_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_impact_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_axis_0.68": {
+      "measured": {
+        "hits": 2,
+        "total": 4,
+        "rate": 0.5,
+        "wilson95": [
+          0.15003570882017145,
+          0.8499642911798285
+        ]
+      },
+      "target": [
+        0.6,
+        0.76
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_axis_0.9": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.85,
+        0.95
+      ],
+      "status": "inconclusive"
+    },
+    "non_grazing_axis_0.95": {
+      "measured": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.30063605244263664,
+          0.9544139373553638
+        ]
+      },
+      "target": [
+        0.91,
+        0.99
+      ],
+      "status": "inconclusive"
+    }
+  }
+}

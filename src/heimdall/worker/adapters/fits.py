@@ -1,4 +1,4 @@
-"""Read SPOC two-minute and Kepler DR25 long-cadence light curves."""
+"""Read SPOC two-minute and Kepler DR25 short- and long-cadence light curves."""
 
 from hashlib import sha256
 from io import BytesIO
@@ -50,7 +50,7 @@ def decode(data: bytes, source: str, flux: FluxColumn) -> RawObservation:
                     "QUARTER",
                     "SAP_QUALITY",
                     2454833,
-                    1765.46,
+                    58.849 if primary.get("OBSMODE") == "short cadence" else 1765.46,
                 )
                 supported = release == 25
             cadence = float(header["TIMEDEL"]) * 86400

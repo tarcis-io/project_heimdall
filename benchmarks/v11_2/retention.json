@@ -1,0 +1,2012 @@
+{
+  "checks": {
+    "handoff": true,
+    "catalog": true,
+    "supported": true,
+    "original": true
+  },
+  "catalog": [
+    {
+      "name": "HAT-P-7",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "Kepler-10",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "Kepler-17",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "pi Men",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "Kepler-6",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "WASP-121",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "Kepler-5",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "WASP-4",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "Kepler-7",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "WASP-5",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    }
+  ],
+  "injections": [
+    {
+      "name": "2200000",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200000",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200001",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200001",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200002",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200002",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200003",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200003",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200004",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200004",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200005",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200005",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200006",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200006",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200007",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200007",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200008",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200008",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200009",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200009",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200010",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200010",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200011",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200011",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200012",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200012",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200013",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200013",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200014",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200014",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200015",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200015",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200016",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200016",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200017",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200017",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200018",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200018",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200019",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200019",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200020",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200020",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200021",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200021",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200022",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200022",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200023",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200023",
+      "mission": "TESS",
+      "before": true,
+      "supported": false,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200024",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200024",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200025",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200025",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200026",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200026",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200027",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200027",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200028",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200028",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200029",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200029",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200030",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200030",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200031",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200031",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200032",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200032",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200033",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200033",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200034",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200034",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200035",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200035",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200036",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200036",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200037",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200037",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200038",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200038",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200039",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200039",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200040",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200040",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200041",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200041",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200042",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200042",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200043",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200043",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200044",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200044",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200045",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200045",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200046",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200046",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200047",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200047",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200048",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200048",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200049",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200049",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200050",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200050",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200051",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200051",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200052",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200052",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200053",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200053",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200054",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200054",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200055",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200055",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200056",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200056",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200057",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200057",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200058",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200058",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200059",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200059",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200060",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200060",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200061",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200061",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200062",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200062",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200063",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200063",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200064",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200064",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200065",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200065",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200066",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200066",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200067",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200067",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200068",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200068",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200069",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200069",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200070",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200070",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200071",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200071",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200072",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200072",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200073",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200073",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200074",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200074",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200075",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200075",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200076",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200076",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200077",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200077",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200078",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200078",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200079",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200079",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200080",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200080",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200081",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200081",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200082",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200082",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200083",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200083",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200084",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200084",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200085",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200085",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200086",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200086",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200087",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200087",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200088",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200088",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200089",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200089",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200090",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200090",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200091",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200091",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200092",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200092",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200093",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200093",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200094",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200094",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200095",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200095",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200096",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200096",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200097",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200097",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200098",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200098",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200099",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200099",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200100",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200100",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200101",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200101",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200102",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200102",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200103",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200103",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200104",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200104",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200105",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200105",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200106",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200106",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200107",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200107",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200108",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200108",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200109",
+      "mission": "Kepler",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "1200109",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200110",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200110",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200111",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200111",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200112",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200112",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200113",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200113",
+      "mission": "TESS",
+      "before": true,
+      "supported": false,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200114",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200114",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200115",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200115",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200116",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200116",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200117",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200117",
+      "mission": "TESS",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "2200118",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200118",
+      "mission": "TESS",
+      "before": false,
+      "supported": false,
+      "preferred": false,
+      "unchanged": true
+    },
+    {
+      "name": "2200119",
+      "mission": "Kepler",
+      "before": true,
+      "supported": true,
+      "preferred": true,
+      "unchanged": true
+    },
+    {
+      "name": "1200119",
+      "mission": "TESS",
+      "before": true,
+      "supported": false,
+      "preferred": true,
+      "unchanged": true
+    }
+  ]
+}

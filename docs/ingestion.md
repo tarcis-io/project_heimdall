@@ -2,7 +2,9 @@
 
 The worker reads one official [TESS SPOC](https://outerspace.stsci.edu/spaces/TESS/pages/16712852/2.1%2BLevels%2Bof%2Bdata%2Bprocessing)
 two-minute sector or [Kepler DR25](https://archive.stsci.edu/kepler/release_notes/release_notes25/KSCI-19065-001DRN25.pdf)
-long-cadence quarter per product. Downloading is optional. The engine works
+long-cadence quarter or short-cadence month per product. Kepler discovery
+still selects long cadence. Use `read_fits` on a local short-cadence file.
+Downloading is optional. The engine works
 offline and keeps each product separate.
 
 ## Acquire observations

@@ -183,3 +183,152 @@ phase91-report:
 
 phase91: phase91-null phase91-signals phase91-bootstrap phase91-archive
 	$(MAKE) phase91-report
+
+# Phase 10 uses only local, checksum-verified products and seeded simulations.
+PHASE10_DIR ?= benchmarks/cache/phase10
+PHASE10_WORKERS ?= 1
+.PHONY: phase10-archive phase10-injections phase10
+phase10-archive:
+	mkdir -p "$(PHASE10_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.physical --workers $(PHASE10_WORKERS) > "$(PHASE10_DIR)/archive.json"
+
+phase10-injections:
+	mkdir -p "$(PHASE10_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.physical_injections --workers $(PHASE10_WORKERS) > "$(PHASE10_DIR)/injections.json"
+
+phase10: phase10-archive phase10-injections
+	$(MAKE) phase10-report
+
+.PHONY: phase10-report
+phase10-report:
+	uv run --locked python -m benchmarks.physical_report "$(PHASE10_DIR)"
+
+# Phase 10.1 reliability and calibration. All observations are pinned locally.
+PHASE101_DIR ?= benchmarks/cache/phase101
+PHASE101_WORKERS ?= 4
+.PHONY: phase101 phase101-population phase101-replay phase101-archive phase101-report
+phase101-population:
+	mkdir -p "$(PHASE101_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.geometry_population --workers $(PHASE101_WORKERS) > "$(PHASE101_DIR)/population.jsonl"
+
+phase101-replay:
+	mkdir -p "$(PHASE101_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.geometry_replay --workers $(PHASE101_WORKERS) > "$(PHASE101_DIR)/replay.jsonl"
+
+phase101-archive:
+	mkdir -p "$(PHASE101_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.geometry_archive --workers $(PHASE101_WORKERS) > "$(PHASE101_DIR)/archive.json"
+
+phase101-report:
+	uv run --locked python -m benchmarks.geometry_report "$(PHASE101_DIR)"
+
+phase101: phase101-population phase101-replay phase101-archive
+	$(MAKE) phase101-report
+
+# Phase 11. Keep bounded screens separate from longer validation runs.
+PHASE11_DIR ?= benchmarks/cache/phase11
+PHASE11_WORKERS ?= 4
+.PHONY: phase11 phase11-trials phase11-sbc phase11-archive phase11-report
+phase11-trials:
+	mkdir -p "$(PHASE11_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.posterior --workers $(PHASE11_WORKERS) > "$(PHASE11_DIR)/trials.jsonl"
+
+phase11-sbc:
+	mkdir -p "$(PHASE11_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.posterior_validation --workers $(PHASE11_WORKERS) > "$(PHASE11_DIR)/sbc.jsonl"
+
+phase11-archive:
+	mkdir -p "$(PHASE11_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.posterior_validation --archive --workers $(PHASE11_WORKERS) > "$(PHASE11_DIR)/archive.jsonl"
+
+phase11-report:
+	uv run --locked python -m benchmarks.posterior_report "$(PHASE11_DIR)"
+
+phase11: phase11-grazing phase11-controls phase11-trials phase11-sbc phase11-archive
+	$(MAKE) phase11-report
+
+.PHONY: phase11-controls
+phase11-controls:
+	mkdir -p "$(PHASE11_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.posterior_controls --workers $(PHASE11_WORKERS) > "$(PHASE11_DIR)/controls.jsonl"
+
+.PHONY: phase11-grazing
+phase11-grazing:
+	mkdir -p "$(PHASE11_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.posterior_controls --grazing --workers $(PHASE11_WORKERS) > "$(PHASE11_DIR)/grazing.jsonl"
+
+# Phase 11.1. Reproduce offline trials without modifying the pinned results.
+PHASE111_DIR ?= benchmarks/cache/phase111
+PHASE111_WORKERS ?= 4
+.PHONY: phase111 phase111-screen phase111-long phase111-extended phase111-retention phase111-report
+phase111-screen phase111-long phase111-extended:
+	mkdir -p "$(PHASE111_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.population_validation --workers $(PHASE111_WORKERS) $(if $(filter phase111-screen,$@),,--$(patsubst phase111-%,%,$@)) > "$(PHASE111_DIR)/$(patsubst phase111-%,%,$@).jsonl"
+
+phase111-retention:
+	OPENBLAS_NUM_THREADS=1 $(MAKE) vetting-retention VETTING_WORKERS=$(PHASE111_WORKERS) VETTING_DIR="$(PHASE111_DIR)"
+
+phase111-report:
+	uv run --locked python -m benchmarks.population_report "$(PHASE111_DIR)"
+
+phase111: phase111-screen phase111-long phase111-extended phase111-retention
+	$(MAKE) phase111-report
+
+# Phase 11.2. Keep generated output separate from the frozen baseline.
+PHASE112_DIR ?= benchmarks/cache/phase112
+PHASE112_WORKERS ?= 4
+PHASE112_STAGES := screen boundary long balanced resolved archive injections matched followup
+PHASE112_RUNS := $(addprefix phase112-,$(PHASE112_STAGES))
+.PHONY: phase112 $(PHASE112_RUNS) phase112-reference phase112-retention phase112-report phase112-full phase112-validation
+
+$(PHASE112_RUNS) phase112-full: phase112-%:
+	mkdir -p "$(PHASE112_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.umbrella_validation --stage $* --workers $(PHASE112_WORKERS) > "$(PHASE112_DIR)/$*.jsonl"
+
+phase112-reference:
+	mkdir -p "$(PHASE112_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked --group reference python -m benchmarks.umbrella_reference --workers $(PHASE112_WORKERS) > "$(PHASE112_DIR)/reference.jsonl"
+
+phase112-retention:
+	OPENBLAS_NUM_THREADS=1 $(MAKE) vetting-retention VETTING_WORKERS=$(PHASE112_WORKERS) VETTING_DIR="$(PHASE112_DIR)"
+
+phase112-report:
+	uv run --locked python -m benchmarks.umbrella_report "$(PHASE112_DIR)"
+
+phase112: $(PHASE112_RUNS) phase112-retention phase112-reference
+	$(MAKE) phase112-report
+
+# Run after phase112 to expand the long budget to every synthetic case.
+phase112-validation: phase112-full
+	uv run --locked python -m benchmarks.umbrella_report "$(PHASE112_DIR)" --full
+
+# Phase 11.3. Optional reference backend and replayable strategy comparison.
+PHASE113_DIR ?= benchmarks/cache/phase113
+PHASE113_WORKERS ?= 4
+PHASE113_RUNS := phase113-matched phase113-deep phase113-real phase113-validation
+.PHONY: phase113 phase113-fallback $(PHASE113_RUNS) phase113-analytical phase113-nested phase113-retention phase113-report
+
+$(PHASE113_RUNS): phase113-%:
+	mkdir -p "$(PHASE113_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.strategy_trials --stage $* --workers $(PHASE113_WORKERS) > "$(PHASE113_DIR)/$*.jsonl"
+
+phase113-analytical:
+	mkdir -p "$(PHASE113_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.strategy_analytical > "$(PHASE113_DIR)/analytical.jsonl"
+
+phase113-nested:
+	mkdir -p "$(PHASE113_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked --group reference python -m benchmarks.strategy_nested --workers $(PHASE113_WORKERS) > "$(PHASE113_DIR)/nested.jsonl"
+
+phase113-fallback:
+	mkdir -p "$(PHASE113_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked --group reference python -m benchmarks.strategy_fallback > "$(PHASE113_DIR)/fallback.jsonl"
+
+phase113-retention:
+	OPENBLAS_NUM_THREADS=1 $(MAKE) vetting-retention VETTING_WORKERS=$(PHASE113_WORKERS) VETTING_DIR="$(PHASE113_DIR)"
+
+phase113-report:
+	uv run --locked python -m benchmarks.strategy_report "$(PHASE113_DIR)"
+
+phase113: phase113-analytical $(PHASE113_RUNS) phase113-retention phase113-nested phase113-fallback
+	$(MAKE) phase113-report

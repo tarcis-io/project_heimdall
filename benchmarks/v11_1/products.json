@@ -1,0 +1,20 @@
+[
+  {
+    "target": "Kepler-76",
+    "filename": "kplr004570949-2009259160929_llc.fits",
+    "sha256": "c30cd0a59ddaa7005b8a56ddb44625407e1cc667e414eb16d879715e996e876f",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0045/004570949/kplr004570949-2009259160929_llc.fits",
+    "source": "https://iopscience.iop.org/article/10.3847/1538-3881/ab1b30",
+    "passband": "Kepler Q2",
+    "assumptions": "Near contact stress case. Literature parameters excluded from inference."
+  },
+  {
+    "target": "TOI-564",
+    "filename": "tess2019032160000-s0008-0000000001003831-0136-s_lc.fits",
+    "sha256": "31e61ad37cdc22f6cda24ac0a31ad1023df1d3f06b9b3405f27b3987d6563081",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0008/0000/0000/0100/3831/tess2019032160000-s0008-0000000001003831-0136-s_lc.fits",
+    "source": "https://arxiv.org/abs/1912.10186",
+    "passband": "TESS Sector 8",
+    "assumptions": "Published grazing system. Blind period search without literature priors."
+  }
+]

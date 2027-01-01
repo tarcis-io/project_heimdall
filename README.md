@@ -178,3 +178,57 @@ and original candidate order remain available. See the [acceptance report](bench
 and the [experimental profiles](benchmarks/v9_1/profiles.json).
 Use `make phase91 PHASE91_WORKERS=4` for the full offline experiments and
 archive replay. Additional archive products may require network access.
+
+## Physical transit modeling
+
+[Phase 10](docs/modeling.md) fits circular, exposure-integrated transits
+to the original normalized samples after vetting. Supply limb darkening and
+dilution explicitly. The fit preserves every candidate and its earlier evidence.
+Uncertainties are experimental, especially for grazing or sparsely sampled
+events. Run `make phase10 PHASE10_WORKERS=4` to reproduce the offline
+[acceptance report](benchmarks/v10/report.json).
+
+### Parameter reliability and uncertainty
+
+[Phase 10.1](docs/modeling-quality.md) adds optional per-parameter
+assessments, adaptive profile scans, sensitivity refits and noise-aware
+interval comparisons. Use `assess_candidates` on the original normalized
+snapshot and the vetting result. Run `make phase101 PHASE101_WORKERS=4`
+to reproduce the [validation report](benchmarks/v10_1/report.json).
+Grazing radii and the uncertainty intervals remain experimental.
+
+## Bayesian transit inference
+
+[Phase 11](docs/inference.md) adds optional independent-chain MCMC on the
+Phase 10.1 assessment. Call `infer_transit` for one candidate or
+`infer_candidates` for a preserved handoff. Check convergence, interval
+eligibility and predictive residuals before interpreting results.
+The intervals remain **uncalibrated**, especially for grazing transits.
+Run `make phase11 PHASE11_WORKERS=4` to reproduce the offline
+[acceptance report](benchmarks/v11/report.json).
+
+### Population inference
+
+[Phase 11.1](docs/population-inference.md) adds optional differential
+evolution, tempering, joint local baselines and explicit prior refits.
+Use `robust_infer_transit` or `robust_infer_candidates`. Read
+`mixing.grazing_mass` only when available. Calibration remains experimental.
+Run `make phase111 PHASE111_WORKERS=4` for the offline
+[validation report](benchmarks/v11_1/report.json).
+
+### Geometry-aware inference
+
+[Phase 11.2](docs/umbrella-inference.md) adds `infer_umbrella` for a single
+Phase 10.1 assessment. It samples overlapping contact geometries, checks
+independent reconstructions and supports resumable local checkpoints.
+Posterior intervals remain experimental. See the [validation report](benchmarks/v11_2/report.json)
+and run `make phase112 PHASE112_WORKERS=4` to reproduce the benchmark.
+The independent nested sampler uses the optional uv `reference` group.
+
+### Inference strategies and diagnostics
+
+[Phase 11.3](docs/inference-strategies.md) adds `infer_strategy` for
+candidate-local backend selection, per-window diagnostics and parameter-level
+reliability. It retains the original assessment on every outcome. Calibrated
+uncertainty release remains disabled. Run `make phase113 PHASE113_WORKERS=4`
+to reproduce the [readiness report](benchmarks/v11_3/report.json).

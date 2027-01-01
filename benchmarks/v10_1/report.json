@@ -1,0 +1,3714 @@
+{
+  "checks": {
+    "seeds": true,
+    "paired": true,
+    "archive": true,
+    "previous_handoff": true,
+    "invalid_reliable_intervals": true
+  },
+  "targets": {
+    "convergence": false,
+    "resolved_radius": true,
+    "impact": true,
+    "axis": true,
+    "ordinary_radius": true,
+    "grazing_recognition": false,
+    "false_unresolved": false,
+    "coverage_0.68": true,
+    "coverage_0.9": false,
+    "coverage_0.95": false
+  },
+  "geometry_recognition": {
+    "hits": 452,
+    "total": 512,
+    "rate": 0.8828125,
+    "wilson95": [
+      0.8520585622567599,
+      0.9078646389740056
+    ]
+  },
+  "false_unresolved": {
+    "hits": 24,
+    "total": 140,
+    "rate": 0.17142857142857143,
+    "wilson95": [
+      0.11799035294231064,
+      0.24241720648416965
+    ]
+  },
+  "invalid_reliable_intervals": 0,
+  "summary": {
+    "development": {
+      "total": 960,
+      "converged": 861,
+      "status": {
+        "insufficient_support": 21,
+        "converged": 861,
+        "iteration_limit": 78
+      },
+      "geometry": {
+        "possibly_grazing": 384,
+        "fitted_grazing": 199,
+        "fully_resolved": 213,
+        "unresolved": 60,
+        "partially_resolved": 5
+      },
+      "radius_error": 0.05825121955548799,
+      "impact_error": 0.0745863994012484,
+      "axis_error": 0.06061619876022403,
+      "radius_states": {
+        "insufficient_data": 99,
+        "unidentifiable": 288,
+        "boundary_limited": 15,
+        "weakly_constrained": 391,
+        "degenerate": 57,
+        "multimodal": 24,
+        "well_constrained": 86
+      },
+      "restarts": 0
+    },
+    "validation": {
+      "total": 1280,
+      "converged": 1181,
+      "status": {
+        "converged": 1181,
+        "insufficient_support": 28,
+        "iteration_limit": 71
+      },
+      "geometry": {
+        "possibly_grazing": 524,
+        "unresolved": 79,
+        "fully_resolved": 268,
+        "fitted_grazing": 297,
+        "partially_resolved": 13
+      },
+      "radius_error": 0.06131383268637332,
+      "impact_error": 0.08242052203582484,
+      "axis_error": 0.07712620511824672,
+      "radius_states": {
+        "unidentifiable": 407,
+        "degenerate": 81,
+        "weakly_constrained": 542,
+        "insufficient_data": 99,
+        "multimodal": 49,
+        "boundary_limited": 17,
+        "well_constrained": 85
+      },
+      "restarts": 0
+    },
+    "grazing": {
+      "total": 512,
+      "converged": 455,
+      "status": {
+        "iteration_limit": 45,
+        "converged": 455,
+        "insufficient_support": 12
+      },
+      "geometry": {
+        "fitted_grazing": 255,
+        "possibly_grazing": 194,
+        "unresolved": 3,
+        "fully_resolved": 3
+      },
+      "radius_error": 0.34792629379862494,
+      "impact_error": 0.08960338438785875,
+      "axis_error": 0.22322072207134722,
+      "radius_states": {
+        "insufficient_data": 57,
+        "unidentifiable": 211,
+        "multimodal": 30,
+        "weakly_constrained": 194,
+        "boundary_limited": 13,
+        "degenerate": 6,
+        "well_constrained": 1
+      },
+      "restarts": 0
+    },
+    "non_grazing": {
+      "total": 768,
+      "converged": 726,
+      "status": {
+        "converged": 726,
+        "insufficient_support": 16,
+        "iteration_limit": 26
+      },
+      "geometry": {
+        "possibly_grazing": 330,
+        "unresolved": 76,
+        "fully_resolved": 265,
+        "fitted_grazing": 42,
+        "partially_resolved": 13
+      },
+      "radius_error": 0.016776506367728594,
+      "impact_error": 0.07863987365962646,
+      "axis_error": 0.051632930627388385,
+      "radius_states": {
+        "unidentifiable": 196,
+        "degenerate": 75,
+        "weakly_constrained": 348,
+        "insufficient_data": 42,
+        "multimodal": 19,
+        "well_constrained": 84,
+        "boundary_limited": 4
+      },
+      "restarts": 0
+    },
+    "resolved_controls": {
+      "total": 140,
+      "converged": 140,
+      "status": {
+        "converged": 140
+      },
+      "geometry": {
+        "unresolved": 17,
+        "fully_resolved": 116,
+        "possibly_grazing": 7
+      },
+      "radius_error": 0.001165501071488731,
+      "impact_error": 0.008916088298429603,
+      "axis_error": 0.002556951434681772,
+      "radius_states": {
+        "degenerate": 17,
+        "well_constrained": 55,
+        "weakly_constrained": 68
+      },
+      "restarts": 0
+    },
+    "replay": {
+      "total": 96,
+      "converged": 96,
+      "status": {
+        "converged": 96
+      },
+      "geometry": {
+        "possibly_grazing": 45,
+        "unresolved": 5,
+        "partially_resolved": 7,
+        "fully_resolved": 16,
+        "fitted_grazing": 23
+      },
+      "radius_error": 0.06624029901731902,
+      "impact_error": 0.22379399501879077,
+      "axis_error": 0.09341258939876665,
+      "radius_states": {
+        "weakly_constrained": 57,
+        "degenerate": 5,
+        "well_constrained": 4,
+        "multimodal": 5,
+        "unidentifiable": 25
+      },
+      "restarts": 4
+    },
+    "replay_grazing": {
+      "total": 32,
+      "converged": 32,
+      "status": {
+        "converged": 32
+      },
+      "geometry": {
+        "fitted_grazing": 22,
+        "possibly_grazing": 10
+      },
+      "radius_error": 0.5402681302954846,
+      "impact_error": 0.2643856754925292,
+      "axis_error": 0.12512859757279873,
+      "radius_states": {
+        "multimodal": 5,
+        "unidentifiable": 17,
+        "weakly_constrained": 10
+      },
+      "restarts": 1
+    },
+    "replay_non_grazing": {
+      "total": 64,
+      "converged": 64,
+      "status": {
+        "converged": 64
+      },
+      "geometry": {
+        "possibly_grazing": 35,
+        "unresolved": 5,
+        "partially_resolved": 7,
+        "fully_resolved": 16,
+        "fitted_grazing": 1
+      },
+      "radius_error": 0.016573792694621076,
+      "impact_error": 0.15922424810022023,
+      "axis_error": 0.0672748092667185,
+      "radius_states": {
+        "weakly_constrained": 47,
+        "degenerate": 5,
+        "well_constrained": 4,
+        "unidentifiable": 8
+      },
+      "restarts": 3
+    },
+    "Kepler_white": {
+      "total": 310,
+      "converged": 279,
+      "status": {
+        "converged": 279,
+        "iteration_limit": 25,
+        "insufficient_support": 6
+      },
+      "geometry": {
+        "unresolved": 28,
+        "possibly_grazing": 116,
+        "fully_resolved": 59,
+        "fitted_grazing": 74,
+        "partially_resolved": 2
+      },
+      "radius_error": 0.042958635149197705,
+      "impact_error": 0.05778875206659062,
+      "axis_error": 0.05804659913532777,
+      "radius_states": {
+        "degenerate": 26,
+        "unidentifiable": 90,
+        "weakly_constrained": 111,
+        "insufficient_data": 31,
+        "boundary_limited": 5,
+        "multimodal": 11,
+        "well_constrained": 36
+      },
+      "restarts": 0
+    },
+    "Kepler_correlated": {
+      "total": 330,
+      "converged": 305,
+      "status": {
+        "converged": 305,
+        "insufficient_support": 8,
+        "iteration_limit": 17
+      },
+      "geometry": {
+        "possibly_grazing": 127,
+        "unresolved": 24,
+        "fully_resolved": 64,
+        "fitted_grazing": 80,
+        "partially_resolved": 10
+      },
+      "radius_error": 0.05048886968550947,
+      "impact_error": 0.07570034909048773,
+      "axis_error": 0.08101629945267017,
+      "radius_states": {
+        "weakly_constrained": 162,
+        "degenerate": 28,
+        "unidentifiable": 97,
+        "insufficient_data": 25,
+        "boundary_limited": 5,
+        "multimodal": 13
+      },
+      "restarts": 0
+    },
+    "TESS_white": {
+      "total": 316,
+      "converged": 292,
+      "status": {
+        "insufficient_support": 9,
+        "converged": 292,
+        "iteration_limit": 15
+      },
+      "geometry": {
+        "unresolved": 9,
+        "fitted_grazing": 79,
+        "possibly_grazing": 131,
+        "fully_resolved": 73
+      },
+      "radius_error": 0.08147666149245486,
+      "impact_error": 0.10004241564570712,
+      "axis_error": 0.08094852014946277,
+      "radius_states": {
+        "insufficient_data": 24,
+        "degenerate": 9,
+        "multimodal": 10,
+        "unidentifiable": 116,
+        "weakly_constrained": 104,
+        "well_constrained": 49,
+        "boundary_limited": 4
+      },
+      "restarts": 0
+    },
+    "TESS_correlated": {
+      "total": 324,
+      "converged": 305,
+      "status": {
+        "converged": 305,
+        "iteration_limit": 14,
+        "insufficient_support": 5
+      },
+      "geometry": {
+        "possibly_grazing": 150,
+        "fully_resolved": 72,
+        "fitted_grazing": 64,
+        "unresolved": 18,
+        "partially_resolved": 1
+      },
+      "radius_error": 0.08421822552918522,
+      "impact_error": 0.09049703888193143,
+      "axis_error": 0.08590470761805931,
+      "radius_states": {
+        "unidentifiable": 104,
+        "weakly_constrained": 165,
+        "multimodal": 15,
+        "degenerate": 18,
+        "insufficient_data": 19,
+        "boundary_limited": 3
+      },
+      "restarts": 0
+    }
+  },
+  "order": [
+    "period_days",
+    "epoch_bjd_tdb",
+    "radius_ratio",
+    "impact",
+    "scaled_axis"
+  ],
+  "intervals": {
+    "development": {
+      "covariance": {
+        "0.68": [
+          {
+            "hits": 312,
+            "total": 555,
+            "rate": 0.5621621621621622,
+            "wilson95": [
+              0.52059879538132,
+              0.6028708962092847
+            ],
+            "available": 0.578125
+          },
+          {
+            "hits": 366,
+            "total": 685,
+            "rate": 0.5343065693430656,
+            "wilson95": [
+              0.4968634308258177,
+              0.5713670593187961
+            ],
+            "available": 0.7135416666666666
+          },
+          {
+            "hits": 320,
+            "total": 535,
+            "rate": 0.5981308411214953,
+            "wilson95": [
+              0.5560285971904856,
+              0.638833863317389
+            ],
+            "available": 0.5572916666666666
+          },
+          {
+            "hits": 239,
+            "total": 425,
+            "rate": 0.5623529411764706,
+            "wilson95": [
+              0.5148368922309595,
+              0.6087518640837264
+            ],
+            "available": 0.4427083333333333
+          },
+          {
+            "hits": 277,
+            "total": 439,
+            "rate": 0.6309794988610479,
+            "wilson95": [
+              0.5848856290495253,
+              0.6748009044649412
+            ],
+            "available": 0.45729166666666665
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 409,
+            "total": 513,
+            "rate": 0.797270955165692,
+            "wilson95": [
+              0.7603302541808715,
+              0.8297925223138998
+            ],
+            "available": 0.534375
+          },
+          {
+            "hits": 475,
+            "total": 631,
+            "rate": 0.7527733755942948,
+            "wilson95": [
+              0.7176503879104962,
+              0.7848371617396843
+            ],
+            "available": 0.6572916666666667
+          },
+          {
+            "hits": 373,
+            "total": 490,
+            "rate": 0.7612244897959184,
+            "wilson95": [
+              0.7215353321134609,
+              0.7968495103137465
+            ],
+            "available": 0.5104166666666666
+          },
+          {
+            "hits": 290,
+            "total": 404,
+            "rate": 0.7178217821782178,
+            "wilson95": [
+              0.6720421104892905,
+              0.7594979776233493
+            ],
+            "available": 0.42083333333333334
+          },
+          {
+            "hits": 332,
+            "total": 419,
+            "rate": 0.7923627684964201,
+            "wilson95": [
+              0.7509536771358534,
+              0.8284595121056971
+            ],
+            "available": 0.43645833333333334
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 422,
+            "total": 493,
+            "rate": 0.8559837728194726,
+            "wilson95": [
+              0.8222353581144674,
+              0.8842272247288371
+            ],
+            "available": 0.5135416666666667
+          },
+          {
+            "hits": 494,
+            "total": 609,
+            "rate": 0.8111658456486043,
+            "wilson95": [
+              0.7781671478005551,
+              0.8402634548217213
+            ],
+            "available": 0.634375
+          },
+          {
+            "hits": 389,
+            "total": 482,
+            "rate": 0.8070539419087137,
+            "wilson95": [
+              0.7694525762930607,
+              0.8397994926940331
+            ],
+            "available": 0.5020833333333333
+          },
+          {
+            "hits": 307,
+            "total": 392,
+            "rate": 0.7831632653061225,
+            "wilson95": [
+              0.73972585223212,
+              0.8211045405310459
+            ],
+            "available": 0.4083333333333333
+          },
+          {
+            "hits": 347,
+            "total": 413,
+            "rate": 0.8401937046004843,
+            "wilson95": [
+              0.8017421789646677,
+              0.8723747997629833
+            ],
+            "available": 0.43020833333333336
+          }
+        ]
+      },
+      "hac": {
+        "0.68": [
+          {
+            "hits": 295,
+            "total": 579,
+            "rate": 0.5094991364421416,
+            "wilson95": [
+              0.46885083636424896,
+              0.5500222159367536
+            ],
+            "available": 0.603125
+          },
+          {
+            "hits": 334,
+            "total": 696,
+            "rate": 0.47988505747126436,
+            "wilson95": [
+              0.4429805881657334,
+              0.5170103583570226
+            ],
+            "available": 0.725
+          },
+          {
+            "hits": 323,
+            "total": 546,
+            "rate": 0.5915750915750916,
+            "wilson95": [
+              0.5498438767520802,
+              0.632026683787537
+            ],
+            "available": 0.56875
+          },
+          {
+            "hits": 240,
+            "total": 436,
+            "rate": 0.5504587155963303,
+            "wilson95": [
+              0.503526394914137,
+              0.5965096180505303
+            ],
+            "available": 0.45416666666666666
+          },
+          {
+            "hits": 262,
+            "total": 453,
+            "rate": 0.5783664459161147,
+            "wilson95": [
+              0.5324189153281823,
+              0.6229960031030638
+            ],
+            "available": 0.471875
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 382,
+            "total": 533,
+            "rate": 0.7166979362101313,
+            "wilson95": [
+              0.6769980985583051,
+              0.753296424071834
+            ],
+            "available": 0.5552083333333333
+          },
+          {
+            "hits": 425,
+            "total": 641,
+            "rate": 0.6630265210608425,
+            "wilson95": [
+              0.6255591819730179,
+              0.6985514213131225
+            ],
+            "available": 0.6677083333333333
+          },
+          {
+            "hits": 378,
+            "total": 504,
+            "rate": 0.75,
+            "wilson95": [
+              0.7104003447370377,
+              0.7858173735436231
+            ],
+            "available": 0.525
+          },
+          {
+            "hits": 301,
+            "total": 417,
+            "rate": 0.7218225419664268,
+            "wilson95": [
+              0.6769370742687877,
+              0.762658250908191
+            ],
+            "available": 0.434375
+          },
+          {
+            "hits": 346,
+            "total": 431,
+            "rate": 0.802784222737819,
+            "wilson95": [
+              0.7626146743056722,
+              0.8376038880397887
+            ],
+            "available": 0.44895833333333335
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 409,
+            "total": 521,
+            "rate": 0.7850287907869482,
+            "wilson95": [
+              0.7477347260417583,
+              0.8181502952675282
+            ],
+            "available": 0.5427083333333333
+          },
+          {
+            "hits": 477,
+            "total": 627,
+            "rate": 0.7607655502392344,
+            "wilson95": [
+              0.7258482439737317,
+              0.7925069183998339
+            ],
+            "available": 0.653125
+          },
+          {
+            "hits": 395,
+            "total": 492,
+            "rate": 0.8028455284552846,
+            "wilson95": [
+              0.7654016621541647,
+              0.8355967212005195
+            ],
+            "available": 0.5125
+          },
+          {
+            "hits": 314,
+            "total": 408,
+            "rate": 0.7696078431372549,
+            "wilson95": [
+              0.7263466656938117,
+              0.807839293179697
+            ],
+            "available": 0.425
+          },
+          {
+            "hits": 360,
+            "total": 422,
+            "rate": 0.8530805687203792,
+            "wilson95": [
+              0.8161194962129135,
+              0.8836712240924772
+            ],
+            "available": 0.4395833333333333
+          }
+        ]
+      },
+      "moving_block": {
+        "0.68": [
+          {
+            "hits": 333,
+            "total": 554,
+            "rate": 0.6010830324909747,
+            "wilson95": [
+              0.5597451301221372,
+              0.6410287096201839
+            ],
+            "available": 0.5770833333333333
+          },
+          {
+            "hits": 389,
+            "total": 682,
+            "rate": 0.5703812316715543,
+            "wilson95": [
+              0.5329365988946596,
+              0.6070374125972069
+            ],
+            "available": 0.7104166666666667
+          },
+          {
+            "hits": 332,
+            "total": 541,
+            "rate": 0.6136783733826248,
+            "wilson95": [
+              0.5719838124310931,
+              0.6537698745120478
+            ],
+            "available": 0.5635416666666667
+          },
+          {
+            "hits": 243,
+            "total": 426,
+            "rate": 0.5704225352112676,
+            "wilson95": [
+              0.5229916050273618,
+              0.6165946983923166
+            ],
+            "available": 0.44375
+          },
+          {
+            "hits": 273,
+            "total": 445,
+            "rate": 0.6134831460674157,
+            "wilson95": [
+              0.5674513561635145,
+              0.6575723493040714
+            ],
+            "available": 0.4635416666666667
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 436,
+            "total": 513,
+            "rate": 0.8499025341130604,
+            "wilson95": [
+              0.8163993718187189,
+              0.8782041585472576
+            ],
+            "available": 0.534375
+          },
+          {
+            "hits": 497,
+            "total": 629,
+            "rate": 0.7901430842607313,
+            "wilson95": [
+              0.7566063830715668,
+              0.8201572178042289
+            ],
+            "available": 0.6552083333333333
+          },
+          {
+            "hits": 391,
+            "total": 502,
+            "rate": 0.7788844621513944,
+            "wilson95": [
+              0.7405389770142387,
+              0.8129939866645096
+            ],
+            "available": 0.5229166666666667
+          },
+          {
+            "hits": 301,
+            "total": 412,
+            "rate": 0.7305825242718447,
+            "wilson95": [
+              0.6857569982309365,
+              0.7711477462679304
+            ],
+            "available": 0.42916666666666664
+          },
+          {
+            "hits": 349,
+            "total": 424,
+            "rate": 0.8231132075471698,
+            "wilson95": [
+              0.7839387828423445,
+              0.8564851497532703
+            ],
+            "available": 0.44166666666666665
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 438,
+            "total": 486,
+            "rate": 0.9012345679012346,
+            "wilson95": [
+              0.8714801246815314,
+              0.9246956186608062
+            ],
+            "available": 0.50625
+          },
+          {
+            "hits": 513,
+            "total": 603,
+            "rate": 0.8507462686567164,
+            "wilson95": [
+              0.820087237410265,
+              0.8769645138210284
+            ],
+            "available": 0.628125
+          },
+          {
+            "hits": 405,
+            "total": 491,
+            "rate": 0.824847250509165,
+            "wilson95": [
+              0.7887403124505555,
+              0.8559104202283462
+            ],
+            "available": 0.5114583333333333
+          },
+          {
+            "hits": 322,
+            "total": 402,
+            "rate": 0.8009950248756219,
+            "wilson95": [
+              0.7591974631425402,
+              0.8370942920644174
+            ],
+            "available": 0.41875
+          },
+          {
+            "hits": 360,
+            "total": 416,
+            "rate": 0.8653846153846154,
+            "wilson95": [
+              0.8292219142566223,
+              0.8948606921358839
+            ],
+            "available": 0.43333333333333335
+          }
+        ]
+      },
+      "event": {
+        "0.68": [
+          {
+            "hits": 131,
+            "total": 290,
+            "rate": 0.4517241379310345,
+            "wilson95": [
+              0.39544871961987615,
+              0.5092618455281492
+            ],
+            "available": 0.3020833333333333
+          },
+          {
+            "hits": 165,
+            "total": 352,
+            "rate": 0.46875,
+            "wilson95": [
+              0.4172363834746349,
+              0.5209383549483039
+            ],
+            "available": 0.36666666666666664
+          },
+          {
+            "hits": 165,
+            "total": 283,
+            "rate": 0.5830388692579506,
+            "wilson95": [
+              0.5248559424563447,
+              0.638997557175508
+            ],
+            "available": 0.2947916666666667
+          },
+          {
+            "hits": 113,
+            "total": 230,
+            "rate": 0.49130434782608695,
+            "wilson95": [
+              0.42737043648389167,
+              0.5555239672492338
+            ],
+            "available": 0.23958333333333334
+          },
+          {
+            "hits": 139,
+            "total": 241,
+            "rate": 0.5767634854771784,
+            "wilson95": [
+              0.5136596980167328,
+              0.6374584126311308
+            ],
+            "available": 0.25104166666666666
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 170,
+            "total": 265,
+            "rate": 0.6415094339622641,
+            "wilson95": [
+              0.5821261395146151,
+              0.6968485429749995
+            ],
+            "available": 0.2760416666666667
+          },
+          {
+            "hits": 205,
+            "total": 328,
+            "rate": 0.625,
+            "wilson95": [
+              0.5714437939133394,
+              0.675662054178039
+            ],
+            "available": 0.3416666666666667
+          },
+          {
+            "hits": 191,
+            "total": 264,
+            "rate": 0.7234848484848485,
+            "wilson95": [
+              0.666617379158089,
+              0.7739415183395364
+            ],
+            "available": 0.275
+          },
+          {
+            "hits": 150,
+            "total": 219,
+            "rate": 0.684931506849315,
+            "wilson95": [
+              0.6206666212643673,
+              0.7428202680776584
+            ],
+            "available": 0.228125
+          },
+          {
+            "hits": 169,
+            "total": 225,
+            "rate": 0.7511111111111111,
+            "wilson95": [
+              0.6907172475524618,
+              0.8030740910852683
+            ],
+            "available": 0.234375
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 177,
+            "total": 256,
+            "rate": 0.69140625,
+            "wilson95": [
+              0.6323406743588921,
+              0.7448121756851348
+            ],
+            "available": 0.26666666666666666
+          },
+          {
+            "hits": 225,
+            "total": 316,
+            "rate": 0.7120253164556962,
+            "wilson95": [
+              0.659786914114778,
+              0.7591704697902552
+            ],
+            "available": 0.32916666666666666
+          },
+          {
+            "hits": 209,
+            "total": 261,
+            "rate": 0.8007662835249042,
+            "wilson95": [
+              0.7481003836111207,
+              0.8447067886760123
+            ],
+            "available": 0.271875
+          },
+          {
+            "hits": 158,
+            "total": 216,
+            "rate": 0.7314814814814815,
+            "wilson95": [
+              0.6687115346874941,
+              0.7861614283913773
+            ],
+            "available": 0.225
+          },
+          {
+            "hits": 176,
+            "total": 222,
+            "rate": 0.7927927927927928,
+            "wilson95": [
+              0.7347171162419562,
+              0.8409075693784077
+            ],
+            "available": 0.23125
+          }
+        ]
+      },
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 362,
+            "total": 543,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.6259673848023685,
+              0.7050242588472733
+            ],
+            "available": 0.565625
+          },
+          {
+            "hits": 404,
+            "total": 667,
+            "rate": 0.6056971514242878,
+            "wilson95": [
+              0.5681050553734912,
+              0.6420786899398584
+            ],
+            "available": 0.6947916666666667
+          },
+          {
+            "hits": 342,
+            "total": 523,
+            "rate": 0.6539196940726577,
+            "wilson95": [
+              0.6121593435973329,
+              0.6934353550749055
+            ],
+            "available": 0.5447916666666667
+          },
+          {
+            "hits": 267,
+            "total": 419,
+            "rate": 0.6372315035799523,
+            "wilson95": [
+              0.5901398016998276,
+              0.6818296544747777
+            ],
+            "available": 0.43645833333333334
+          },
+          {
+            "hits": 299,
+            "total": 434,
+            "rate": 0.6889400921658986,
+            "wilson95": [
+              0.6438885644513254,
+              0.7306761183015239
+            ],
+            "available": 0.45208333333333334
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 439,
+            "total": 498,
+            "rate": 0.8815261044176707,
+            "wilson95": [
+              0.8501801451315928,
+              0.9070308951647875
+            ],
+            "available": 0.51875
+          },
+          {
+            "hits": 508,
+            "total": 607,
+            "rate": 0.8369028006589786,
+            "wilson95": [
+              0.805408515921098,
+              0.8641595030219472
+            ],
+            "available": 0.6322916666666667
+          },
+          {
+            "hits": 399,
+            "total": 483,
+            "rate": 0.8260869565217391,
+            "wilson95": [
+              0.7897458210646224,
+              0.8572818774722322
+            ],
+            "available": 0.503125
+          },
+          {
+            "hits": 310,
+            "total": 396,
+            "rate": 0.7828282828282829,
+            "wilson95": [
+              0.739604266943687,
+              0.8206175809080624
+            ],
+            "available": 0.4125
+          },
+          {
+            "hits": 359,
+            "total": 412,
+            "rate": 0.8713592233009708,
+            "wilson95": [
+              0.8355666462519173,
+              0.9002904685725734
+            ],
+            "available": 0.42916666666666664
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 441,
+            "total": 475,
+            "rate": 0.9284210526315789,
+            "wilson95": [
+              0.901639475858288,
+              0.9483284467282207
+            ],
+            "available": 0.4947916666666667
+          },
+          {
+            "hits": 520,
+            "total": 583,
+            "rate": 0.8919382504288165,
+            "wilson95": [
+              0.8641230296657151,
+              0.9146220354421436
+            ],
+            "available": 0.6072916666666667
+          },
+          {
+            "hits": 411,
+            "total": 476,
+            "rate": 0.8634453781512605,
+            "wilson95": [
+              0.8296741666983315,
+              0.8913971201596651
+            ],
+            "available": 0.49583333333333335
+          },
+          {
+            "hits": 327,
+            "total": 388,
+            "rate": 0.8427835051546392,
+            "wilson95": [
+              0.803224615025234,
+              0.87562112264019
+            ],
+            "available": 0.4041666666666667
+          },
+          {
+            "hits": 368,
+            "total": 407,
+            "rate": 0.9041769041769042,
+            "wilson95": [
+              0.8716848151925298,
+              0.9291104304690585
+            ],
+            "available": 0.4239583333333333
+          }
+        ]
+      }
+    },
+    "validation": {
+      "covariance": {
+        "0.68": [
+          {
+            "hits": 431,
+            "total": 765,
+            "rate": 0.5633986928104575,
+            "wilson95": [
+              0.5280224080946168,
+              0.5981414207096518
+            ],
+            "available": 0.59765625
+          },
+          {
+            "hits": 508,
+            "total": 926,
+            "rate": 0.5485961123110151,
+            "wilson95": [
+              0.5164086606743288,
+              0.5803820185123199
+            ],
+            "available": 0.7234375
+          },
+          {
+            "hits": 444,
+            "total": 704,
+            "rate": 0.6306818181818182,
+            "wilson95": [
+              0.594411093842354,
+              0.6655340690302436
+            ],
+            "available": 0.55
+          },
+          {
+            "hits": 313,
+            "total": 537,
+            "rate": 0.5828677839851024,
+            "wilson95": [
+              0.5407181269168029,
+              0.6238402206659274
+            ],
+            "available": 0.41953125
+          },
+          {
+            "hits": 372,
+            "total": 584,
+            "rate": 0.636986301369863,
+            "wilson95": [
+              0.5972073818294562,
+              0.6749747842506578
+            ],
+            "available": 0.45625
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 531,
+            "total": 701,
+            "rate": 0.7574893009985735,
+            "wilson95": [
+              0.7244127936829291,
+              0.7877590191045114
+            ],
+            "available": 0.54765625
+          },
+          {
+            "hits": 635,
+            "total": 857,
+            "rate": 0.7409568261376897,
+            "wilson95": [
+              0.7105948657878075,
+              0.7691681939899727
+            ],
+            "available": 0.66953125
+          },
+          {
+            "hits": 500,
+            "total": 652,
+            "rate": 0.7668711656441718,
+            "wilson95": [
+              0.732909688444106,
+              0.7977062407680696
+            ],
+            "available": 0.509375
+          },
+          {
+            "hits": 371,
+            "total": 507,
+            "rate": 0.7317554240631163,
+            "wilson95": [
+              0.6915527251874266,
+              0.76847245678679
+            ],
+            "available": 0.39609375
+          },
+          {
+            "hits": 444,
+            "total": 558,
+            "rate": 0.7956989247311828,
+            "wilson95": [
+              0.7602763475943279,
+              0.8270778105883341
+            ],
+            "available": 0.4359375
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 545,
+            "total": 676,
+            "rate": 0.8062130177514792,
+            "wilson95": [
+              0.7747198361107113,
+              0.8342455464136885
+            ],
+            "available": 0.528125
+          },
+          {
+            "hits": 673,
+            "total": 826,
+            "rate": 0.8147699757869249,
+            "wilson95": [
+              0.7868405700656106,
+              0.8397850413763801
+            ],
+            "available": 0.6453125
+          },
+          {
+            "hits": 520,
+            "total": 638,
+            "rate": 0.8150470219435737,
+            "wilson95": [
+              0.783064725045574,
+              0.8432580312232625
+            ],
+            "available": 0.4984375
+          },
+          {
+            "hits": 380,
+            "total": 490,
+            "rate": 0.7755102040816326,
+            "wilson95": [
+              0.7365041026899147,
+              0.8102299108075305
+            ],
+            "available": 0.3828125
+          },
+          {
+            "hits": 462,
+            "total": 551,
+            "rate": 0.838475499092559,
+            "wilson95": [
+              0.8054202556524162,
+              0.8668436841819439
+            ],
+            "available": 0.43046875
+          }
+        ]
+      },
+      "hac": {
+        "0.68": [
+          {
+            "hits": 415,
+            "total": 797,
+            "rate": 0.520702634880803,
+            "wilson95": [
+              0.48600285863383436,
+              0.5552037919697307
+            ],
+            "available": 0.62265625
+          },
+          {
+            "hits": 479,
+            "total": 944,
+            "rate": 0.5074152542372882,
+            "wilson95": [
+              0.4755571070339547,
+              0.5392132934211425
+            ],
+            "available": 0.7375
+          },
+          {
+            "hits": 442,
+            "total": 714,
+            "rate": 0.6190476190476191,
+            "wilson95": [
+              0.582879398829653,
+              0.6539416491564208
+            ],
+            "available": 0.5578125
+          },
+          {
+            "hits": 307,
+            "total": 551,
+            "rate": 0.5571687840290381,
+            "wilson95": [
+              0.5154392888849796,
+              0.5981066312479016
+            ],
+            "available": 0.43046875
+          },
+          {
+            "hits": 360,
+            "total": 596,
+            "rate": 0.6040268456375839,
+            "wilson95": [
+              0.5642169375926691,
+              0.6425043034816412
+            ],
+            "available": 0.465625
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 529,
+            "total": 730,
+            "rate": 0.7246575342465753,
+            "wilson95": [
+              0.6911410798854296,
+              0.7558218614359672
+            ],
+            "available": 0.5703125
+          },
+          {
+            "hits": 612,
+            "total": 875,
+            "rate": 0.6994285714285714,
+            "wilson95": [
+              0.6682300825863248,
+              0.7288835724796165
+            ],
+            "available": 0.68359375
+          },
+          {
+            "hits": 518,
+            "total": 660,
+            "rate": 0.7848484848484848,
+            "wilson95": [
+              0.7518966587042458,
+              0.8145035186874692
+            ],
+            "available": 0.515625
+          },
+          {
+            "hits": 380,
+            "total": 514,
+            "rate": 0.7392996108949417,
+            "wilson95": [
+              0.6996699347491163,
+              0.775378806024124
+            ],
+            "available": 0.4015625
+          },
+          {
+            "hits": 452,
+            "total": 576,
+            "rate": 0.7847222222222222,
+            "wilson95": [
+              0.7493278845565857,
+              0.8163438437223097
+            ],
+            "available": 0.45
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 563,
+            "total": 707,
+            "rate": 0.7963224893917963,
+            "wilson95": [
+              0.7650713900183876,
+              0.824370758555922
+            ],
+            "available": 0.55234375
+          },
+          {
+            "hits": 651,
+            "total": 848,
+            "rate": 0.7676886792452831,
+            "wilson95": [
+              0.7380959045367655,
+              0.7948670312954361
+            ],
+            "available": 0.6625
+          },
+          {
+            "hits": 541,
+            "total": 648,
+            "rate": 0.8348765432098766,
+            "wilson95": [
+              0.8043310648848034,
+              0.8614748609720305
+            ],
+            "available": 0.50625
+          },
+          {
+            "hits": 385,
+            "total": 502,
+            "rate": 0.7669322709163346,
+            "wilson95": [
+              0.7280051973873898,
+              0.8018049249908409
+            ],
+            "available": 0.3921875
+          },
+          {
+            "hits": 470,
+            "total": 562,
+            "rate": 0.8362989323843416,
+            "wilson95": [
+              0.803443330221025,
+              0.8645881471394236
+            ],
+            "available": 0.4390625
+          }
+        ]
+      },
+      "moving_block": {
+        "0.68": [
+          {
+            "hits": 454,
+            "total": 755,
+            "rate": 0.6013245033112583,
+            "wilson95": [
+              0.5659704573374656,
+              0.6356526481960212
+            ],
+            "available": 0.58984375
+          },
+          {
+            "hits": 528,
+            "total": 925,
+            "rate": 0.5708108108108109,
+            "wilson95": [
+              0.5386851979848863,
+              0.602350690157936
+            ],
+            "available": 0.72265625
+          },
+          {
+            "hits": 450,
+            "total": 704,
+            "rate": 0.6392045454545454,
+            "wilson95": [
+              0.6030625641676975,
+              0.6738355441096344
+            ],
+            "available": 0.55
+          },
+          {
+            "hits": 325,
+            "total": 547,
+            "rate": 0.5941499085923218,
+            "wilson95": [
+              0.5524795774043532,
+              0.6345070263670396
+            ],
+            "available": 0.42734375
+          },
+          {
+            "hits": 370,
+            "total": 584,
+            "rate": 0.6335616438356164,
+            "wilson95": [
+              0.5937278301431361,
+              0.671649781784975
+            ],
+            "available": 0.45625
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 564,
+            "total": 687,
+            "rate": 0.8209606986899564,
+            "wilson95": [
+              0.7905310456689104,
+              0.8478207849099082
+            ],
+            "available": 0.53671875
+          },
+          {
+            "hits": 670,
+            "total": 848,
+            "rate": 0.7900943396226415,
+            "wilson95": [
+              0.7614066450417871,
+              0.8161655233050041
+            ],
+            "available": 0.6625
+          },
+          {
+            "hits": 527,
+            "total": 657,
+            "rate": 0.802130898021309,
+            "wilson95": [
+              0.7699486279433186,
+              0.8308004774398775
+            ],
+            "available": 0.51328125
+          },
+          {
+            "hits": 390,
+            "total": 510,
+            "rate": 0.7647058823529411,
+            "wilson95": [
+              0.7259964943871439,
+              0.7994572641252069
+            ],
+            "available": 0.3984375
+          },
+          {
+            "hits": 463,
+            "total": 575,
+            "rate": 0.8052173913043478,
+            "wilson95": [
+              0.7708649954315373,
+              0.835518512595529
+            ],
+            "available": 0.44921875
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 585,
+            "total": 665,
+            "rate": 0.8796992481203008,
+            "wilson95": [
+              0.8527676430260351,
+              0.9022691250218854
+            ],
+            "available": 0.51953125
+          },
+          {
+            "hits": 700,
+            "total": 819,
+            "rate": 0.8547008547008547,
+            "wilson95": [
+              0.8289090911589385,
+              0.8771806349803329
+            ],
+            "available": 0.63984375
+          },
+          {
+            "hits": 547,
+            "total": 642,
+            "rate": 0.8520249221183801,
+            "wilson95": [
+              0.8224660211144794,
+              0.8773959883937344
+            ],
+            "available": 0.5015625
+          },
+          {
+            "hits": 399,
+            "total": 500,
+            "rate": 0.798,
+            "wilson95": [
+              0.7605963875890439,
+              0.8308593397665378
+            ],
+            "available": 0.390625
+          },
+          {
+            "hits": 472,
+            "total": 555,
+            "rate": 0.8504504504504504,
+            "wilson95": [
+              0.8183749360543469,
+              0.8777078179854382
+            ],
+            "available": 0.43359375
+          }
+        ]
+      },
+      "event": {
+        "0.68": [
+          {
+            "hits": 190,
+            "total": 397,
+            "rate": 0.47858942065491183,
+            "wilson95": [
+              0.4298905503079366,
+              0.5276986819473981
+            ],
+            "available": 0.31015625
+          },
+          {
+            "hits": 223,
+            "total": 476,
+            "rate": 0.4684873949579832,
+            "wilson95": [
+              0.42408985556136464,
+              0.5133895126301387
+            ],
+            "available": 0.371875
+          },
+          {
+            "hits": 215,
+            "total": 389,
+            "rate": 0.5526992287917738,
+            "wilson95": [
+              0.5030121580442377,
+              0.6013556074877223
+            ],
+            "available": 0.30390625
+          },
+          {
+            "hits": 153,
+            "total": 298,
+            "rate": 0.5134228187919463,
+            "wilson95": [
+              0.4568645968156741,
+              0.5696393708282822
+            ],
+            "available": 0.2328125
+          },
+          {
+            "hits": 172,
+            "total": 326,
+            "rate": 0.5276073619631901,
+            "wilson95": [
+              0.4734070045948659,
+              0.5811646443420783
+            ],
+            "available": 0.2546875
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 248,
+            "total": 366,
+            "rate": 0.6775956284153005,
+            "wilson95": [
+              0.6280793574981669,
+              0.7234224746375365
+            ],
+            "available": 0.2859375
+          },
+          {
+            "hits": 289,
+            "total": 446,
+            "rate": 0.647982062780269,
+            "wilson95": [
+              0.6025645089493341,
+              0.6908721140753038
+            ],
+            "available": 0.3484375
+          },
+          {
+            "hits": 262,
+            "total": 365,
+            "rate": 0.7178082191780822,
+            "wilson95": [
+              0.6695519923397191,
+              0.7615273653032366
+            ],
+            "available": 0.28515625
+          },
+          {
+            "hits": 182,
+            "total": 278,
+            "rate": 0.6546762589928058,
+            "wilson95": [
+              0.5970168194416184,
+              0.708119115069114
+            ],
+            "available": 0.2171875
+          },
+          {
+            "hits": 231,
+            "total": 315,
+            "rate": 0.7333333333333333,
+            "wilson95": [
+              0.681900210046786,
+              0.7791437691579349
+            ],
+            "available": 0.24609375
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 269,
+            "total": 358,
+            "rate": 0.7513966480446927,
+            "wilson95": [
+              0.7041144035378345,
+              0.7933408365451189
+            ],
+            "available": 0.2796875
+          },
+          {
+            "hits": 310,
+            "total": 430,
+            "rate": 0.7209302325581395,
+            "wilson95": [
+              0.6767207422587688,
+              0.7612271170520948
+            ],
+            "available": 0.3359375
+          },
+          {
+            "hits": 275,
+            "total": 359,
+            "rate": 0.766016713091922,
+            "wilson95": [
+              0.7195471708083054,
+              0.8068533301265377
+            ],
+            "available": 0.28046875
+          },
+          {
+            "hits": 197,
+            "total": 273,
+            "rate": 0.7216117216117216,
+            "wilson95": [
+              0.6656490166970986,
+              0.7714240243487558
+            ],
+            "available": 0.21328125
+          },
+          {
+            "hits": 234,
+            "total": 305,
+            "rate": 0.7672131147540984,
+            "wilson95": [
+              0.7166392314344541,
+              0.8111394097848635
+            ],
+            "available": 0.23828125
+          }
+        ]
+      },
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 483,
+            "total": 738,
+            "rate": 0.6544715447154471,
+            "wilson95": [
+              0.6194416592232664,
+              0.6879015795489997
+            ],
+            "available": 0.5765625
+          },
+          {
+            "hits": 577,
+            "total": 908,
+            "rate": 0.6354625550660793,
+            "wilson95": [
+              0.603646536421256,
+              0.6661371628528284
+            ],
+            "available": 0.709375
+          },
+          {
+            "hits": 476,
+            "total": 689,
+            "rate": 0.690856313497823,
+            "wilson95": [
+              0.655369548208222,
+              0.7242265961341501
+            ],
+            "available": 0.53828125
+          },
+          {
+            "hits": 350,
+            "total": 532,
+            "rate": 0.6578947368421053,
+            "wilson95": [
+              0.6165773427626756,
+              0.6969481468596307
+            ],
+            "available": 0.415625
+          },
+          {
+            "hits": 402,
+            "total": 576,
+            "rate": 0.6979166666666666,
+            "wilson95": [
+              0.6592086829491237,
+              0.7340021525618158
+            ],
+            "available": 0.45
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 577,
+            "total": 675,
+            "rate": 0.8548148148148148,
+            "wilson95": [
+              0.8262295296111615,
+              0.8793842689539235
+            ],
+            "available": 0.52734375
+          },
+          {
+            "hits": 682,
+            "total": 822,
+            "rate": 0.829683698296837,
+            "wilson95": [
+              0.8024658006089859,
+              0.8538343906141251
+            ],
+            "available": 0.6421875
+          },
+          {
+            "hits": 546,
+            "total": 643,
+            "rate": 0.8491446345256609,
+            "wilson95": [
+              0.819411063840079,
+              0.8747310568893235
+            ],
+            "available": 0.50234375
+          },
+          {
+            "hits": 399,
+            "total": 496,
+            "rate": 0.8044354838709677,
+            "wilson95": [
+              0.767245004777204,
+              0.836946403060799
+            ],
+            "available": 0.3875
+          },
+          {
+            "hits": 480,
+            "total": 554,
+            "rate": 0.8664259927797834,
+            "wilson95": [
+              0.835558962800043,
+              0.8922462062658709
+            ],
+            "available": 0.4328125
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 593,
+            "total": 648,
+            "rate": 0.9151234567901234,
+            "wilson95": [
+              0.8911422054706103,
+              0.934211684186018
+            ],
+            "available": 0.50625
+          },
+          {
+            "hits": 705,
+            "total": 790,
+            "rate": 0.8924050632911392,
+            "wilson95": [
+              0.8688667389620695,
+              0.9121454932011227
+            ],
+            "available": 0.6171875
+          },
+          {
+            "hits": 559,
+            "total": 630,
+            "rate": 0.8873015873015873,
+            "wilson95": [
+              0.8602241415780483,
+              0.9096843024243648
+            ],
+            "available": 0.4921875
+          },
+          {
+            "hits": 397,
+            "total": 478,
+            "rate": 0.8305439330543933,
+            "wilson95": [
+              0.794307478413915,
+              0.8615097030000601
+            ],
+            "available": 0.3734375
+          },
+          {
+            "hits": 488,
+            "total": 540,
+            "rate": 0.9037037037037037,
+            "wilson95": [
+              0.8758950630726396,
+              0.9258089625112803
+            ],
+            "available": 0.421875
+          }
+        ]
+      }
+    },
+    "grazing": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 181,
+            "total": 282,
+            "rate": 0.6418439716312057,
+            "wilson95": [
+              0.5843216766510438,
+              0.6955536109208141
+            ],
+            "available": 0.55078125
+          },
+          {
+            "hits": 220,
+            "total": 349,
+            "rate": 0.6303724928366762,
+            "wilson95": [
+              0.5785659509329032,
+              0.6793401463073314
+            ],
+            "available": 0.681640625
+          },
+          {
+            "hits": 138,
+            "total": 225,
+            "rate": 0.6133333333333333,
+            "wilson95": [
+              0.5483056166677107,
+              0.674555960947548
+            ],
+            "available": 0.439453125
+          },
+          {
+            "hits": 155,
+            "total": 206,
+            "rate": 0.7524271844660194,
+            "wilson95": [
+              0.6892259370311121,
+              0.8063859912042807
+            ],
+            "available": 0.40234375
+          },
+          {
+            "hits": 149,
+            "total": 204,
+            "rate": 0.7303921568627451,
+            "wilson95": [
+              0.6656535307907466,
+              0.7866139652254501
+            ],
+            "available": 0.3984375
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 213,
+            "total": 254,
+            "rate": 0.8385826771653543,
+            "wilson95": [
+              0.7883472690217914,
+              0.8787289514174238
+            ],
+            "available": 0.49609375
+          },
+          {
+            "hits": 265,
+            "total": 315,
+            "rate": 0.8412698412698413,
+            "wilson95": [
+              0.7968365807749161,
+              0.8774794432319889
+            ],
+            "available": 0.615234375
+          },
+          {
+            "hits": 158,
+            "total": 205,
+            "rate": 0.7707317073170732,
+            "wilson95": [
+              0.7085219169848321,
+              0.8229813850392858
+            ],
+            "available": 0.400390625
+          },
+          {
+            "hits": 175,
+            "total": 197,
+            "rate": 0.8883248730964467,
+            "wilson95": [
+              0.8367079072242372,
+              0.9250864620697736
+            ],
+            "available": 0.384765625
+          },
+          {
+            "hits": 179,
+            "total": 200,
+            "rate": 0.895,
+            "wilson95": [
+              0.8448186177864638,
+              0.9302930375380628
+            ],
+            "available": 0.390625
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 219,
+            "total": 242,
+            "rate": 0.9049586776859504,
+            "wilson95": [
+              0.8614279775275978,
+              0.935833348464423
+            ],
+            "available": 0.47265625
+          },
+          {
+            "hits": 275,
+            "total": 306,
+            "rate": 0.8986928104575164,
+            "wilson95": [
+              0.8597899928679369,
+              0.927709167993613
+            ],
+            "available": 0.59765625
+          },
+          {
+            "hits": 158,
+            "total": 197,
+            "rate": 0.8020304568527918,
+            "wilson95": [
+              0.7408422189465095,
+              0.85166451272661
+            ],
+            "available": 0.384765625
+          },
+          {
+            "hits": 172,
+            "total": 191,
+            "rate": 0.900523560209424,
+            "wilson95": [
+              0.8498646624854915,
+              0.9353885893867985
+            ],
+            "available": 0.373046875
+          },
+          {
+            "hits": 183,
+            "total": 195,
+            "rate": 0.9384615384615385,
+            "wilson95": [
+              0.8955302197107868,
+              0.964450790299191
+            ],
+            "available": 0.380859375
+          }
+        ]
+      }
+    },
+    "non_grazing": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 302,
+            "total": 456,
+            "rate": 0.6622807017543859,
+            "wilson95": [
+              0.6176771392241588,
+              0.7041728195442518
+            ],
+            "available": 0.59375
+          },
+          {
+            "hits": 357,
+            "total": 559,
+            "rate": 0.6386404293381037,
+            "wilson95": [
+              0.5979947187083878,
+              0.6773935965831613
+            ],
+            "available": 0.7278645833333334
+          },
+          {
+            "hits": 338,
+            "total": 464,
+            "rate": 0.728448275862069,
+            "wilson95": [
+              0.6862262518970567,
+              0.7669185731890409
+            ],
+            "available": 0.6041666666666666
+          },
+          {
+            "hits": 195,
+            "total": 326,
+            "rate": 0.598159509202454,
+            "wilson95": [
+              0.5440937993891249,
+              0.6499387301644547
+            ],
+            "available": 0.4244791666666667
+          },
+          {
+            "hits": 253,
+            "total": 372,
+            "rate": 0.6801075268817204,
+            "wilson95": [
+              0.6310738554917583,
+              0.7254593223150624
+            ],
+            "available": 0.484375
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 364,
+            "total": 421,
+            "rate": 0.8646080760095012,
+            "wilson95": [
+              0.8286096782548855,
+              0.8940125884911205
+            ],
+            "available": 0.5481770833333334
+          },
+          {
+            "hits": 417,
+            "total": 507,
+            "rate": 0.8224852071005917,
+            "wilson95": [
+              0.786835889999515,
+              0.8532842568326927
+            ],
+            "available": 0.66015625
+          },
+          {
+            "hits": 388,
+            "total": 438,
+            "rate": 0.8858447488584474,
+            "wilson95": [
+              0.852649148930008,
+              0.9123308801120741
+            ],
+            "available": 0.5703125
+          },
+          {
+            "hits": 224,
+            "total": 299,
+            "rate": 0.7491638795986622,
+            "wilson95": [
+              0.697077171713473,
+              0.7949292105008594
+            ],
+            "available": 0.3893229166666667
+          },
+          {
+            "hits": 301,
+            "total": 354,
+            "rate": 0.8502824858757062,
+            "wilson95": [
+              0.8093630469319373,
+              0.8836810261998618
+            ],
+            "available": 0.4609375
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 374,
+            "total": 406,
+            "rate": 0.9211822660098522,
+            "wilson95": [
+              0.8908498122264586,
+              0.9436189191077935
+            ],
+            "available": 0.5286458333333334
+          },
+          {
+            "hits": 430,
+            "total": 484,
+            "rate": 0.8884297520661157,
+            "wilson95": [
+              0.8572655920243777,
+              0.9134763865194776
+            ],
+            "available": 0.6302083333333334
+          },
+          {
+            "hits": 401,
+            "total": 433,
+            "rate": 0.9260969976905312,
+            "wilson95": [
+              0.8975322228271525,
+              0.9471675493557167
+            ],
+            "available": 0.5638020833333334
+          },
+          {
+            "hits": 225,
+            "total": 287,
+            "rate": 0.7839721254355401,
+            "wilson95": [
+              0.7327758271294367,
+              0.8276666955358216
+            ],
+            "available": 0.3736979166666667
+          },
+          {
+            "hits": 305,
+            "total": 345,
+            "rate": 0.8840579710144928,
+            "wilson95": [
+              0.8459662117697899,
+              0.9136908933461136
+            ],
+            "available": 0.44921875
+          }
+        ]
+      }
+    },
+    "resolved_controls": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 85,
+            "total": 123,
+            "rate": 0.6910569105691057,
+            "wilson95": [
+              0.6046504263089375,
+              0.7658904687917234
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 81,
+            "total": 123,
+            "rate": 0.6585365853658537,
+            "wilson95": [
+              0.5710701596160184,
+              0.736399944829211
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 89,
+            "total": 123,
+            "rate": 0.7235772357723578,
+            "wilson95": [
+              0.6386804892834866,
+              0.794931196472606
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 77,
+            "total": 111,
+            "rate": 0.6936936936936937,
+            "wilson95": [
+              0.6026578744023888,
+              0.7717709040193678
+            ],
+            "available": 0.7928571428571428
+          },
+          {
+            "hits": 84,
+            "total": 123,
+            "rate": 0.6829268292682927,
+            "wilson95": [
+              0.5962146468826621,
+              0.758558550554141
+            ],
+            "available": 0.8785714285714286
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 106,
+            "total": 123,
+            "rate": 0.8617886178861789,
+            "wilson95": [
+              0.7897782700631716,
+              0.9118842759785056
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 106,
+            "total": 123,
+            "rate": 0.8617886178861789,
+            "wilson95": [
+              0.7897782700631716,
+              0.9118842759785056
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 115,
+            "total": 123,
+            "rate": 0.9349593495934959,
+            "wilson95": [
+              0.8768940620641227,
+              0.9666777629522757
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 90,
+            "total": 106,
+            "rate": 0.8490566037735849,
+            "wilson95": [
+              0.7687951701145022,
+              0.9049022268644202
+            ],
+            "available": 0.7571428571428571
+          },
+          {
+            "hits": 110,
+            "total": 123,
+            "rate": 0.8943089430894309,
+            "wilson95": [
+              0.8275458637848438,
+              0.9371874729122649
+            ],
+            "available": 0.8785714285714286
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 113,
+            "total": 123,
+            "rate": 0.9186991869918699,
+            "wilson95": [
+              0.8567948185337028,
+              0.9552416111549799
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 111,
+            "total": 123,
+            "rate": 0.9024390243902439,
+            "wilson95": [
+              0.837193216307583,
+              0.9433078180533838
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 119,
+            "total": 123,
+            "rate": 0.967479674796748,
+            "wilson95": [
+              0.9193601684162935,
+              0.9872824472555366
+            ],
+            "available": 0.8785714285714286
+          },
+          {
+            "hits": 92,
+            "total": 102,
+            "rate": 0.9019607843137255,
+            "wilson95": [
+              0.8288700711192171,
+              0.9458725631569089
+            ],
+            "available": 0.7285714285714285
+          },
+          {
+            "hits": 114,
+            "total": 123,
+            "rate": 0.926829268292683,
+            "wilson95": [
+              0.8667740279662393,
+              0.9610300993863012
+            ],
+            "available": 0.8785714285714286
+          }
+        ]
+      }
+    },
+    "replay": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 52,
+            "total": 83,
+            "rate": 0.6265060240963856,
+            "wilson95": [
+              0.5190148638142845,
+              0.722804724954232
+            ],
+            "available": 0.8645833333333334
+          },
+          {
+            "hits": 44,
+            "total": 87,
+            "rate": 0.5057471264367817,
+            "wilson95": [
+              0.4026891499485618,
+              0.608319022518678
+            ],
+            "available": 0.90625
+          },
+          {
+            "hits": 44,
+            "total": 65,
+            "rate": 0.676923076923077,
+            "wilson95": [
+              0.5561376050627119,
+              0.7779627063768827
+            ],
+            "available": 0.6770833333333334
+          },
+          {
+            "hits": 26,
+            "total": 48,
+            "rate": 0.5416666666666666,
+            "wilson95": [
+              0.4029083309494733,
+              0.6742497814544648
+            ],
+            "available": 0.5
+          },
+          {
+            "hits": 34,
+            "total": 51,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.5296812196648056,
+              0.7803024423727716
+            ],
+            "available": 0.53125
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 63,
+            "total": 75,
+            "rate": 0.84,
+            "wilson95": [
+              0.7408308420225468,
+              0.9060357867622572
+            ],
+            "available": 0.78125
+          },
+          {
+            "hits": 69,
+            "total": 87,
+            "rate": 0.7931034482758621,
+            "wilson95": [
+              0.696489313921971,
+              0.8649274819072527
+            ],
+            "available": 0.90625
+          },
+          {
+            "hits": 48,
+            "total": 63,
+            "rate": 0.7619047619047619,
+            "wilson95": [
+              0.6436410519607182,
+              0.8500634673805303
+            ],
+            "available": 0.65625
+          },
+          {
+            "hits": 25,
+            "total": 44,
+            "rate": 0.5681818181818182,
+            "wilson95": [
+              0.42223890740554393,
+              0.7031749583514543
+            ],
+            "available": 0.4583333333333333
+          },
+          {
+            "hits": 35,
+            "total": 47,
+            "rate": 0.7446808510638298,
+            "wilson95": [
+              0.604915508600796,
+              0.8474699395361626
+            ],
+            "available": 0.4895833333333333
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 62,
+            "total": 69,
+            "rate": 0.8985507246376812,
+            "wilson95": [
+              0.8050790434713212,
+              0.9499839974283846
+            ],
+            "available": 0.71875
+          },
+          {
+            "hits": 71,
+            "total": 84,
+            "rate": 0.8452380952380952,
+            "wilson95": [
+              0.753011640086769,
+              0.9072677719457987
+            ],
+            "available": 0.875
+          },
+          {
+            "hits": 47,
+            "total": 61,
+            "rate": 0.7704918032786885,
+            "wilson95": [
+              0.650863560925485,
+              0.858068976211168
+            ],
+            "available": 0.6354166666666666
+          },
+          {
+            "hits": 28,
+            "total": 43,
+            "rate": 0.6511627906976745,
+            "wilson95": [
+              0.501715070970981,
+              0.775816012510369
+            ],
+            "available": 0.4479166666666667
+          },
+          {
+            "hits": 38,
+            "total": 47,
+            "rate": 0.8085106382978723,
+            "wilson95": [
+              0.674557199356223,
+              0.8958418439468988
+            ],
+            "available": 0.4895833333333333
+          }
+        ]
+      }
+    },
+    "replay_grazing": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 18,
+            "total": 27,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.47824419872105484,
+              0.8135694555640666
+            ],
+            "available": 0.84375
+          },
+          {
+            "hits": 15,
+            "total": 28,
+            "rate": 0.5357142857142857,
+            "wilson95": [
+              0.35812395142101666,
+              0.7046869626034041
+            ],
+            "available": 0.875
+          },
+          {
+            "hits": 1,
+            "total": 10,
+            "rate": 0.1,
+            "wilson95": [
+              0.01787574951572113,
+              0.4041563854975721
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 2,
+            "total": 10,
+            "rate": 0.2,
+            "wilson95": [
+              0.05668094798069328,
+              0.5098431532792767
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 6,
+            "total": 10,
+            "rate": 0.6,
+            "wilson95": [
+              0.3126695474501863,
+              0.8318224187964901
+            ],
+            "available": 0.3125
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 25,
+            "total": 26,
+            "rate": 0.9615384615384616,
+            "wilson95": [
+              0.8110682300804161,
+              0.9931781910230102
+            ],
+            "available": 0.8125
+          },
+          {
+            "hits": 23,
+            "total": 28,
+            "rate": 0.8214285714285714,
+            "wilson95": [
+              0.644082084514089,
+              0.9212161417056989
+            ],
+            "available": 0.875
+          },
+          {
+            "hits": 2,
+            "total": 10,
+            "rate": 0.2,
+            "wilson95": [
+              0.05668094798069328,
+              0.5098431532792767
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 5,
+            "total": 10,
+            "rate": 0.5,
+            "wilson95": [
+              0.2365895936154873,
+              0.7634104063845127
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 8,
+            "total": 10,
+            "rate": 0.8,
+            "wilson95": [
+              0.49015684672072346,
+              0.9433190520193067
+            ],
+            "available": 0.3125
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 25,
+            "total": 25,
+            "rate": 1.0,
+            "wilson95": [
+              0.8668035060468212,
+              1.0
+            ],
+            "available": 0.78125
+          },
+          {
+            "hits": 23,
+            "total": 27,
+            "rate": 0.8518518518518519,
+            "wilson95": [
+              0.6752093665317053,
+              0.9408416814035511
+            ],
+            "available": 0.84375
+          },
+          {
+            "hits": 2,
+            "total": 10,
+            "rate": 0.2,
+            "wilson95": [
+              0.05668094798069328,
+              0.5098431532792767
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 5,
+            "total": 10,
+            "rate": 0.5,
+            "wilson95": [
+              0.2365895936154873,
+              0.7634104063845127
+            ],
+            "available": 0.3125
+          },
+          {
+            "hits": 9,
+            "total": 10,
+            "rate": 0.9,
+            "wilson95": [
+              0.5958436145024277,
+              0.9821242504842789
+            ],
+            "available": 0.3125
+          }
+        ]
+      }
+    },
+    "replay_non_grazing": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 34,
+            "total": 56,
+            "rate": 0.6071428571428571,
+            "wilson95": [
+              0.476331653784818,
+              0.7241977438248715
+            ],
+            "available": 0.875
+          },
+          {
+            "hits": 29,
+            "total": 59,
+            "rate": 0.4915254237288136,
+            "wilson95": [
+              0.36843625444816314,
+              0.6156507197854656
+            ],
+            "available": 0.921875
+          },
+          {
+            "hits": 43,
+            "total": 55,
+            "rate": 0.7818181818181819,
+            "wilson95": [
+              0.6562971335952182,
+              0.8705410217234679
+            ],
+            "available": 0.859375
+          },
+          {
+            "hits": 24,
+            "total": 38,
+            "rate": 0.631578947368421,
+            "wilson95": [
+              0.4728367282426011,
+              0.766159868445862
+            ],
+            "available": 0.59375
+          },
+          {
+            "hits": 28,
+            "total": 41,
+            "rate": 0.6829268292682927,
+            "wilson95": [
+              0.5301551434425416,
+              0.8043556679468827
+            ],
+            "available": 0.640625
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 38,
+            "total": 49,
+            "rate": 0.7755102040816326,
+            "wilson95": [
+              0.6412094381295426,
+              0.8697516228527138
+            ],
+            "available": 0.765625
+          },
+          {
+            "hits": 46,
+            "total": 59,
+            "rate": 0.7796610169491526,
+            "wilson95": [
+              0.6586705755334911,
+              0.8664592747567625
+            ],
+            "available": 0.921875
+          },
+          {
+            "hits": 46,
+            "total": 53,
+            "rate": 0.8679245283018868,
+            "wilson95": [
+              0.7515949119376506,
+              0.9345222979931043
+            ],
+            "available": 0.828125
+          },
+          {
+            "hits": 20,
+            "total": 34,
+            "rate": 0.5882352941176471,
+            "wilson95": [
+              0.42221304146519273,
+              0.7363426221431114
+            ],
+            "available": 0.53125
+          },
+          {
+            "hits": 27,
+            "total": 37,
+            "rate": 0.7297297297297297,
+            "wilson95": [
+              0.5702152452607867,
+              0.8460270175300932
+            ],
+            "available": 0.578125
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 37,
+            "total": 44,
+            "rate": 0.8409090909090909,
+            "wilson95": [
+              0.7063350943621746,
+              0.920734234422816
+            ],
+            "available": 0.6875
+          },
+          {
+            "hits": 48,
+            "total": 57,
+            "rate": 0.8421052631578947,
+            "wilson95": [
+              0.7263657809571141,
+              0.9146430025068315
+            ],
+            "available": 0.890625
+          },
+          {
+            "hits": 45,
+            "total": 51,
+            "rate": 0.8823529411764706,
+            "wilson95": [
+              0.766188977022052,
+              0.9449500123582723
+            ],
+            "available": 0.796875
+          },
+          {
+            "hits": 23,
+            "total": 33,
+            "rate": 0.696969696969697,
+            "wilson95": [
+              0.5266154602526555,
+              0.8262465218545277
+            ],
+            "available": 0.515625
+          },
+          {
+            "hits": 29,
+            "total": 37,
+            "rate": 0.7837837837837838,
+            "wilson95": [
+              0.6280453872612309,
+              0.8861362314804442
+            ],
+            "available": 0.578125
+          }
+        ]
+      }
+    },
+    "Kepler_white": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 117,
+            "total": 177,
+            "rate": 0.6610169491525424,
+            "wilson95": [
+              0.5885191964459925,
+              0.7266737680046649
+            ],
+            "available": 0.5709677419354838
+          },
+          {
+            "hits": 133,
+            "total": 211,
+            "rate": 0.6303317535545023,
+            "wilson95": [
+              0.5634105175918754,
+              0.6925920442955802
+            ],
+            "available": 0.6806451612903226
+          },
+          {
+            "hits": 113,
+            "total": 162,
+            "rate": 0.6975308641975309,
+            "wilson95": [
+              0.6228968659764209,
+              0.7630135449216892
+            ],
+            "available": 0.5225806451612903
+          },
+          {
+            "hits": 86,
+            "total": 130,
+            "rate": 0.6615384615384615,
+            "wilson95": [
+              0.5766014566367806,
+              0.7372023233538948
+            ],
+            "available": 0.41935483870967744
+          },
+          {
+            "hits": 94,
+            "total": 139,
+            "rate": 0.6762589928057554,
+            "wilson95": [
+              0.5946390397781876,
+              0.7483982826824962
+            ],
+            "available": 0.4483870967741935
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 143,
+            "total": 167,
+            "rate": 0.8562874251497006,
+            "wilson95": [
+              0.7950655243655803,
+              0.9014861351833819
+            ],
+            "available": 0.5387096774193548
+          },
+          {
+            "hits": 164,
+            "total": 195,
+            "rate": 0.841025641025641,
+            "wilson95": [
+              0.7831875778138669,
+              0.8856865410827824
+            ],
+            "available": 0.6290322580645161
+          },
+          {
+            "hits": 129,
+            "total": 151,
+            "rate": 0.8543046357615894,
+            "wilson95": [
+              0.78925330445889,
+              0.9017754630041174
+            ],
+            "available": 0.4870967741935484
+          },
+          {
+            "hits": 98,
+            "total": 121,
+            "rate": 0.8099173553719008,
+            "wilson95": [
+              0.730894640012001,
+              0.8698666446879707
+            ],
+            "available": 0.3903225806451613
+          },
+          {
+            "hits": 116,
+            "total": 136,
+            "rate": 0.8529411764705882,
+            "wilson95": [
+              0.7837495067950111,
+              0.9027414944521142
+            ],
+            "available": 0.43870967741935485
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 144,
+            "total": 159,
+            "rate": 0.9056603773584906,
+            "wilson95": [
+              0.8501862641834096,
+              0.9419946036046742
+            ],
+            "available": 0.5129032258064516
+          },
+          {
+            "hits": 173,
+            "total": 189,
+            "rate": 0.9153439153439153,
+            "wilson95": [
+              0.8669185271506001,
+              0.9472211605516384
+            ],
+            "available": 0.6096774193548387
+          },
+          {
+            "hits": 128,
+            "total": 146,
+            "rate": 0.8767123287671232,
+            "wilson95": [
+              0.8135341353091184,
+              0.920574416655089
+            ],
+            "available": 0.47096774193548385
+          },
+          {
+            "hits": 98,
+            "total": 116,
+            "rate": 0.8448275862068966,
+            "wilson95": [
+              0.7680131017143031,
+              0.8995347280877022
+            ],
+            "available": 0.3741935483870968
+          },
+          {
+            "hits": 118,
+            "total": 132,
+            "rate": 0.8939393939393939,
+            "wilson95": [
+              0.8298328646402963,
+              0.9357647137156712
+            ],
+            "available": 0.4258064516129032
+          }
+        ]
+      }
+    },
+    "Kepler_correlated": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 114,
+            "total": 186,
+            "rate": 0.6129032258064516,
+            "wilson95": [
+              0.5412915906671807,
+              0.6799454827666717
+            ],
+            "available": 0.5636363636363636
+          },
+          {
+            "hits": 145,
+            "total": 235,
+            "rate": 0.6170212765957447,
+            "wilson95": [
+              0.5534595796812044,
+              0.6768185628199344
+            ],
+            "available": 0.7121212121212122
+          },
+          {
+            "hits": 131,
+            "total": 176,
+            "rate": 0.7443181818181818,
+            "wilson95": [
+              0.6751272467638896,
+              0.8030713457753225
+            ],
+            "available": 0.5333333333333333
+          },
+          {
+            "hits": 91,
+            "total": 132,
+            "rate": 0.6893939393939394,
+            "wilson95": [
+              0.6060360765197472,
+              0.7620396823052372
+            ],
+            "available": 0.4
+          },
+          {
+            "hits": 106,
+            "total": 147,
+            "rate": 0.7210884353741497,
+            "wilson95": [
+              0.6436679687502075,
+              0.7872476407368306
+            ],
+            "available": 0.44545454545454544
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 141,
+            "total": 167,
+            "rate": 0.844311377245509,
+            "wilson95": [
+              0.7816531115456872,
+              0.8914850468419655
+            ],
+            "available": 0.5060606060606061
+          },
+          {
+            "hits": 170,
+            "total": 209,
+            "rate": 0.8133971291866029,
+            "wilson95": [
+              0.7550952721133447,
+              0.8603859120160737
+            ],
+            "available": 0.6333333333333333
+          },
+          {
+            "hits": 145,
+            "total": 167,
+            "rate": 0.8682634730538922,
+            "wilson95": [
+              0.8085957677716707,
+              0.9113693929386011
+            ],
+            "available": 0.5060606060606061
+          },
+          {
+            "hits": 99,
+            "total": 125,
+            "rate": 0.792,
+            "wilson95": [
+              0.7126703312982824,
+              0.8539168579325251
+            ],
+            "available": 0.3787878787878788
+          },
+          {
+            "hits": 118,
+            "total": 139,
+            "rate": 0.8489208633093526,
+            "wilson95": [
+              0.7800613714313396,
+              0.8990125118071568
+            ],
+            "available": 0.4212121212121212
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 153,
+            "total": 165,
+            "rate": 0.9272727272727272,
+            "wilson95": [
+              0.8771914221055935,
+              0.9579108275769491
+            ],
+            "available": 0.5
+          },
+          {
+            "hits": 179,
+            "total": 202,
+            "rate": 0.8861386138613861,
+            "wilson95": [
+              0.8349439398027,
+              0.9229203597363631
+            ],
+            "available": 0.6121212121212121
+          },
+          {
+            "hits": 149,
+            "total": 164,
+            "rate": 0.9085365853658537,
+            "wilson95": [
+              0.8545832125782394,
+              0.9437885855933701
+            ],
+            "available": 0.49696969696969695
+          },
+          {
+            "hits": 95,
+            "total": 120,
+            "rate": 0.7916666666666666,
+            "wilson95": [
+              0.7105215895553653,
+              0.8547165856620093
+            ],
+            "available": 0.36363636363636365
+          },
+          {
+            "hits": 121,
+            "total": 138,
+            "rate": 0.8768115942028986,
+            "wilson95": [
+              0.8115648056280408,
+              0.9216474536809348
+            ],
+            "available": 0.41818181818181815
+          }
+        ]
+      }
+    },
+    "TESS_white": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 149,
+            "total": 196,
+            "rate": 0.7602040816326531,
+            "wilson95": [
+              0.6957942501838691,
+              0.8146099899743362
+            ],
+            "available": 0.620253164556962
+          },
+          {
+            "hits": 154,
+            "total": 231,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.6035863169018385,
+              0.7242942630294853
+            ],
+            "available": 0.7310126582278481
+          },
+          {
+            "hits": 120,
+            "total": 168,
+            "rate": 0.7142857142857143,
+            "wilson95": [
+              0.6417804894465735,
+              0.7772100227460504
+            ],
+            "available": 0.5316455696202531
+          },
+          {
+            "hits": 87,
+            "total": 130,
+            "rate": 0.6692307692307692,
+            "wilson95": [
+              0.5845158760052944,
+              0.7442309411277941
+            ],
+            "available": 0.41139240506329117
+          },
+          {
+            "hits": 106,
+            "total": 144,
+            "rate": 0.7361111111111112,
+            "wilson95": [
+              0.6586653933179522,
+              0.8012863388061591
+            ],
+            "available": 0.45569620253164556
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 162,
+            "total": 182,
+            "rate": 0.8901098901098901,
+            "wilson95": [
+              0.8363622588840247,
+              0.9277293115716752
+            ],
+            "available": 0.5759493670886076
+          },
+          {
+            "hits": 191,
+            "total": 209,
+            "rate": 0.9138755980861244,
+            "wilson95": [
+              0.8679816586208107,
+              0.944829370802009
+            ],
+            "available": 0.6613924050632911
+          },
+          {
+            "hits": 135,
+            "total": 156,
+            "rate": 0.8653846153846154,
+            "wilson95": [
+              0.8029661947750028,
+              0.9102398792382704
+            ],
+            "available": 0.4936708860759494
+          },
+          {
+            "hits": 100,
+            "total": 119,
+            "rate": 0.8403361344537815,
+            "wilson95": [
+              0.7640484451643165,
+              0.8953373003811665
+            ],
+            "available": 0.37658227848101267
+          },
+          {
+            "hits": 126,
+            "total": 142,
+            "rate": 0.8873239436619719,
+            "wilson95": [
+              0.8247988419901405,
+              0.9294441174946705
+            ],
+            "available": 0.44936708860759494
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 162,
+            "total": 174,
+            "rate": 0.9310344827586207,
+            "wilson95": [
+              0.8833348945779346,
+              0.9601123078763842
+            ],
+            "available": 0.5506329113924051
+          },
+          {
+            "hits": 190,
+            "total": 201,
+            "rate": 0.945273631840796,
+            "wilson95": [
+              0.9046754219810302,
+              0.9691705155629062
+            ],
+            "available": 0.6360759493670886
+          },
+          {
+            "hits": 137,
+            "total": 153,
+            "rate": 0.8954248366013072,
+            "wilson95": [
+              0.8368789035182836,
+              0.9346000918502921
+            ],
+            "available": 0.48417721518987344
+          },
+          {
+            "hits": 101,
+            "total": 114,
+            "rate": 0.8859649122807017,
+            "wilson95": [
+              0.8146297223884994,
+              0.9321354267608671
+            ],
+            "available": 0.36075949367088606
+          },
+          {
+            "hits": 126,
+            "total": 137,
+            "rate": 0.9197080291970803,
+            "wilson95": [
+              0.8619431161730717,
+              0.9545770028826618
+            ],
+            "available": 0.43354430379746833
+          }
+        ]
+      }
+    },
+    "TESS_correlated": {
+      "envelope": {
+        "0.68": [
+          {
+            "hits": 103,
+            "total": 179,
+            "rate": 0.5754189944134078,
+            "wilson95": [
+              0.502171045833105,
+              0.6454977560150521
+            ],
+            "available": 0.5524691358024691
+          },
+          {
+            "hits": 145,
+            "total": 231,
+            "rate": 0.6277056277056277,
+            "wilson95": [
+              0.5637526484881427,
+              0.687480523147547
+            ],
+            "available": 0.7129629629629629
+          },
+          {
+            "hits": 112,
+            "total": 183,
+            "rate": 0.6120218579234973,
+            "wilson95": [
+              0.5398081396466675,
+              0.6796290734793172
+            ],
+            "available": 0.5648148148148148
+          },
+          {
+            "hits": 86,
+            "total": 140,
+            "rate": 0.6142857142857143,
+            "wilson95": [
+              0.5316264521252486,
+              0.6908404837264105
+            ],
+            "available": 0.43209876543209874
+          },
+          {
+            "hits": 96,
+            "total": 146,
+            "rate": 0.6575342465753424,
+            "wilson95": [
+              0.5774066978637934,
+              0.7295841511394207
+            ],
+            "available": 0.4506172839506173
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 131,
+            "total": 159,
+            "rate": 0.8238993710691824,
+            "wilson95": [
+              0.7572566489168013,
+              0.8752598579217462
+            ],
+            "available": 0.49074074074074076
+          },
+          {
+            "hits": 157,
+            "total": 209,
+            "rate": 0.7511961722488039,
+            "wilson95": [
+              0.6884047573976445,
+              0.8049198558358589
+            ],
+            "available": 0.6450617283950617
+          },
+          {
+            "hits": 137,
+            "total": 169,
+            "rate": 0.8106508875739645,
+            "wilson95": [
+              0.7449305418959581,
+              0.8625620987646236
+            ],
+            "available": 0.5216049382716049
+          },
+          {
+            "hits": 102,
+            "total": 131,
+            "rate": 0.7786259541984732,
+            "wilson95": [
+              0.7001633987082414,
+              0.8412125564865945
+            ],
+            "available": 0.404320987654321
+          },
+          {
+            "hits": 120,
+            "total": 137,
+            "rate": 0.8759124087591241,
+            "wilson95": [
+              0.8102535920218157,
+              0.9210644276541893
+            ],
+            "available": 0.4228395061728395
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 134,
+            "total": 150,
+            "rate": 0.8933333333333333,
+            "wilson95": [
+              0.8337524992356726,
+              0.9332702046363619
+            ],
+            "available": 0.46296296296296297
+          },
+          {
+            "hits": 163,
+            "total": 198,
+            "rate": 0.8232323232323232,
+            "wilson95": [
+              0.7640943939404446,
+              0.8700662548058989
+            ],
+            "available": 0.6111111111111112
+          },
+          {
+            "hits": 145,
+            "total": 167,
+            "rate": 0.8682634730538922,
+            "wilson95": [
+              0.8085957677716707,
+              0.9113693929386011
+            ],
+            "available": 0.5154320987654321
+          },
+          {
+            "hits": 103,
+            "total": 128,
+            "rate": 0.8046875,
+            "wilson95": [
+              0.7275577251368666,
+              0.8640613086127239
+            ],
+            "available": 0.3950617283950617
+          },
+          {
+            "hits": 123,
+            "total": 133,
+            "rate": 0.924812030075188,
+            "wilson95": [
+              0.8671226299503038,
+              0.9586496498242677
+            ],
+            "available": 0.4104938271604938
+          }
+        ]
+      }
+    },
+    "profile_replicate": {
+      "profile": {
+        "0.68": [
+          {
+            "hits": 9,
+            "total": 24,
+            "rate": 0.375,
+            "wilson95": [
+              0.21159133433631455,
+              0.5729038096209293
+            ],
+            "available": 1.0
+          },
+          {
+            "hits": 7,
+            "total": 23,
+            "rate": 0.30434782608695654,
+            "wilson95": [
+              0.15603828020972457,
+              0.5086612906057261
+            ],
+            "available": 0.9583333333333334
+          },
+          {
+            "hits": 7,
+            "total": 15,
+            "rate": 0.4666666666666667,
+            "wilson95": [
+              0.24809225259746442,
+              0.6988336984894922
+            ],
+            "available": 0.625
+          },
+          {
+            "hits": 4,
+            "total": 7,
+            "rate": 0.5714285714285714,
+            "wilson95": [
+              0.2504542304090258,
+              0.8417830777373732
+            ],
+            "available": 0.2916666666666667
+          },
+          {
+            "hits": 10,
+            "total": 21,
+            "rate": 0.47619047619047616,
+            "wilson95": [
+              0.28343712296762946,
+              0.6763078209973326
+            ],
+            "available": 0.875
+          }
+        ],
+        "0.9": [
+          {
+            "hits": 14,
+            "total": 20,
+            "rate": 0.7,
+            "wilson95": [
+              0.4810232237710205,
+              0.8545247260310062
+            ],
+            "available": 0.8333333333333334
+          },
+          {
+            "hits": 13,
+            "total": 23,
+            "rate": 0.5652173913043478,
+            "wilson95": [
+              0.36811049305016963,
+              0.7436563166780135
+            ],
+            "available": 0.9583333333333334
+          },
+          {
+            "hits": 9,
+            "total": 13,
+            "rate": 0.6923076923076923,
+            "wilson95": [
+              0.4236888781333764,
+              0.873195028383819
+            ],
+            "available": 0.5416666666666666
+          },
+          {
+            "hits": 3,
+            "total": 4,
+            "rate": 0.75,
+            "wilson95": [
+              0.30063605244263664,
+              0.9544139373553638
+            ],
+            "available": 0.16666666666666666
+          },
+          {
+            "hits": 14,
+            "total": 19,
+            "rate": 0.7368421052631579,
+            "wilson95": [
+              0.5120803155892935,
+              0.8819376166045982
+            ],
+            "available": 0.7916666666666666
+          }
+        ],
+        "0.95": [
+          {
+            "hits": 13,
+            "total": 18,
+            "rate": 0.7222222222222222,
+            "wilson95": [
+              0.49126922453805477,
+              0.8750043085364453
+            ],
+            "available": 0.75
+          },
+          {
+            "hits": 17,
+            "total": 23,
+            "rate": 0.7391304347826086,
+            "wilson95": [
+              0.5352960945624944,
+              0.8745155411075103
+            ],
+            "available": 0.9583333333333334
+          },
+          {
+            "hits": 9,
+            "total": 13,
+            "rate": 0.6923076923076923,
+            "wilson95": [
+              0.4236888781333764,
+              0.873195028383819
+            ],
+            "available": 0.5416666666666666
+          },
+          {
+            "hits": 4,
+            "total": 4,
+            "rate": 1.0,
+            "wilson95": [
+              0.5100999795960008,
+              1.0
+            ],
+            "available": 0.16666666666666666
+          },
+          {
+            "hits": 14,
+            "total": 19,
+            "rate": 0.7368421052631579,
+            "wilson95": [
+              0.5120803155892935,
+              0.8819376166045982
+            ],
+            "available": 0.7916666666666666
+          }
+        ]
+      }
+    }
+  },
+  "calibration": "experimental"
+}

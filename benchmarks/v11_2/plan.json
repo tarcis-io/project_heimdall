@@ -1,0 +1,10 @@
+{
+  "version": "11.2",
+  "difficult": [10101420,10101518,10101197,10101193,10101182,10101162],
+  "replay": [308,309,312,318,319,323,324],
+  "rates": {"resolved":0.95,"full":0.90,"grazing":0.80,"conditional_risk":0.95,"end_to_end_risk":0.80,"resolved_availability":0.90},
+  "errors": {"resolved_radius":0.03,"full_radius":0.05,"impact":0.10},
+  "coverage": {"0.5":[0.43,0.57],"0.68":[0.60,0.76],"0.9":[0.85,0.95],"0.95":[0.91,0.99],"0.99":[0.96,1.0]},
+  "minimum_cases":50,
+  "risk_threshold":0.05
+}
