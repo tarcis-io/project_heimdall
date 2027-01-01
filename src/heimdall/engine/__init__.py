@@ -1,6 +1,7 @@
 """Public interfaces for numerical processing and detection."""
 
 from .arrays import NumericalCurve
+from .characterization import characterize_candidates, characterize_transit
 from .contracts import CurveStage, Detector
 from .detection import (
     BLSDetector,
@@ -14,6 +15,18 @@ from .detection import (
     search_scales,
 )
 from .detrending import Detrender, DetrendMethod
+from .ephemeris import (
+    EphemerisCalibrator,
+    EphemerisEstimator,
+    TimingUncertaintyEstimator,
+    TransitTimingEstimator,
+    block_error,
+    fit_ephemeris,
+    fit_timing_scale,
+    measure_events,
+    refine_ephemeris,
+    timing_width,
+)
 from .estimators import (
     AsymmetricWeighting,
     BiweightEstimator,
@@ -62,6 +75,19 @@ from .multiscale import (
 from .noise import NoiseCharacterizer
 from .normalization import MedianNormalization, NormalizationStrategy, normalize
 from .pipeline import Pipeline
+from .priority import prioritize_candidates
+from .profiles import (
+    EventAggregator,
+    ExposureBinner,
+    ProfileBaselineEstimator,
+    ProfileEstimators,
+    ProfileReliabilityEstimator,
+    ProfileUncertaintyEstimator,
+    ProfileWindowStrategy,
+    adaptive_profile,
+    profile_candidates,
+    profile_transit,
+)
 from .quality import preprocess
 from .refinement import (
     BoxRefiner,
@@ -103,6 +129,10 @@ __all__ = [
     "DetrendingEvaluation",
     "DiagnosticCheck",
     "DurationFamily",
+    "EphemerisCalibrator",
+    "EphemerisEstimator",
+    "EventAggregator",
+    "ExposureBinner",
     "FitWindow",
     "IterativeBiweight",
     "MedianEstimator",
@@ -116,24 +146,37 @@ __all__ = [
     "ObservationNoise",
     "Pipeline",
     "PosteriorSampler",
+    "ProfileBaselineEstimator",
+    "ProfileEstimators",
+    "ProfileReliabilityEstimator",
+    "ProfileUncertaintyEstimator",
+    "ProfileWindowStrategy",
     "ProvisionalMask",
     "RefinementContext",
     "RobustLocalRegression",
     "ScaleResult",
     "TimeAwareTrendEstimator",
+    "TimingUncertaintyEstimator",
     "TransitDensity",
     "TransitModel",
     "TransitProtectionStrategy",
+    "TransitTimingEstimator",
     "TrendEstimator",
     "WindowFit",
+    "adaptive_profile",
     "assess_candidates",
     "assess_transit",
     "associate",
+    "block_error",
     "calibrate_depth",
+    "characterize_candidates",
+    "characterize_transit",
     "detrend_scales",
     "efficiencies",
     "evaluate_detrending",
     "fit_candidates",
+    "fit_ephemeris",
+    "fit_timing_scale",
     "fit_transit",
     "harmonic_ratio",
     "infer_candidates",
@@ -142,18 +185,24 @@ __all__ = [
     "infer_umbrella",
     "inspect_candidate",
     "interval_coverage",
+    "measure_events",
     "normalize",
     "period_grid",
     "predict_windows",
     "preprocess",
+    "prioritize_candidates",
+    "profile_candidates",
+    "profile_transit",
     "rank_scales",
     "reconstructed_curve",
     "refine_candidates",
+    "refine_ephemeris",
     "refine_path",
     "robust_infer_candidates",
     "robust_infer_transit",
     "search_scales",
     "secondary_scan",
     "significance",
+    "timing_width",
     "vet_candidates",
 ]

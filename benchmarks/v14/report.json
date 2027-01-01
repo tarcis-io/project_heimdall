@@ -1,0 +1,213 @@
+{
+  "alias_searches": 62,
+  "archive": {
+    "AI Phe": {
+      "alias": null,
+      "issues": [
+        "orbit",
+        "refinement",
+        "vetting"
+      ],
+      "match": null,
+      "period": 11.292965780017473,
+      "queue": "abstain",
+      "rank": 1,
+      "score": null
+    },
+    "HAT-P-7": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "timing",
+        "vetting"
+      ],
+      "match": null,
+      "period": 2.204898623788928,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "KIC 10661783": {
+      "alias": null,
+      "issues": [
+        "orbit",
+        "profile",
+        "refinement",
+        "timing",
+        "vetting"
+      ],
+      "match": null,
+      "period": 1.2312139871178516,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "Kepler-10": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "timing",
+        "vetting"
+      ],
+      "match": null,
+      "period": 0.8374543510697228,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "Kepler-447": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "timing",
+        "vetting"
+      ],
+      "match": null,
+      "period": 7.793953899221191,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "TrES-2 long": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "timing",
+        "vetting"
+      ],
+      "match": null,
+      "period": 2.4705960893522168,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "TrES-2 short": {
+      "alias": null,
+      "issues": [
+        "refinement",
+        "vetting"
+      ],
+      "match": null,
+      "period": 2.4705960893522168,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "WASP-121": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "vetting"
+      ],
+      "match": null,
+      "period": 1.2748925653122405,
+      "queue": "review",
+      "rank": 1,
+      "score": 16.924000763365232
+    },
+    "WASP-5": {
+      "alias": null,
+      "issues": [
+        "vetting"
+      ],
+      "match": null,
+      "period": 1.6284959088644708,
+      "queue": "review",
+      "rank": 1,
+      "score": 17.0
+    },
+    "pi Men": {
+      "alias": null,
+      "issues": [
+        "profile",
+        "refinement",
+        "vetting"
+      ],
+      "match": null,
+      "period": 6.267450894339213,
+      "queue": "review",
+      "rank": 1,
+      "score": 14.204616988828732
+    }
+  },
+  "binary_flags": 2,
+  "by_signal": {
+    "grazing": {
+      "blind_first": 8,
+      "first": 6,
+      "follow_up": 0,
+      "scored": 6,
+      "searches": 8
+    },
+    "resolved": {
+      "blind_first": 8,
+      "first": 8,
+      "follow_up": 0,
+      "scored": 8,
+      "searches": 8
+    },
+    "shallow": {
+      "blind_first": 8,
+      "first": 8,
+      "follow_up": 0,
+      "scored": 8,
+      "searches": 8
+    }
+  },
+  "controls_follow_up": 0,
+  "correlated": {
+    "blind_first": 12,
+    "first": 11,
+    "follow_up": 0,
+    "scored": 11,
+    "searches": 12
+  },
+  "evaluation": {
+    "blind_first": 24,
+    "first": 22,
+    "follow_up": 0,
+    "scored": 22,
+    "searches": 24
+  },
+  "gates": {
+    "binary_review": true,
+    "null_follow_up": true,
+    "retention": true,
+    "top_one": true
+  },
+  "informative_follow_up": false,
+  "injections": {
+    "blind_first": 6,
+    "first": 6,
+    "follow_up": 0,
+    "scored": 6,
+    "searches": 6
+  },
+  "leading_alias": 4,
+  "null": {
+    "correlated_follow_up": 0,
+    "follow_up": 0,
+    "scored": 20,
+    "searches": 24
+  },
+  "queues": {
+    "abstain": 1471,
+    "review": 108
+  },
+  "release": false,
+  "retained_searches": 70,
+  "searches": 70,
+  "sparse": {
+    "blind_first": 4,
+    "first": 0,
+    "follow_up": 0,
+    "scored": 0,
+    "searches": 4
+  },
+  "version": "14.0"
+}

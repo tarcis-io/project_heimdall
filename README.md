@@ -232,3 +232,48 @@ candidate-local backend selection, per-window diagnostics and parameter-level
 reliability. It retains the original assessment on every outcome. Calibrated
 uncertainty release remains disabled. Run `make phase113 PHASE113_WORKERS=4`
 to reproduce the [readiness report](benchmarks/v11_3/report.json).
+
+### Transit characterization
+
+[Phase 12](docs/characterization.md) derives transit durations, duty fraction
+and contact times for requested orbital cycles from the deterministic fit.
+Use `characterize_transit` or `characterize_candidates` with optional
+experimental inference. Run `make -s phase12` to reproduce the offline
+[paired benchmark](benchmarks/v12/report.json). Timing errors remain
+uncalibrated.
+
+### Event timing and ephemeris refinement
+
+[Phase 12.1](docs/ephemeris.md) measures individual transit centers,
+fits a second linear ephemeris and retains observed-minus-calculated
+residuals and reliability flags. Use `refine_ephemeris` with the original
+normalized curve and a Phase 12 characterization. Run `make phase121`
+for the [offline validation](benchmarks/v12_1/report.json). Timing
+intervals remain experimental. Automatic scheduling is disabled.
+
+### Event-balanced transit profiles
+
+[Phase 13](docs/transit-profiles.md) measures the signed central flux
+deficit of a phase-folded candidate. `profile_transit` and
+`profile_candidates` retain the original fold alongside an optional
+timing-refined comparison. Each supported event contributes equal weight.
+Depth errors are experimental. Run `make phase13` to reproduce the
+[offline benchmark](benchmarks/v13/report.json).
+
+### Adaptive profiles and uncertainty comparisons
+
+[Phase 13.1](docs/adaptive-profiles.md) adds the opt-in
+`adaptive_profile` entry point. It preserves the original profile and
+compares cadence-aware windows, exposure weighting, event aggregation
+and four uncertainty estimators. Run `make phase131` to reproduce the
+[offline comparison](benchmarks/v13_1/report.json). No interval is
+certified for automatic use.
+
+### Candidate review
+
+[Phase 14](docs/priority.md) adds `prioritize_candidates` for a single
+blind search. It preserves every association, links measurements to their
+sources and explains score contributions, review flags and abstentions.
+Run `make phase14` to reproduce the [70-search audit](benchmarks/v14/report.json).
+No candidate in that audit reached the follow-up queue. Use the results
+for manual inspection only.

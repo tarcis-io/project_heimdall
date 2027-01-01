@@ -1,0 +1,12 @@
+{
+  "version": "13",
+  "synthetic": 240,
+  "archive": 20,
+  "injections": 40,
+  "posterior_cases": [7, 306, 308, 309],
+  "minimum_evaluation": 30,
+  "availability_target": 0.90,
+  "median_absolute_fractional_error_target": 0.10,
+  "nominal_95_bounds": [0.91, 0.99],
+  "release": false
+}

@@ -312,3 +312,43 @@ MCMC methods and validates independent posterior evidence through the
 `NestedBackend` protocol. Only the benchmark adapter imports dynesty.
 The service and worker do not start inference implicitly. The existing
 Phase 11, 11.1 and 11.2 interfaces remain available for direct comparisons.
+
+[Phase 12](characterization.md) keeps immutable prediction contracts in
+`core.characterization` and contact geometry in `engine.characterization`.
+The engine takes an existing assessment and optionally attaches a
+Phase 11.3 result for the same object. Only the deterministic assessment
+and requested cycles enter the prediction function. The batch wrapper
+retains the vetting result and candidate order. Neither interface starts
+a sampler, reads files or depends on the service or worker.
+
+[Phase 12.1](ephemeris.md) defines immutable timing contracts in
+`core.ephemeris`. The `engine.ephemeris` package separates template
+measurement, robust timing regression, scale calibration and integration.
+It accepts replaceable estimators through structural protocols.
+The input characterization remains available unchanged. The engine
+does not read calibration artifacts, invoke inference or access FITS
+files. Only the benchmark runner assembles the archive cohorts.
+
+[Phase 13](transit-profiles.md) adds immutable profile, bin, event,
+parameter and timing-comparison contracts in `core.profiles`.
+`engine.profiles` receives the original normalized curve and an existing
+characterization. Its primary fold depends only on the curve, deterministic
+evidence and profile settings. The optional second fold uses the
+caller-supplied ephemeris. No inference, detection, file access or
+service invocation occurs in the profile engine. Batch results retain
+the original candidate and vetting order.
+
+[Phase 13.1](adaptive-profiles.md) keeps immutable adaptive measurements,
+settings and diagnostics in `core.profile_quality`. The original folding
+implementation lives in `engine.profiles.folding` and keeps its public
+imports. The package separates replaceable numerical strategies, block
+resampling and adaptive orchestration. Callers supply a Phase 13 reference
+and the original normalized curve. The engine does not read trial files
+or start inference. Only the benchmark runner uses archive adapters.
+
+[Phase 14](priority.md) defines frozen review records and policy in
+`core.priority`. The pure `engine.priority` entry point joins the supplied
+batch by association identity, verifies the links between stages and
+returns a separate ordered view. It cannot run a search, change a fitted
+candidate, enqueue work or read benchmark labels. The benchmark owns
+fixture access, truth matching and readiness reporting.

@@ -1,0 +1,15 @@
+{
+  "version": "14.0",
+  "evaluation": 24,
+  "null": 24,
+  "sparse": 4,
+  "archive": 10,
+  "blind": 8,
+  "max_candidates": 2,
+  "period_tolerance": 0.01,
+  "minimum_top_one": 0.75,
+  "maximum_null_follow_up": 0.05,
+  "minimum_binary_review": 1.0,
+  "minimum_retention": 1.0,
+  "automatic_release": false
+}

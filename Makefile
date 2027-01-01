@@ -332,3 +332,63 @@ phase113-report:
 
 phase113: phase113-analytical $(PHASE113_RUNS) phase113-retention phase113-nested phase113-fallback
 	$(MAKE) phase113-report
+
+# Phase 12 compares deterministic predictions with and without inference.
+.PHONY: phase12
+phase12:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.characterization
+
+# Phase 12.1. Keep the 1,696 paired simulations and archive trials outside CI.
+PHASE121_DIR ?= benchmarks/cache/phase121
+PHASE121_WORKERS ?= 4
+.PHONY: phase121 phase121-report phase121-synthetic phase121-real phase121-chronological
+
+phase121-synthetic phase121-real: phase121-%:
+	mkdir -p "$(PHASE121_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.ephemeris_trials --stage $* --workers $(PHASE121_WORKERS) > "$(PHASE121_DIR)/$*.jsonl"
+
+phase121-chronological:
+	mkdir -p "$(PHASE121_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.ephemeris_holdout > "$(PHASE121_DIR)/chronological.jsonl"
+
+phase121-report:
+	uv run --locked python -m benchmarks.ephemeris_report "$(PHASE121_DIR)"
+
+phase121: phase121-synthetic phase121-real phase121-chronological
+	$(MAKE) phase121-report
+
+# Phase 13 event-balanced transit profiles and offline depth recovery.
+PHASE13_DIR ?= benchmarks/cache/phase13
+PHASE13_WORKERS ?= 4
+.PHONY: phase13 phase13-report
+phase13:
+	mkdir -p "$(PHASE13_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.profile_trials --workers $(PHASE13_WORKERS) > "$(PHASE13_DIR)/trials.jsonl"
+	$(MAKE) phase13-report
+
+phase13-report:
+	uv run --locked python -m benchmarks.profile_report "$(PHASE13_DIR)"
+
+# Phase 13.1 paired profile recovery and held-out interval calibration.
+PHASE131_DIR ?= benchmarks/cache/phase131
+PHASE131_WORKERS ?= 4
+.PHONY: phase131 phase131-report
+phase131:
+	mkdir -p "$(PHASE131_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.adaptive_trials --workers $(PHASE131_WORKERS) > "$(PHASE131_DIR)/trials.jsonl"
+	$(MAKE) phase131-report
+
+phase131-report:
+	uv run --locked python -m benchmarks.adaptive_report "$(PHASE131_DIR)"
+
+# Phase 14 blind candidate prioritization and retention audit.
+PHASE14_DIR ?= benchmarks/cache/phase14
+PHASE14_WORKERS ?= 4
+.PHONY: phase14 phase14-report
+phase14:
+	mkdir -p "$(PHASE14_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.priority_trials --workers $(PHASE14_WORKERS) > "$(PHASE14_DIR)/trials.jsonl"
+	$(MAKE) phase14-report
+
+phase14-report:
+	uv run --locked python -m benchmarks.priority_report "$(PHASE14_DIR)"
