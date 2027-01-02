@@ -1,0 +1,234 @@
+{
+  "schema": "16.0",
+  "settings": {
+    "adaptive": {
+      "aggregation": "mean",
+      "baseline": "robust",
+      "block_size": 5,
+      "draws": 256,
+      "exposure": "overlap",
+      "gap_factor": 3.0,
+      "masks": [],
+      "max_half_window": 4.0,
+      "seed": 131,
+      "shoulder_target": 4,
+      "window": "sample_count"
+    },
+    "assessment": {
+      "block_size": 5,
+      "bootstrap_draws": 0,
+      "experiments": [],
+      "profile_steps": 0,
+      "seed": 101
+    },
+    "cycles": [
+      0
+    ],
+    "folding": {
+      "bins": 30,
+      "min_events": 3,
+      "min_shoulder_samples": 2
+    },
+    "inference": {
+      "block_probability": 0.15,
+      "differential_windows": true,
+      "fallback": null,
+      "strategy": "automatic",
+      "temperature": 3.0,
+      "windows": {
+        "bandwidth": 1.1,
+        "centers": [
+          0.2,
+          1.1,
+          5.0
+        ],
+        "chart": "gamma",
+        "max_mass_error": 0.05,
+        "min_growth": 1.1,
+        "min_overlap": 0.001,
+        "model": {
+          "alternatives": [],
+          "baseline": "linear",
+          "continuum_sd": 0.002,
+          "coordinates": "duration",
+          "evaluations": 60,
+          "extra_draws": 0,
+          "infer_ar": false,
+          "inference": {
+            "density": null,
+            "likelihood": {
+              "correlation": 0.5,
+              "degrees": 4.0,
+              "law": "gaussian",
+              "unit_baseline": false
+            },
+            "priors": [],
+            "recovery_evaluations": 200,
+            "sampler": {
+              "chains": 4,
+              "draws": 8000,
+              "max_relative_mcse": 0.05,
+              "max_rhat": 1.01,
+              "min_bulk": 400,
+              "min_tail": 400,
+              "predictive_draws": 32,
+              "seed": 1100,
+              "warmup": 1200
+            }
+          },
+          "moving_average": false,
+          "temperatures": [
+            1.0
+          ],
+          "walkers": 6
+        },
+        "refits": [],
+        "stages": []
+      }
+    },
+    "morphology": null,
+    "noise_hours": [
+      0.5,
+      1,
+      2,
+      3,
+      6,
+      12
+    ],
+    "preparation": {
+      "gap_factor": 5.0,
+      "quality_mask": null,
+      "segments": {
+        "min_duration_seconds": 0.0,
+        "min_samples": 3
+      }
+    },
+    "priority": {
+      "center_durations": 0.5,
+      "concern_penalty": 3.0,
+      "depth_floor_ppm": 100.0,
+      "depth_fraction": 0.3,
+      "duration_fraction": 0.5,
+      "error_multiple": 3.0,
+      "minimum_events": 3,
+      "minimum_score": 8.0,
+      "period_fraction": 0.01,
+      "signal_cap": 20.0
+    },
+    "profile": "validation",
+    "recovery": {
+      "adaptive_mask": true,
+      "beam_width": 1,
+      "expanded_rank": 5,
+      "extra_searches": 2,
+      "max_signals": 5,
+      "minimum_contrast": 4,
+      "minimum_duration_snr": 5.5,
+      "minimum_leave_one_out": 6
+    },
+    "refinement": {
+      "baselines": [
+        "linear",
+        "constant"
+      ],
+      "iterations": 3,
+      "masks": [
+        1.5,
+        1.0,
+        2.0
+      ],
+      "max_candidates": 3,
+      "max_gap_days": null,
+      "max_windows": 2048,
+      "min_coverage": 0.5,
+      "min_events": 2,
+      "min_side": 3,
+      "radius_durations": 2.5,
+      "tolerance": 0.03,
+      "validation_limit": 32
+    },
+    "search": {
+      "bls": {
+        "durations_hours": [
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          8.0,
+          10.0,
+          12.0
+        ],
+        "frequency_oversample": 3,
+        "grid_size": 2001,
+        "harmonic_tolerance": 0.005,
+        "max_duty_cycle": 0.2,
+        "max_peaks": 10,
+        "max_period_days": 15.0,
+        "min_events": 2,
+        "min_period_days": 0.7,
+        "min_snr": 8.0,
+        "phase_oversample": 10,
+        "spacing": "log_period"
+      },
+      "candidates_per_pass": 3,
+      "max_iterations": 3,
+      "maximum_noise_ratio": 1.25,
+      "minimum_improvement": 0.25,
+      "minimum_retained": 0.7,
+      "minimum_samples": 50,
+      "minimum_score": 8.0,
+      "period_tolerance": 0.01,
+      "physical": {
+        "baseline": "linear",
+        "dilution": 0.0,
+        "exposure_seconds": null,
+        "limb": {
+          "u1": 0.3,
+          "u2": 0.2
+        },
+        "max_evaluations": 100,
+        "profile": true,
+        "samples": 7
+      },
+      "ranking": {
+        "consensus_bonus": 0.2,
+        "duration_ratio": 2.0,
+        "event_weight": 0.25,
+        "harmonic_tolerance": 0.005,
+        "local_radius": 100,
+        "refine": 0,
+        "statistic": "duration"
+      },
+      "removal": {
+        "mask_width": 1.5,
+        "minimum_factor": 0.8,
+        "mode": "hybrid",
+        "protected": []
+      },
+      "windows": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    },
+    "timing": {
+      "block_size": 5,
+      "bootstrap_draws": 128,
+      "min_snr": 4.0,
+      "seed": 121
+    },
+    "vetting": {
+      "contrast_limit": 3.0,
+      "max_windows": 2048,
+      "min_per_group": 2,
+      "phase_bins": 40
+    },
+    "weak": null
+  }
+}

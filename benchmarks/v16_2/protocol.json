@@ -1,0 +1,12 @@
+{
+ "schema":"16.2","seed":16200000,"release":false,"minimum_hosts":30,
+ "tiers":{
+  "offline":{"stars":16,"replicates":6,"single":100,"multi":30,"null":50,"binary":20,"primary":10,"bayes":5},
+  "pilot":{"stars":8,"replicates":6,"single":0,"multi":0,"null":0,"binary":0,"primary":0,"bayes":5},
+  "extended":{"stars":400,"replicates":10,"single":2000,"multi":300,"null":1000,"binary":200,"primary":100,"bayes":100},
+  "full":{"stars":1200,"replicates":20,"single":20000,"multi":3000,"null":10000,"binary":2000,"primary":1000,"bayes":1000}
+ },
+ "budgets":{"offline":[256,2048],"pilot":[256,2048,5000],"extended":[256,2048,5000],"full":[256,2048,5000,10000]},
+ "bounds":{"real":[0.85,1],"catalog":[0.85,1],"high":[0.95,1],"moderate":[0.85,1],"grazing":[0.75,1],"shallow":[0.90,1],"secondary":[0.80,1],"purity":[0.98,1],"null_detection":[0,0.02],"null_follow":[0,0.05],"period":[0,0.001],"duration":[0,0.10],"coverage_0.68":[0.63,0.73],"coverage_0.9":[0.87,0.93],"coverage_0.95":[0.92,0.98],"convergence":[0.90,1]},
+ "snr_edges":[7,12],"precision":{"coverage_0.68":0.05,"coverage_0.9":0.03,"coverage_0.95":0.03,"real":0.05,"null_detection":0.01}
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "16.1",
+  "seed": 16100000,
+  "automatic_release": false,
+  "levels": [0.5,0.68,0.8,0.9,0.95,0.99],
+  "minimum_hosts": 30,
+  "bootstrap": 2000,
+  "tiers": {
+    "offline": {"stars":16,"real":16,"single":16,"null":10,"binary":4,"multi":8,"deep":2},
+    "extended": {"stars":100,"real":1000,"single":2000,"null":1000,"binary":200,"multi":300,"deep":100},
+    "full": {"stars":500,"real":10000,"single":20000,"null":10000,"binary":2000,"multi":3000,"deep":1000}
+  },
+  "bounds": {
+    "real":[0.85,1],"catalog":[0.85,1],"grazing":[0.7,1],"shallow_single":[0.93,1],
+    "shallow_secondary":[0.8,1],"purity":[0.98,1],"null_detection":[0,0.02],"null_follow":[0,0.05],
+    "period":[0,0.001],"duration":[0,0.1],"coverage_0.68":[0.63,0.73],
+    "coverage_0.9":[0.87,0.93],"coverage_0.95":[0.92,0.98]
+  },
+  "hard_checks":{"unsupported_removals":0,"failures":0,"replay_fraction":1}
+}

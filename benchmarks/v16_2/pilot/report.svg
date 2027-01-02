@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" style="background:white;font:14px sans-serif">
+<title>Completeness and raw interval reliability</title>
+<text x="70" y="32" font-weight="bold">Injected transit recovery</text>
+<path d="M70 280h286" stroke="#dde2ea"/><text x="26" y="285">0%</text>
+<path d="M70 224h286" stroke="#dde2ea"/><text x="26" y="229">25%</text>
+<path d="M70 168h286" stroke="#dde2ea"/><text x="26" y="173">50%</text>
+<path d="M70 112h286" stroke="#dde2ea"/><text x="26" y="117">75%</text>
+<path d="M70 56h286" stroke="#dde2ea"/><text x="26" y="61">100%</text>
+<text x="118" text-anchor="middle" y="303">low</text>
+<path d="M106 280.0V171.7670194718592" stroke="#136e6c" stroke-width="2"/><circle cx="106" cy="261.3333333333333" r="5" fill="#136e6c"/>
+<text x="212" text-anchor="middle" y="303">moderate</text>
+<path d="M200 225.09322583586237V56.0" stroke="#136e6c" stroke-width="2"/><circle cx="200" cy="130.66666666666669" r="5" fill="#136e6c"/>
+<text x="306" text-anchor="middle" y="303">high</text>
+<path d="M294 170.48386570613218V56.0" stroke="#136e6c" stroke-width="2"/><circle cx="294" cy="80.88888888888891" r="5" fill="#136e6c"/>
+<text x="460" y="32" font-weight="bold">Student depth coverage</text>
+<path d="M460 280h286" stroke="#dde2ea"/><text x="416" y="285">0%</text>
+<path d="M460 224h286" stroke="#dde2ea"/><text x="416" y="229">25%</text>
+<path d="M460 168h286" stroke="#dde2ea"/><text x="416" y="173">50%</text>
+<path d="M460 112h286" stroke="#dde2ea"/><text x="416" y="117">75%</text>
+<path d="M460 56h286" stroke="#dde2ea"/><text x="416" y="61">100%</text>
+<text x="508" text-anchor="middle" y="303">68%</text>
+<path d="M471 127.67999999999998h74" stroke="#23272d" stroke-width="2"/>
+<path d="M496 239.48857310901462V63.64292505034663" stroke="#136e6c" stroke-width="2"/><circle cx="496" cy="120.0" r="5" fill="#136e6c"/>
+<text x="602" text-anchor="middle" y="303">90%</text>
+<path d="M565 78.39999999999998h74" stroke="#23272d" stroke-width="2"/>
+<path d="M590 223.12130205370806V56.0" stroke="#136e6c" stroke-width="2"/><circle cx="590" cy="88.0" r="5" fill="#136e6c"/>
+<text x="696" text-anchor="middle" y="303">95%</text>
+<path d="M659 67.19999999999999h74" stroke="#23272d" stroke-width="2"/>
+<path d="M684 203.30682903850968V56.0" stroke="#136e6c" stroke-width="2"/><circle cx="684" cy="56.0" r="5" fill="#136e6c"/>
+<text x="25" y="345" fill="#136e6c">Archive</text><text x="114" y="345" fill="#6552ae">Simulation</text><text x="220" y="345">95% bounds · Missing points indicate unavailable estimates</text></svg>

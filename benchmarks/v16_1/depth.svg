@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="410" viewBox="0 0 730 410" style="background:white;font:14px sans-serif">
+<title>Depth interval coverage by method and split</title>
+<text x="18" y="25" font-weight="bold">Depth intervals containing the injected value</text>
+<text x="185" y="59">68% nominal</text>
+<text x="18" y="93">validation · student</text>
+<rect x="185" y="80" width="125" height="15" fill="#edf0f5"/><rect x="185" y="80" width="97.2" height="15" fill="#176f68"/><path d="M270.0 76v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="93">78%</text>
+<text x="18" y="128">validation · event</text>
+<rect x="185" y="115" width="125" height="15" fill="#edf0f5"/><rect x="185" y="115" width="97.2" height="15" fill="#176f68"/><path d="M270.0 111v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="128">78%</text>
+<text x="18" y="163">validation · block</text>
+<rect x="185" y="150" width="125" height="15" fill="#edf0f5"/><rect x="185" y="150" width="69.4" height="15" fill="#176f68"/><path d="M270.0 146v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="163">56%</text>
+<text x="18" y="198">validation · hierarchical</text>
+<rect x="185" y="185" width="125" height="15" fill="#edf0f5"/><rect x="185" y="185" width="97.2" height="15" fill="#176f68"/><path d="M270.0 181v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="198">78%</text>
+<text x="18" y="251">holdout · student</text>
+<rect x="185" y="238" width="125" height="15" fill="#edf0f5"/><rect x="185" y="238" width="62.5" height="15" fill="#485daf"/><path d="M270.0 234v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="251">50%</text>
+<text x="18" y="286">holdout · event</text>
+<rect x="185" y="273" width="125" height="15" fill="#edf0f5"/><rect x="185" y="273" width="46.9" height="15" fill="#485daf"/><path d="M270.0 269v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="286">38%</text>
+<text x="18" y="321">holdout · block</text>
+<rect x="185" y="308" width="125" height="15" fill="#edf0f5"/><rect x="185" y="308" width="31.2" height="15" fill="#485daf"/><path d="M270.0 304v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="321">25%</text>
+<text x="18" y="356">holdout · hierarchical</text>
+<rect x="185" y="343" width="125" height="15" fill="#edf0f5"/><rect x="185" y="343" width="62.5" height="15" fill="#485daf"/><path d="M270.0 339v23" stroke="#181d2a" stroke-width="2"/><text x="315" y="356">50%</text>
+<text x="367" y="59">90% nominal</text>
+<rect x="367" y="80" width="125" height="15" fill="#edf0f5"/><rect x="367" y="80" width="111.1" height="15" fill="#176f68"/><path d="M479.5 76v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="93">89%</text>
+<rect x="367" y="115" width="125" height="15" fill="#edf0f5"/><rect x="367" y="115" width="111.1" height="15" fill="#176f68"/><path d="M479.5 111v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="128">89%</text>
+<rect x="367" y="150" width="125" height="15" fill="#edf0f5"/><rect x="367" y="150" width="83.3" height="15" fill="#176f68"/><path d="M479.5 146v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="163">67%</text>
+<rect x="367" y="185" width="125" height="15" fill="#edf0f5"/><rect x="367" y="185" width="125.0" height="15" fill="#176f68"/><path d="M479.5 181v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="198">100%</text>
+<rect x="367" y="238" width="125" height="15" fill="#edf0f5"/><rect x="367" y="238" width="109.4" height="15" fill="#485daf"/><path d="M479.5 234v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="251">88%</text>
+<rect x="367" y="273" width="125" height="15" fill="#edf0f5"/><rect x="367" y="273" width="109.4" height="15" fill="#485daf"/><path d="M479.5 269v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="286">88%</text>
+<rect x="367" y="308" width="125" height="15" fill="#edf0f5"/><rect x="367" y="308" width="31.2" height="15" fill="#485daf"/><path d="M479.5 304v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="321">25%</text>
+<rect x="367" y="343" width="125" height="15" fill="#edf0f5"/><rect x="367" y="343" width="125.0" height="15" fill="#485daf"/><path d="M479.5 339v23" stroke="#181d2a" stroke-width="2"/><text x="497" y="356">100%</text>
+<text x="549" y="59">95% nominal</text>
+<rect x="549" y="80" width="125" height="15" fill="#edf0f5"/><rect x="549" y="80" width="125.0" height="15" fill="#176f68"/><path d="M667.75 76v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="93">100%</text>
+<rect x="549" y="115" width="125" height="15" fill="#edf0f5"/><rect x="549" y="115" width="111.1" height="15" fill="#176f68"/><path d="M667.75 111v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="128">89%</text>
+<rect x="549" y="150" width="125" height="15" fill="#edf0f5"/><rect x="549" y="150" width="83.3" height="15" fill="#176f68"/><path d="M667.75 146v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="163">67%</text>
+<rect x="549" y="185" width="125" height="15" fill="#edf0f5"/><rect x="549" y="185" width="125.0" height="15" fill="#176f68"/><path d="M667.75 181v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="198">100%</text>
+<rect x="549" y="238" width="125" height="15" fill="#edf0f5"/><rect x="549" y="238" width="125.0" height="15" fill="#485daf"/><path d="M667.75 234v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="251">100%</text>
+<rect x="549" y="273" width="125" height="15" fill="#edf0f5"/><rect x="549" y="273" width="125.0" height="15" fill="#485daf"/><path d="M667.75 269v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="286">100%</text>
+<rect x="549" y="308" width="125" height="15" fill="#edf0f5"/><rect x="549" y="308" width="46.9" height="15" fill="#485daf"/><path d="M667.75 304v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="321">38%</text>
+<rect x="549" y="343" width="125" height="15" fill="#edf0f5"/><rect x="549" y="343" width="125.0" height="15" fill="#485daf"/><path d="M667.75 339v23" stroke="#181d2a" stroke-width="2"/><text x="679" y="356">100%</text>
+<text x="18" y="393">Black ticks mark nominal coverage. Counts and denominators appear in the table.</text></svg>

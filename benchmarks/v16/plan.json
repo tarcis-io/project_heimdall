@@ -1,0 +1,11 @@
+{
+  "schema": "16.0",
+  "seed": 160000000,
+  "catalog": [1, 8, 2, 4, 3, 5, 6, 7, 0],
+  "multiple": [20, 21, 22, 23],
+  "injection_hosts": [0, 4],
+  "injections": ["central", "grazing", "shallow", "near_resonance"],
+  "controls": 16,
+  "repeat": ["catalog-1", "catalog-8", "injection-0-shallow", "noise-1"],
+  "automatic_release": false
+}

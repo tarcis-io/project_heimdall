@@ -331,3 +331,47 @@ of a shallow transit survives preprocessing and primary subtraction.
 Its review list has no follow-up or production removal authority.
 Use `make phase153` for the offline experiment and
 `make phase153-report PHASE153_DIR=benchmarks/v15_3` for the pinned audit.
+
+### End-to-end scientific pipeline
+
+[Phase 16](docs/science.md) runs the established search from local FITS
+products through candidate review. The example uses a bundled Kepler
+observation. To process multiple quarters or sectors of the same target,
+pass their paths as additional positional arguments.
+
+```python
+from pathlib import Path
+
+from heimdall.core import ExecutionProfile, ScienceConfig
+from heimdall.worker import run_science, save_science
+
+config = ScienceConfig(ExecutionProfile.STANDARD)
+source = Path("tests/fixtures/kepler/kplr010666592-2009259160929_llc.fits")
+result = run_science(source, config=config)
+print(result.state, result.signals, result.limitations)
+save_science(result, Path("benchmarks/cache/example16.json"))
+```
+
+Use `make phase16` to rerun the offline study and
+`make phase16-report PHASE16_DIR=benchmarks/v16` to rebuild the pinned
+readiness report. The default profile keeps weak-signal experiments
+and Bayesian sampling disabled.
+
+## Phase 16.1 validation
+
+Run `make phase161` for the offline Kepler and TESS study. Use
+`make phase161-resume` to reuse verified trials after an interruption.
+The [validation guide](docs/validation-study.md) explains the independent
+splits, larger study budgets and uncertainty diagnostics. The
+[offline report](benchmarks/v16_1/report.md) records the evidence behind
+each decision. Automatic release remains disabled.
+
+## Phase 16.2 validation campaigns
+
+Use `make phase162` for balanced regression trials or `make phase162-pilot`
+for the independent archive and inference pilot. Both commands resume
+completed work and leave the final holdout sealed. The [campaign guide](docs/certification.md)
+describes populations, costs and interpretation. See the
+[offline results](benchmarks/v16_2/offline/report.md) and
+[pilot results](benchmarks/v16_2/pilot/report.md) for separate engineering
+and scientific readiness decisions.

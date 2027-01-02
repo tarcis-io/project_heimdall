@@ -291,3 +291,53 @@ Each star contributes a native control and ten separate injections on
 the same observations. Resample stars when estimating uncertainty.
 The four repeated observation tests reuse Phase 15.2 products and
 stay outside the independent recovery estimate.
+
+## Phase 16 end-to-end regressions
+
+The [case plan](../../benchmarks/v16/plan.json) reuses single products
+from [v1](../../benchmarks/v1/products.json) and the two-sector and
+two-quarter groups in [v15.2](../../benchmarks/v15_2/products.json).
+Existing files remain unmodified. Injection cases multiply the original
+flux before quality filtering and normalization. The run manifest records
+the archive digest and a separate digest of the actual input rows.
+The noise-only controls use generated observations. Native comparison stars
+can contain signals and are excluded from the synthetic false-alarm rate.
+
+## Phase 16.1 independent stars
+
+The [manifest](../../benchmarks/v16_1/products.json) records the MAST URL,
+target, FITS digest, median absolute successive normalized flux difference
+in ppm and any reference timings for each file under `validation/`.
+The eight Kepler Q2 targets come from the confirmed cumulative KOI query
+above. The eight TESS targets come from the
+[Sector 1 target list](https://tess.mit.edu/wp-content/uploads/all_targets_S001_v1.txt)
+with 8 < Tmag < 11. No TESS catalog labels are assumed. Selection used
+seed 161, excluded previously sampled identifiers and took the first
+eight available products for each mission. The targets span two specific
+observing windows and have different selection functions.
+
+Keep all files for one target together. The
+[prior fixture inventory](../../benchmarks/v16_1/history.json) lists
+mission and catalog identifiers excluded from the new population.
+These 16 stars now serve as regression fixtures. Extended and full
+studies require separate manifests with fresh stars.
+
+## Phase 16.2 independent archive pilot
+
+The [pilot inventory](../../benchmarks/v16_2/products.json) includes two
+Kepler long-cadence products from each of Q3 and Q4 and two TESS two-minute
+products from each of Sectors 2 and 3. Identifiers were sampled with
+seed 162 from the confirmed KOI query above and the MIT
+[Sector 2](https://tess.mit.edu/wp-content/uploads/all_targets_S002_v1.txt)
+and [Sector 3](https://tess.mit.edu/wp-content/uploads/all_targets_S003_v1.txt)
+target lists, restricting TESS magnitude to 7–12. The first two available
+products per window were kept after exclusions. Each inventory entry
+includes the MAST URL, SHA-256, catalog identifier, time window, noise
+proxy and any catalog reference triples. The TESS products have no
+assumed planet labels.
+
+The eight FITS files in `certification/` remain unmodified. The pilot
+uses two stars per split, one per mission. The two final holdout products
+have inventory and integrity checks only. Keep all eight stars outside
+future independent cohorts. The 16 earlier stars under `validation/`
+are now eligible only for development regression in Phase 16.2.

@@ -479,3 +479,69 @@ phase153-report:
 .PHONY: phase153-whitening
 phase153-whitening:
 	uv run --locked python -m benchmarks.weak_whitening "$(PHASE153_DIR)"
+
+# Phase 16 complete FITS-to-report validation against the frozen search.
+PHASE16_DIR ?= benchmarks/cache/phase16
+PHASE16_WORKERS ?= 3
+.PHONY: phase16 phase16-report
+phase16:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.science_trials "$(PHASE16_DIR)" --workers $(PHASE16_WORKERS)
+	$(MAKE) phase16-report
+
+phase16-report:
+	uv run --locked python -m benchmarks.science_report "$(PHASE16_DIR)"
+
+# Phase 16.1 isolated, star-disjoint validation. Larger tiers require fresh data.
+PHASE161_TIER ?= offline
+PHASE161_DIR ?= benchmarks/cache/phase161-$(PHASE161_TIER)
+PHASE161_MANIFEST ?= benchmarks/v16_1/products.json
+PHASE161_WORKERS ?= 4
+.PHONY: phase161 phase161-resume phase161-extended phase161-full phase161-report
+phase161 phase161-resume:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.study_run "$(PHASE161_DIR)" --workers $(PHASE161_WORKERS) --tier "$(PHASE161_TIER)" --manifest "$(PHASE161_MANIFEST)" $(if $(filter phase161-resume,$@),--resume)
+	$(MAKE) phase161-report
+
+phase161-extended phase161-full:
+	$(MAKE) phase161 PHASE161_TIER=$(@:phase161-%=%)
+
+phase161-report:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.study_report "$(PHASE161_DIR)" --manifest "$(PHASE161_MANIFEST)"
+
+# Phase 16.2 separates execution, inference and scoring. Holdout is opt-in.
+PHASE162_TIER ?= offline
+PHASE162_DIR ?= benchmarks/cache/162-$(PHASE162_TIER)
+PHASE162_WORKERS ?= 4
+PHASE162_MANIFEST ?=
+PHASE162_DATA = $(if $(PHASE162_MANIFEST),--manifest "$(PHASE162_MANIFEST)")
+PHASE162_PY = OPENBLAS_NUM_THREADS=1 uv run --locked python -m
+.PHONY: phase162 phase162-pilot phase162-extended phase162-full phase162-archive
+.PHONY: phase162-trials phase162-bayes phase162-sbc phase162-report phase162-holdout
+phase162:
+	$(MAKE) phase162-trials
+	$(MAKE) phase162-bayes
+ifeq ($(PHASE162_TIER),pilot)
+	$(MAKE) phase162-sbc
+endif
+	$(MAKE) phase162-report
+
+phase162-pilot phase162-extended phase162-full:
+	$(MAKE) phase162 PHASE162_TIER=$(@:phase162-%=%)
+
+phase162-archive:
+	$(PHASE162_PY) benchmarks.certify_inputs "$(PHASE162_REQUESTS)" "$(PHASE162_MANIFEST)"
+
+phase162-trials:
+	$(PHASE162_PY) benchmarks.certify_run "$(PHASE162_DIR)" --tier $(PHASE162_TIER) --workers $(PHASE162_WORKERS) $(PHASE162_DATA)
+
+phase162-bayes:
+	OPENBLAS_NUM_THREADS=1 uv run --locked --group reference python -m benchmarks.certify_bayes "$(PHASE162_DIR)" --tier $(PHASE162_TIER) --workers $(PHASE162_WORKERS)
+
+phase162-sbc:
+	$(PHASE162_PY) benchmarks.certify_sbc "$(PHASE162_DIR)" --workers $(PHASE162_WORKERS)
+
+phase162-report:
+	$(PHASE162_PY) benchmarks.certify_report "$(PHASE162_DIR)" $(PHASE162_DATA)
+
+phase162-holdout:
+	$(PHASE162_PY) benchmarks.certify_run "$(PHASE162_DIR)" --tier $(PHASE162_TIER) --workers $(PHASE162_WORKERS) $(PHASE162_DATA) --unseal
+	$(PHASE162_PY) benchmarks.certify_report "$(PHASE162_DIR)" $(PHASE162_DATA) --unseal

@@ -411,3 +411,58 @@ the Phase 15.2 discovery result or the processing pipeline. Benchmark code
 loads observations through the worker and owns the injected ephemerides,
 paired controls, one-to-one scoring and reporting. No service or worker
 behavior changes.
+
+## Phase 16 scientific execution
+
+The existing `Pipeline` and worker `Job` contracts still serve the
+single-detector API. [SciencePipeline](science.md) is the separate
+observation-to-review entry point. It has no dependency on the service,
+worker, benchmark code or reference catalogs.
+
+- `core.science` owns the immutable settings hierarchy, states, stage
+  records, selected signals and portable run contract. It uses the
+  standard library and existing core records.
+- `engine.science` accepts decoded observations or a prepared normalized
+  input. A new journal belongs to each call. The Phase 15 search and
+  recovery functions still own selection, stopping, signal association,
+  residual generation and rollback.
+- `engine.science_pass` implements the residual search protocol. It calls
+  each established algorithm in dependency order. Candidate rank and
+  pass number identify evidence even when a residual branch revisits
+  an earlier iteration. Predictions and sampler evidence remain separate.
+- `worker.science` handles FITS paths, validated snapshot loading, atomic
+  publication and exact-key local result reuse. Paths and cache policy
+  stay outside the numerical engine.
+- `benchmarks.science_inputs`, `science_trials` and `science_report` own
+  the injection recipes, references, direct baseline comparison and
+  scoring. No scoring thresholds are used to promote scientific results.
+
+The service API and its imports are unchanged. The architecture tests
+check all new Python modules and the public imports between packages.
+
+### Phase 16.1 offline validation
+
+Core defines immutable interval measurements and split labels. Engine
+fits calibration scales and checks applicability. Worker publishes
+content-addressed JSON checkpoints. The benchmark owns the labeled data,
+population design, process pool and downstream scoring. Neither the
+production pipeline nor the service imports the study or its reference
+catalogs. The experimental observer temporarily wraps functions in an
+isolated worker process to retain search, fit and inference results for
+scoring. Never run this observer in a threaded service. The standard
+pipeline and its journal remain unchanged.
+
+### Phase 16.2 certification
+
+Core owns the immutable `PopulationGoal` and `Detectability` records. Engine
+computes sensitivity from aligned numerical arrays. Worker reuses the
+existing MAST adapter and atomic checkpoint primitive. Service has no
+dependency on reference labels or calibration experiments.
+
+The `benchmarks.certify_*` modules own the experiment. Input construction
+and inference run independently. The campaign reuses the frozen Phase 16.1
+scorer with a process-local input factory and periodogram observer.
+Capture ends before sensitivity and attribution are calculated. A report
+can be regenerated from the manifest and trial ledgers without invoking
+transit search or sampling. Validation code cannot promote a production
+strategy. The scientific baseline is checked before executing trials.

@@ -1,0 +1,358 @@
+{
+  "baseline_cases": 37,
+  "changed": [],
+  "checks": {
+    "completed": true,
+    "exact_phase15_1": true,
+    "expected_stops": true,
+    "no_noise_follow_up": true,
+    "reproducible": true
+  },
+  "cohorts": {
+    "catalog": {
+      "any_follow": {
+        "hits": 3,
+        "rate": 0.3333333333333333,
+        "total": 9,
+        "wilson95": [
+          0.12058381838691097,
+          0.6457978644196037
+        ]
+      },
+      "any_selected": {
+        "hits": 7,
+        "rate": 0.7777777777777778,
+        "total": 9,
+        "wilson95": [
+          0.4525889691069889,
+          0.9367748928821532
+        ]
+      },
+      "cases": 9,
+      "complete": {
+        "hits": 4,
+        "rate": 0.5714285714285714,
+        "total": 7,
+        "wilson95": [
+          0.2504583645276572,
+          0.8417801447485304
+        ]
+      },
+      "matched": {
+        "hits": 7,
+        "rate": 0.4375,
+        "total": 16,
+        "wilson95": [
+          0.2309865240549235,
+          0.668214436011881
+        ]
+      },
+      "observable": {
+        "excluded": {
+          "outside_grid": 8
+        },
+        "matched": {
+          "hits": 7,
+          "rate": 0.875,
+          "total": 8,
+          "wilson95": [
+            0.5291118177871466,
+            0.9775825085499433
+          ]
+        }
+      },
+      "selected": 16,
+      "unmatched": 9
+    },
+    "injection": {
+      "any_follow": {
+        "hits": 6,
+        "rate": 0.75,
+        "total": 8,
+        "wilson95": [
+          0.40927543031016894,
+          0.928520787247891
+        ]
+      },
+      "any_selected": {
+        "hits": 8,
+        "rate": 1.0,
+        "total": 8,
+        "wilson95": [
+          0.6755924351161198,
+          1
+        ]
+      },
+      "cases": 8,
+      "complete": {
+        "hits": 8,
+        "rate": 1.0,
+        "total": 8,
+        "wilson95": [
+          0.6755924351161198,
+          1
+        ]
+      },
+      "matched": {
+        "hits": 10,
+        "rate": 1.0,
+        "total": 10,
+        "wilson95": [
+          0.7224672001371107,
+          1
+        ]
+      },
+      "observable": {
+        "excluded": {},
+        "matched": {
+          "hits": 10,
+          "rate": 1.0,
+          "total": 10,
+          "wilson95": [
+            0.7224672001371107,
+            1
+          ]
+        }
+      },
+      "selected": 15,
+      "unmatched": 5
+    },
+    "multiple": {
+      "any_follow": {
+        "hits": 3,
+        "rate": 0.75,
+        "total": 4,
+        "wilson95": [
+          0.3006418425824019,
+          0.9544127391902995
+        ]
+      },
+      "any_selected": {
+        "hits": 4,
+        "rate": 1.0,
+        "total": 4,
+        "wilson95": [
+          0.5101091635454027,
+          1
+        ]
+      },
+      "cases": 4,
+      "complete": {
+        "hits": 3,
+        "rate": 0.75,
+        "total": 4,
+        "wilson95": [
+          0.3006418425824019,
+          0.9544127391902995
+        ]
+      },
+      "matched": {
+        "hits": 12,
+        "rate": 0.9230769230769231,
+        "total": 13,
+        "wilson95": [
+          0.6668604907890041,
+          0.9862895787574433
+        ]
+      },
+      "observable": {
+        "excluded": {},
+        "matched": {
+          "hits": 12,
+          "rate": 0.9230769230769231,
+          "total": 13,
+          "wilson95": [
+            0.6668604907890041,
+            0.9862895787574433
+          ]
+        }
+      },
+      "selected": 12,
+      "unmatched": 0
+    },
+    "noise": {
+      "any_follow": {
+        "hits": 0,
+        "rate": 0.0,
+        "total": 16,
+        "wilson95": [
+          0,
+          0.1936076805344365
+        ]
+      },
+      "any_selected": {
+        "hits": 0,
+        "rate": 0.0,
+        "total": 16,
+        "wilson95": [
+          0,
+          0.1936076805344365
+        ]
+      },
+      "cases": 16,
+      "complete": null,
+      "matched": null,
+      "observable": {
+        "excluded": {},
+        "matched": null
+      },
+      "selected": 0,
+      "unmatched": 0
+    }
+  },
+  "config": "deeba35e3c33d48c4cb3cfc1ab166867dd97f6310fea468147dcb7ca76ee60de",
+  "environment": {
+    "packages": {
+      "astropy": "8.0.3",
+      "numpy": "2.6.0",
+      "project-heimdall": "0.1.0",
+      "scipy": "1.18.1"
+    },
+    "python": "3.13.5"
+  },
+  "experiments": 39,
+  "failed_stages": {},
+  "failures": {
+    "hits": 0,
+    "rate": 0.0,
+    "total": 37,
+    "wilson95": [
+      0,
+      0.09405782583720249
+    ]
+  },
+  "injection_matches": 10,
+  "interval_coverage": {
+    "block/0.68": {
+      "hits": 5,
+      "rate": 0.5,
+      "total": 10,
+      "wilson95": [
+        0.23659309051256397,
+        0.7634069094874361
+      ]
+    },
+    "block/0.9": {
+      "hits": 6,
+      "rate": 0.6,
+      "total": 10,
+      "wilson95": [
+        0.3126737697336583,
+        0.8318196702937639
+      ]
+    },
+    "block/0.95": {
+      "hits": 6,
+      "rate": 0.6,
+      "total": 10,
+      "wilson95": [
+        0.3126737697336583,
+        0.8318196702937639
+      ]
+    },
+    "event/0.68": {
+      "hits": 1,
+      "rate": 0.1,
+      "total": 10,
+      "wilson95": [
+        0.017876213095072906,
+        0.4041500267952385
+      ]
+    },
+    "event/0.9": {
+      "hits": 4,
+      "rate": 0.4,
+      "total": 10,
+      "wilson95": [
+        0.16818032970623614,
+        0.6873262302663418
+      ]
+    },
+    "event/0.95": {
+      "hits": 7,
+      "rate": 0.7,
+      "total": 10,
+      "wilson95": [
+        0.3967781474611453,
+        0.8922087325936989
+      ]
+    },
+    "hierarchical/0.68": {
+      "hits": 6,
+      "rate": 0.6,
+      "total": 10,
+      "wilson95": [
+        0.3126737697336583,
+        0.8318196702937639
+      ]
+    },
+    "hierarchical/0.9": {
+      "hits": 6,
+      "rate": 0.6,
+      "total": 10,
+      "wilson95": [
+        0.3126737697336583,
+        0.8318196702937639
+      ]
+    },
+    "hierarchical/0.95": {
+      "hits": 9,
+      "rate": 0.9,
+      "total": 10,
+      "wilson95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ]
+    },
+    "student/0.68": {
+      "hits": 1,
+      "rate": 0.1,
+      "total": 10,
+      "wilson95": [
+        0.017876213095072906,
+        0.4041500267952385
+      ]
+    },
+    "student/0.9": {
+      "hits": 7,
+      "rate": 0.7,
+      "total": 10,
+      "wilson95": [
+        0.3967781474611453,
+        0.8922087325936989
+      ]
+    },
+    "student/0.95": {
+      "hits": 10,
+      "rate": 1.0,
+      "total": 10,
+      "wilson95": [
+        0.7224672001371107,
+        1
+      ]
+    }
+  },
+  "limitations": {
+    "physical_insufficient_support": 4,
+    "physical_iteration_limit": 9,
+    "uncalibrated_measurements": 19
+  },
+  "median_abs_depth_error_ppm": 21.147252186955143,
+  "median_duration_error": 0.12612024567804525,
+  "median_period_error": 8.080353702710763e-05,
+  "release": false,
+  "repeated": 4,
+  "runtime": {
+    "maximum_seconds": 55.42646200500167,
+    "median_seconds": 6.184636753998348,
+    "peak_mib": 217.45703125
+  },
+  "schema": "16.0",
+  "scientific_digest": "cb1e12c2886a316a48c66c5d1b544151ca1291d262db39505c9389426f3bc7b0",
+  "states": {
+    "insufficient_support": 1,
+    "invalid_input": 1,
+    "limited": 19,
+    "no_supported_signal": 18
+  }
+}

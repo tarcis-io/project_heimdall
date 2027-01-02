@@ -1,8 +1,10 @@
 """Public interfaces for numerical processing and detection."""
 
 from .arrays import NumericalCurve
+from .calibration_study import IntervalScale, fit_scales
 from .characterization import characterize_candidates, characterize_transit
 from .contracts import CurveStage, Detector
+from .detectability import measure_injection
 from .detection import (
     BLSDetector,
     ComplementaryDetector,
@@ -136,6 +138,12 @@ from .review import (
     review_candidates,
     review_priorities,
 )
+from .science import (
+    PreparedScience,
+    SciencePipeline,
+    describe_observations,
+    environment,
+)
 from .timing_recovery import (
     LocalTimingFit,
     TimingRecoveryStrategy,
@@ -155,6 +163,9 @@ from .weak import screen_weak, search_weak
 from .weak_depth import Innovations, innovations, local_depth
 
 __all__ = [
+    "measure_injection",
+    "IntervalScale",
+    "fit_scales",
     "AnnularTransit",
     "AsymmetricWeighting",
     "BLSDetector",
@@ -206,6 +217,7 @@ __all__ = [
     "OptionalInference",
     "Pipeline",
     "PosteriorSampler",
+    "PreparedScience",
     "PreservationStrategy",
     "ProfileBaselineEstimator",
     "ProfileEstimators",
@@ -221,6 +233,7 @@ __all__ = [
     "ReviewOrder",
     "RobustLocalRegression",
     "ScaleResult",
+    "SciencePipeline",
     "SignalAssociationStrategy",
     "SignalRemovalStrategy",
     "SignalRemover",
@@ -247,9 +260,11 @@ __all__ = [
     "calibrate_depth",
     "characterize_candidates",
     "characterize_transit",
+    "describe_observations",
     "detrend_scales",
     "discover_transits",
     "efficiencies",
+    "environment",
     "evaluate_detrending",
     "fit_candidates",
     "fit_ephemeris",

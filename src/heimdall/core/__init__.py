@@ -1,6 +1,7 @@
 """Public domain types and interfaces."""
 
 from .calibration import CalibrationProfile
+from .calibration_study import IntervalObservation, StudySplit
 from .characterization import (
     CandidateCharacterizations,
     PosteriorState,
@@ -8,6 +9,7 @@ from .characterization import (
     TransitContacts,
     TransitPrediction,
 )
+from .detectability import Detectability, PopulationGoal
 from .detection import (
     BLSConfig,
     DetectionPeak,
@@ -232,6 +234,17 @@ from .review import (
     ScientificReview,
     Severity,
 )
+from .science import (
+    ExecutionProfile,
+    PreparationConfig,
+    ScienceConfig,
+    ScienceResult,
+    ScienceSignal,
+    ScienceStage,
+    ScienceState,
+    canonical,
+    digest,
+)
 from .settings import Settings
 from .signal_transfer import SignalTransferDiagnostics
 from .significance import (
@@ -293,6 +306,10 @@ from .vetting_calibration import (
 from .weak import LocalDepth, WeakCalibration, WeakPeak, WeakSearch, WeakSearchConfig
 
 __all__ = [
+    "Detectability",
+    "PopulationGoal",
+    "IntervalObservation",
+    "StudySplit",
     "AdaptiveBin",
     "AdaptiveEvent",
     "AdaptiveProfile",
@@ -358,6 +375,7 @@ __all__ = [
     "EvidencePath",
     "EvidenceState",
     "ExecutionMetadata",
+    "ExecutionProfile",
     "ExposureMode",
     "Finding",
     "FitChanges",
@@ -432,6 +450,7 @@ __all__ = [
     "PosteriorState",
     "PosteriorSummary",
     "PredictiveCurve",
+    "PreparationConfig",
     "PriorComparison",
     "PriorityPolicy",
     "PrioritySource",
@@ -474,6 +493,11 @@ __all__ = [
     "ReviewedCandidate",
     "SamplerConfig",
     "ScanKind",
+    "ScienceConfig",
+    "ScienceResult",
+    "ScienceSignal",
+    "ScienceStage",
+    "ScienceState",
     "ScientificMeasurement",
     "ScientificReview",
     "SearchIteration",
@@ -535,4 +559,6 @@ __all__ = [
     "WeightedEstimate",
     "WindowAudit",
     "WindowSupport",
+    "canonical",
+    "digest",
 ]
