@@ -1,0 +1,7 @@
+{
+ "version":"15.1","seed":15100000,
+ "counts":{"shallow":400,"noise":500,"pair":200,"three":200,"four":100,"holdout":400,"native":10,"quarters":2,"single_control":2},
+ "minimum":{"double":0.90,"triple":0.80,"shallow":0.93,"secondary":0.80,"red_secondary":0.70,"injection":0.85,"grazing":0.70,"purity":0.98,"preserved":1.0},
+ "maximum":{"null_follow":0.05,"duplicates":0.02,"attenuated":0.10,"unsafe":0},
+ "automatic_release":false
+}

@@ -217,4 +217,4 @@ used roughly 3.3–3.8 times the single-pass CPU time on this machine.
 **Keep automatic release disabled.** Retain ambiguous groups, shallow
 signals, binary flags and failed removals for human inspection. The
 iteration budget, selection threshold and conditional uncertainty model
-limit interpretation. Phase 16 remains deferred.
+limit interpretation. [Phase 15.1](system-recovery.md) adds opt-in recovery and original-curve checks.

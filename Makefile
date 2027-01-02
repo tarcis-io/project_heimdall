@@ -438,3 +438,27 @@ phase15-report:
 .PHONY: phase15-cost
 phase15-cost:
 	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.multisignal_cost "$(PHASE15_DIR)"
+
+# Phase 15.1 paired adaptive recovery, fresh stars and bounded beam comparison.
+PHASE151_DIR ?= benchmarks/cache/phase151
+PHASE151_WORKERS ?= 4
+.PHONY: phase151 phase151-report
+phase151:
+	mkdir -p "$(PHASE151_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.system_trials --workers $(PHASE151_WORKERS) > "$(PHASE151_DIR)/trials.jsonl"
+	$(MAKE) phase151-report
+
+phase151-report:
+	uv run --locked python -m benchmarks.system_report "$(PHASE151_DIR)"
+
+# Phase 15.2 independent shape scans and paired signal-transfer diagnostics.
+PHASE152_DIR ?= benchmarks/cache/phase152
+PHASE152_WORKERS ?= 4
+.PHONY: phase152 phase152-report
+phase152:
+	mkdir -p "$(PHASE152_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.discovery_trials --workers $(PHASE152_WORKERS) > "$(PHASE152_DIR)/trials.jsonl"
+	$(MAKE) phase152-report
+
+phase152-report:
+	uv run --locked python -m benchmarks.discovery_report "$(PHASE152_DIR)"

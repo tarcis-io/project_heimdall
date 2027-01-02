@@ -239,3 +239,41 @@ Durations are in hours. Only the scorer uses these ephemerides. A single
 quarter may provide too little evidence to recover some catalog signals.
 The separate injection and binary trials reuse the
 [Phase 14.2 product list](../../benchmarks/v14_2/products.json).
+
+## Phase 15.1 independent and multi-quarter observations
+
+[The manifest](../../benchmarks/v15_1/products.json) records product paths,
+MAST URLs, SHA-256 digests, target IDs and timing references. The first
+ten entries are eight Kepler Q2 and two TESS stars held out from the
+Phase 14.2 and 15 populations. The next two join existing Kepler-24
+and Kepler-80 Q2 products with Q3. The final two reuse unmodified
+Kepler-17 and Kepler-6 Q2 products as single-planet controls.
+
+Kepler timings follow the cumulative KOI query above. TESS references
+use the [NASA Exoplanet Archive planetary systems table](https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html)
+with the following query.
+
+```sql
+select pl_name, tic_id, pl_orbper, pl_tranmid, pl_trandur
+from ps where default_flag = 1 and hostname in ('TOI-270', 'TOI-125')
+```
+
+The reference tuples contain period in days, midpoint in BJD TDB and
+duration in hours. Only periods in the 0.7–15 day search interval
+contribute to scoring. The TOI-125 reference set therefore excludes
+its longer-period planet. Native catalog trials use these references.
+Injection trials score only the newly injected transit.
+
+## Phase 15.2 discovery observations
+
+The [Phase 15.2 manifest](../../benchmarks/v15_2/products.json) pins
+22 additional unmodified MAST products in `discovery/`. Each product has
+an archive URL and SHA-256 digest. Entries 1–20 are ten Kepler Q2 and
+ten TESS light curves on stars distinct from the Phase 14.2 through
+15.1 samples. Each contributes three central and three grazing injections,
+plus a run on the unmodified flux. The remaining entries join two
+sectors for TOI-125 and TOI-270, and reuse the two-quarter Kepler-24
+and Kepler-80 samples. References for these comparisons come from the
+[Phase 15.1 manifest](../../benchmarks/v15_1/products.json). They never
+enter the search. The worker verifies block lengths and raw FITS
+checksums, including products with CHECKSUM but no DATASUM.

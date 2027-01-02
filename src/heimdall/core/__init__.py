@@ -111,6 +111,15 @@ from .models import (
     LightCurve,
     NormalizedLightCurve,
 )
+from .morphology_detection import (
+    CombinedCalibration,
+    DiscoveryResult,
+    FusedCandidate,
+    MorphologyPeak,
+    MorphologySearch,
+    MorphologySearchConfig,
+    TransitShape,
+)
 from .multisignal import (
     MultiSignalConfig,
     MultiSignalResult,
@@ -224,6 +233,7 @@ from .review import (
     Severity,
 )
 from .settings import Settings
+from .signal_transfer import SignalTransferDiagnostics
 from .significance import (
     Association,
     CandidateBudget,
@@ -235,6 +245,13 @@ from .significance import (
     RankedSearch,
     RankingConfig,
     Statistic,
+)
+from .system_recovery import (
+    AdaptiveSearchConfig,
+    ResidualBranch,
+    SignalSupportAssessment,
+    SystemReassessment,
+    SystemRecoveryResult,
 )
 from .timing_recovery import (
     Alignment,
@@ -279,6 +296,7 @@ __all__ = [
     "AdaptiveEvent",
     "AdaptiveProfile",
     "AdaptiveProfileConfig",
+    "AdaptiveSearchConfig",
     "AlgorithmIdentity",
     "Alignment",
     "AlignmentDiagnostics",
@@ -307,6 +325,7 @@ __all__ = [
     "ChainDiagnostics",
     "ChainProfile",
     "CircularTransit",
+    "CombinedCalibration",
     "Comparison",
     "ConstraintState",
     "Coordinates",
@@ -318,6 +337,7 @@ __all__ = [
     "DetectionPeak",
     "DetectionResult",
     "Diagnostics",
+    "DiscoveryResult",
     "DurationNoise",
     "EclipseEvent",
     "EligibilityAssessment",
@@ -347,6 +367,7 @@ __all__ = [
     "FoldSource",
     "FoldedTransit",
     "FollowUpAssessment",
+    "FusedCandidate",
     "GeometryChart",
     "GeometryDiagnostics",
     "GeometryOutcome",
@@ -373,6 +394,9 @@ __all__ = [
     "Mixing",
     "ModelingAssessment",
     "Morphology",
+    "MorphologyPeak",
+    "MorphologySearch",
+    "MorphologySearchConfig",
     "MultiSignalConfig",
     "MultiSignalResult",
     "NestedRun",
@@ -436,6 +460,7 @@ __all__ = [
     "Rejection",
     "Reliability",
     "RemovalMode",
+    "ResidualBranch",
     "ResidualDiagnostics",
     "RetryableError",
     "ReviewDecision",
@@ -464,6 +489,8 @@ __all__ = [
     "SignalRelation",
     "SignalRemovalConfig",
     "SignalRemovalResult",
+    "SignalSupportAssessment",
+    "SignalTransferDiagnostics",
     "Stability",
     "StageMeasurement",
     "Statistic",
@@ -472,6 +499,8 @@ __all__ = [
     "StrategyConfig",
     "StrategyResult",
     "StrategyWindow",
+    "SystemReassessment",
+    "SystemRecoveryResult",
     "Target",
     "TimingAlternative",
     "TimingCalibration",
@@ -486,6 +515,7 @@ __all__ = [
     "TransitContacts",
     "TransitPrediction",
     "TransitProfile",
+    "TransitShape",
     "TransitWindow",
     "TrendEstimate",
     "UmbrellaConfig",

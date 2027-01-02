@@ -304,3 +304,21 @@ Each pass records the full review, links to earlier signals, residual
 diagnostics and the reason for stopping. Run `make phase15` for the
 [offline benchmark](benchmarks/v15/report.json). Complete-system
 selection remains below target. Treat the output as a human review aid.
+
+### Adaptive system recovery
+
+[Phase 15.1](docs/system-recovery.md) adds `recover_system` for a saved
+Phase 15 result and `search_adaptive` for a fresh normalized curve.
+It preserves the original selections and separately measures weak,
+repeatable events, removal support and follow-up eligibility. Use
+`make phase151` for the full paired benchmark or `make phase151-report
+PHASE151_DIR=benchmarks/v15_1` to rebuild the pinned audit offline.
+
+### Shape-aware discovery and depth transfer
+
+[Phase 15.2](docs/discovery.md) adds an optional exposure-integrated
+search on the original light curve and the last accepted residual.
+`discover_transits` retains the Phase 15.1 selections and records additional
+review candidates separately. Run `make phase152` for the paired experiment
+or `make phase152-report PHASE152_DIR=benchmarks/v15_2` to rebuild the
+pinned report. No search result automatically triggers follow-up.

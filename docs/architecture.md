@@ -379,3 +379,25 @@ Each accepted residual becomes a new normalized input. The original
 observation, source row mapping and earlier assessments remain accessible.
 Benchmark code alone reads catalog labels and evaluates recovery. FITS
 decoding stays in the worker. The service has no new execution path.
+
+[Phase 15.1](system-recovery.md) uses frozen contracts in
+`core.system_recovery`. Inside `engine.multisignal`, `support` measures
+evidence and independent original-curve contrasts, `exploration`
+evaluates bounded residual alternatives, and `recovery` combines their
+proposals with the preserved Phase 15 selections. A detection-only
+proposal cannot initiate a removal through the default support strategy.
+The result retains its baseline, so previous signal positions, residual
+snapshots and follow-up decisions remain accessible. The benchmark
+layer owns all reference matching, star splits and fixture loading.
+Service and worker imports are unchanged.
+
+[Phase 15.2](discovery.md) defines immutable shape, calibration and
+discovery records in `core.morphology_detection` and transfer measurements
+in `core.signal_transfer`. The numerical templates and folded search
+live under `engine.detection`. The `engine.discovery` module joins
+their evidence with the Phase 15.1 result and checks the original curve.
+`engine.multisignal.preservation` fits simultaneous conditional depths
+and evaluates matched sets of cadences. Only the benchmark layer uses
+reference timing and counterfactual injections. The worker still decodes
+FITS products. There is no automatic removal or service submission from
+a complementary detection.
