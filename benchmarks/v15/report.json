@@ -1,0 +1,5373 @@
+{
+  "cohorts": {
+    "binary": {
+      "accepted": {
+        "mask": 10
+      },
+      "associations": {
+        "ambiguous": 3,
+        "harmonic": 3,
+        "independent": 27
+      },
+      "extra_follow": 1,
+      "follow": {
+        "hits": 1,
+        "rate": 0.1,
+        "total": 10,
+        "wilson95": [
+          0.017876213095072906,
+          0.4041500267952385
+        ]
+      },
+      "passes": 20,
+      "selected": {
+        "hits": 9,
+        "rate": 0.9,
+        "total": 10,
+        "wilson95": [
+          0.5958499732047615,
+          0.9821237869049271
+        ]
+      },
+      "stops": {
+        "insufficient_support": 5,
+        "iteration_budget": 1,
+        "no_independent_signal": 2,
+        "no_supported_signal": 2
+      },
+      "trials": 10,
+      "unmatched_follow": 1
+    },
+    "catalog": {
+      "accepted": {
+        "mask": 5,
+        "physical": 1
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.1,
+          "total": 10,
+          "wilson95": [
+            0.017876213095072906,
+            0.4041500267952385
+          ]
+        },
+        "signals": {
+          "hits": 21,
+          "rate": 0.5384615384615384,
+          "total": 39,
+          "wilson95": [
+            0.3856944827051576,
+            0.6843311439327215
+          ]
+        }
+      },
+      "associations": {
+        "independent": 27
+      },
+      "extra_follow": 2,
+      "first": {
+        "complete": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 10,
+          "wilson95": [
+            0,
+            0.2775327998628892
+          ]
+        },
+        "signals": {
+          "hits": 19,
+          "rate": 0.48717948717948717,
+          "total": 39,
+          "wilson95": [
+            0.3386517532986201,
+            0.6380063711554202
+          ]
+        }
+      },
+      "follow": {
+        "hits": 3,
+        "rate": 0.3,
+        "total": 10,
+        "wilson95": [
+          0.10779126740630103,
+          0.6032218525388546
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 10,
+          "wilson95": [
+            0,
+            0.2775327998628892
+          ]
+        },
+        "signals": {
+          "hits": 7,
+          "rate": 0.1794871794871795,
+          "total": 39,
+          "wilson95": [
+            0.08977265473219113,
+            0.3266804566188162
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 5,
+        "rate": 0.1282051282051282,
+        "total": 39,
+        "wilson95": [
+          0.05602817536971394,
+          0.2670574337974545
+        ]
+      },
+      "median_epoch_error_durations": 0.027229670898149105,
+      "missing_selected": 13,
+      "new_groups": 2,
+      "new_selected": 1,
+      "passes": 16,
+      "residual_matches": 4,
+      "selected": {
+        "hits": 3,
+        "rate": 0.3,
+        "total": 10,
+        "wilson95": [
+          0.10779126740630103,
+          0.6032218525388546
+        ]
+      },
+      "stops": {
+        "iteration_budget": 1,
+        "no_supported_signal": 9
+      },
+      "trials": 10,
+      "unmatched_follow": 0
+    },
+    "double": {
+      "accepted": {
+        "mask": 437,
+        "physical": 102
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 300,
+          "rate": 1.0,
+          "total": 300,
+          "wilson95": [
+            0.987357028775454,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 600,
+          "rate": 1.0,
+          "total": 600,
+          "wilson95": [
+            0.9936382989862993,
+            0.9999999999999998
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 23,
+        "duplicate": 3,
+        "harmonic": 9,
+        "independent": 2299
+      },
+      "extra_follow": 164,
+      "first": {
+        "complete": {
+          "hits": 11,
+          "rate": 0.03666666666666667,
+          "total": 300,
+          "wilson95": [
+            0.02059530516285303,
+            0.06445384817189297
+          ]
+        },
+        "signals": {
+          "hits": 311,
+          "rate": 0.5183333333333333,
+          "total": 600,
+          "wilson95": [
+            0.4783632127417293,
+            0.558070191554435
+          ]
+        }
+      },
+      "follow": {
+        "hits": 241,
+        "rate": 0.8033333333333333,
+        "total": 300,
+        "wilson95": [
+          0.7546412316550143,
+          0.8443553658020944
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 238,
+          "rate": 0.7933333333333333,
+          "total": 300,
+          "wilson95": [
+            0.7439449832440249,
+            0.8353044736375747
+          ]
+        },
+        "signals": {
+          "hits": 538,
+          "rate": 0.8966666666666666,
+          "total": 600,
+          "wilson95": [
+            0.869733872677243,
+            0.9185525111852209
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 372,
+        "rate": 0.62,
+        "total": 600,
+        "wilson95": [
+          0.5805145150370474,
+          0.6579586767196643
+        ]
+      },
+      "median_epoch_error_durations": 0.010658634931222478,
+      "missing_selected": 6,
+      "new_groups": 289,
+      "new_selected": 233,
+      "passes": 839,
+      "residual_matches": 238,
+      "secondary": {
+        "hits": 238,
+        "rate": 0.7933333333333333,
+        "total": 300,
+        "wilson95": [
+          0.7439449832440249,
+          0.8353044736375747
+        ]
+      },
+      "selected": {
+        "hits": 300,
+        "rate": 1.0,
+        "total": 300,
+        "wilson95": [
+          0.987357028775454,
+          1
+        ]
+      },
+      "stops": {
+        "no_independent_signal": 1,
+        "no_supported_signal": 299
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 46,
+          "rate": 0.15488215488215487,
+          "total": 297,
+          "wilson95": [
+            0.11816954981119536,
+            0.2004084121372508
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 105,
+          "rate": 0.35353535353535354,
+          "total": 297,
+          "wilson95": [
+            0.3013515270227395,
+            0.4094596080480645
+          ]
+        },
+        "measured": 297,
+        "median_attenuation": 0.0,
+        "signed": -0.0062901975206428595
+      },
+      "trials": 300,
+      "unmatched_follow": 0
+    },
+    "injection": {
+      "accepted": {
+        "mask": 577,
+        "physical": 115
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 360,
+          "rate": 0.9,
+          "total": 400,
+          "wilson95": [
+            0.8666894236725972,
+            0.9257007408599657
+          ]
+        },
+        "signals": {
+          "hits": 360,
+          "rate": 0.9,
+          "total": 400,
+          "wilson95": [
+            0.8666894236725972,
+            0.9257007408599657
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 58,
+        "duplicate": 17,
+        "harmonic": 106,
+        "independent": 2792
+      },
+      "extra_follow": 218,
+      "first": {
+        "complete": {
+          "hits": 216,
+          "rate": 0.54,
+          "total": 400,
+          "wilson95": [
+            0.4910088233247585,
+            0.5882301931284978
+          ]
+        },
+        "signals": {
+          "hits": 216,
+          "rate": 0.54,
+          "total": 400,
+          "wilson95": [
+            0.4910088233247585,
+            0.5882301931284978
+          ]
+        }
+      },
+      "follow": {
+        "hits": 344,
+        "rate": 0.86,
+        "total": 400,
+        "wilson95": [
+          0.8225607694538968,
+          0.8905903786254098
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 327,
+          "rate": 0.8175,
+          "total": 400,
+          "wilson95": [
+            0.7766870404912806,
+            0.8522726526064411
+          ]
+        },
+        "signals": {
+          "hits": 327,
+          "rate": 0.8175,
+          "total": 400,
+          "wilson95": [
+            0.7766870404912806,
+            0.8522726526064411
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 245,
+        "rate": 0.6125,
+        "total": 400,
+        "wilson95": [
+          0.5639027294469315,
+          0.6589570043278518
+        ]
+      },
+      "median_epoch_error_durations": 0.009199862277755317,
+      "missing_selected": 10,
+      "new_groups": 144,
+      "new_selected": 121,
+      "passes": 1092,
+      "residual_matches": 191,
+      "selected": {
+        "hits": 394,
+        "rate": 0.985,
+        "total": 400,
+        "wilson95": [
+          0.9676653664151732,
+          0.9931077080805591
+        ]
+      },
+      "stops": {
+        "iteration_budget": 77,
+        "no_independent_signal": 12,
+        "no_supported_signal": 304,
+        "unreliable_removal": 7
+      },
+      "trials": 400,
+      "unmatched_follow": 239
+    },
+    "null": {
+      "accepted": {},
+      "associations": {},
+      "extra_follow": 0,
+      "follow": {
+        "hits": 0,
+        "rate": 0.0,
+        "total": 500,
+        "wilson95": [
+          0,
+          0.007624340461552241
+        ]
+      },
+      "passes": 500,
+      "selected": {
+        "hits": 0,
+        "rate": 0.0,
+        "total": 500,
+        "wilson95": [
+          0,
+          0.007624340461552241
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 500
+      },
+      "trials": 500,
+      "unmatched_follow": 0
+    },
+    "single": {
+      "accepted": {
+        "mask": 302,
+        "physical": 54
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 399,
+          "rate": 0.9975,
+          "total": 400,
+          "wilson95": [
+            0.9859767149241766,
+            0.9995585522131983
+          ]
+        },
+        "signals": {
+          "hits": 399,
+          "rate": 0.9975,
+          "total": 400,
+          "wilson95": [
+            0.9859767149241766,
+            0.9995585522131983
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 7,
+        "duplicate": 3,
+        "harmonic": 2,
+        "independent": 1056
+      },
+      "extra_follow": 0,
+      "first": {
+        "complete": {
+          "hits": 399,
+          "rate": 0.9975,
+          "total": 400,
+          "wilson95": [
+            0.9859767149241766,
+            0.9995585522131983
+          ]
+        },
+        "signals": {
+          "hits": 399,
+          "rate": 0.9975,
+          "total": 400,
+          "wilson95": [
+            0.9859767149241766,
+            0.9995585522131983
+          ]
+        }
+      },
+      "follow": {
+        "hits": 286,
+        "rate": 0.715,
+        "total": 400,
+        "wilson95": [
+          0.6688804833361409,
+          0.7570292301001116
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 356,
+          "rate": 0.89,
+          "total": 400,
+          "wilson95": [
+            0.8555490895383555,
+            0.9170313208808932
+          ]
+        },
+        "signals": {
+          "hits": 356,
+          "rate": 0.89,
+          "total": 400,
+          "wilson95": [
+            0.8555490895383555,
+            0.9170313208808932
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 286,
+        "rate": 0.715,
+        "total": 400,
+        "wilson95": [
+          0.6688804833361409,
+          0.7570292301001116
+        ]
+      },
+      "median_epoch_error_durations": 0.015448137766426926,
+      "missing_selected": 44,
+      "new_groups": 0,
+      "new_selected": 1,
+      "passes": 756,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 356,
+        "rate": 0.89,
+        "total": 400,
+        "wilson95": [
+          0.8555490895383555,
+          0.9170313208808932
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 400
+      },
+      "trials": 400,
+      "unmatched_follow": 0
+    },
+    "triple": {
+      "accepted": {
+        "mask": 335,
+        "physical": 44
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 183,
+          "rate": 0.915,
+          "total": 200,
+          "wilson95": [
+            0.8681041292843443,
+            0.9462542498225244
+          ]
+        },
+        "signals": {
+          "hits": 583,
+          "rate": 0.9716666666666667,
+          "total": 600,
+          "wilson95": [
+            0.9550960688718937,
+            0.982236059838515
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 13,
+        "harmonic": 3,
+        "independent": 1658
+      },
+      "extra_follow": 108,
+      "first": {
+        "complete": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 200,
+          "wilson95": [
+            0,
+            0.018845326377266575
+          ]
+        },
+        "signals": {
+          "hits": 206,
+          "rate": 0.3433333333333333,
+          "total": 600,
+          "wilson95": [
+            0.30644498721602165,
+            0.38221501243493794
+          ]
+        }
+      },
+      "follow": {
+        "hits": 171,
+        "rate": 0.855,
+        "total": 200,
+        "wilson95": [
+          0.7995133246921848,
+          0.8971064935799559
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 108,
+          "rate": 0.54,
+          "total": 200,
+          "wilson95": [
+            0.47082289188953336,
+            0.6076694820002853
+          ]
+        },
+        "signals": {
+          "hits": 487,
+          "rate": 0.8116666666666666,
+          "total": 600,
+          "wilson95": [
+            0.7784364474063096,
+            0.8409314256284837
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 270,
+        "rate": 0.45,
+        "total": 600,
+        "wilson95": [
+          0.4106365757675139,
+          0.48999959433385615
+        ]
+      },
+      "median_epoch_error_durations": 0.013897646679387868,
+      "missing_selected": 5,
+      "new_groups": 377,
+      "new_selected": 286,
+      "passes": 579,
+      "residual_matches": 287,
+      "secondary": {
+        "hits": 143,
+        "rate": 0.715,
+        "total": 200,
+        "wilson95": [
+          0.6488465397039482,
+          0.7730499699538271
+        ]
+      },
+      "selected": {
+        "hits": 200,
+        "rate": 1.0,
+        "total": 200,
+        "wilson95": [
+          0.9811546736227335,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 110,
+        "no_independent_signal": 2,
+        "no_supported_signal": 88
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 36,
+          "rate": 0.18274111675126903,
+          "total": 197,
+          "wilson95": [
+            0.13501938186228982,
+            0.2425991599767403
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 86,
+          "rate": 0.4365482233502538,
+          "total": 197,
+          "wilson95": [
+            0.36916031373628416,
+            0.5063633946315219
+          ]
+        },
+        "measured": 197,
+        "median_attenuation": 0.0,
+        "signed": -0.005454983467455543
+      },
+      "trials": 200,
+      "unmatched_follow": 1
+    }
+  },
+  "combined_systems": {
+    "accepted": {
+      "mask": 772,
+      "physical": 146
+    },
+    "any_rank": {
+      "complete": {
+        "hits": 483,
+        "rate": 0.966,
+        "total": 500,
+        "wilson95": [
+          0.9462286344983656,
+          0.9786654801914678
+        ]
+      },
+      "signals": {
+        "hits": 1183,
+        "rate": 0.9858333333333333,
+        "total": 1200,
+        "wilson95": [
+          0.9774296573223678,
+          0.9911364204253084
+        ]
+      }
+    },
+    "associations": {
+      "ambiguous": 36,
+      "duplicate": 3,
+      "harmonic": 12,
+      "independent": 3957
+    },
+    "extra_follow": 272,
+    "first": {
+      "complete": {
+        "hits": 11,
+        "rate": 0.022,
+        "total": 500,
+        "wilson95": [
+          0.012328008269927578,
+          0.03896086121131637
+        ]
+      },
+      "signals": {
+        "hits": 517,
+        "rate": 0.43083333333333335,
+        "total": 1200,
+        "wilson95": [
+          0.4030802523943794,
+          0.45902783602233227
+        ]
+      }
+    },
+    "follow": {
+      "hits": 412,
+      "rate": 0.824,
+      "total": 500,
+      "wilson95": [
+        0.78818582871064,
+        0.8548735986702741
+      ]
+    },
+    "matched": {
+      "complete": {
+        "hits": 346,
+        "rate": 0.692,
+        "total": 500,
+        "wilson95": [
+          0.6501980013173226,
+          0.7308742519454412
+        ]
+      },
+      "signals": {
+        "hits": 1025,
+        "rate": 0.8541666666666666,
+        "total": 1200,
+        "wilson95": [
+          0.8330673613353964,
+          0.8730056799043333
+        ]
+      }
+    },
+    "matched_follow": {
+      "hits": 642,
+      "rate": 0.535,
+      "total": 1200,
+      "wilson95": [
+        0.5067129064017546,
+        0.5630637235560539
+      ]
+    },
+    "median_epoch_error_durations": 0.012026132469870263,
+    "missing_selected": 11,
+    "new_groups": 666,
+    "new_selected": 519,
+    "passes": 1418,
+    "residual_matches": 525,
+    "secondary": {
+      "hits": 381,
+      "rate": 0.762,
+      "total": 500,
+      "wilson95": [
+        0.7227638647789387,
+        0.7972409808192079
+      ]
+    },
+    "selected": {
+      "hits": 500,
+      "rate": 1.0,
+      "total": 500,
+      "wilson95": [
+        0.9923756595384478,
+        1
+      ]
+    },
+    "stops": {
+      "iteration_budget": 110,
+      "no_independent_signal": 3,
+      "no_supported_signal": 387
+    },
+    "transfer": {
+      "above_five_percent": {
+        "hits": 82,
+        "rate": 0.1659919028340081,
+        "total": 494,
+        "wilson95": [
+          0.13578403235330905,
+          0.201354339405209
+        ]
+      },
+      "lost_fraction": 0.0,
+      "lost_support": {
+        "hits": 191,
+        "rate": 0.3866396761133603,
+        "total": 494,
+        "wilson95": [
+          0.3447281245200585,
+          0.43030065619798397
+        ]
+      },
+      "measured": 494,
+      "median_attenuation": 0.0,
+      "signed": -0.005514578473235221
+    },
+    "trials": 500,
+    "unmatched_follow": 1
+  },
+  "gates": {
+    "baseline": true,
+    "double": false,
+    "duplicates": true,
+    "grazing_injection": true,
+    "injection": true,
+    "median_attenuation": true,
+    "null_follow": true,
+    "preservation": true,
+    "shallow": false,
+    "triple": false,
+    "unsupported": true
+  },
+  "metrics": {
+    "baseline": 1.0,
+    "double": 0.7933333333333333,
+    "duplicates": 0.0,
+    "grazing_injection": 0.64,
+    "injection": 0.8175,
+    "median_attenuation": 0.0,
+    "null_follow": 0.0,
+    "preservation": 1.0,
+    "shallow": 0.56,
+    "triple": 0.54,
+    "unsupported": 0
+  },
+  "paired": {
+    "box": {
+      "accepted": {
+        "box": 39
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 23,
+          "rate": 0.9583333333333334,
+          "total": 24,
+          "wilson95": [
+            0.7975819352134407,
+            0.9926065438344943
+          ]
+        },
+        "signals": {
+          "hits": 47,
+          "rate": 0.9791666666666666,
+          "total": 48,
+          "wilson95": [
+            0.8910078200474814,
+            0.9963128890224893
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 4,
+        "duplicate": 30,
+        "harmonic": 42,
+        "independent": 86
+      },
+      "extra_follow": 9,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.041666666666666664,
+          "total": 24,
+          "wilson95": [
+            0.007393456165505777,
+            0.2024180647865594
+          ]
+        },
+        "signals": {
+          "hits": 25,
+          "rate": 0.5208333333333334,
+          "total": 48,
+          "wilson95": [
+            0.38329232303342803,
+            0.6552868382304837
+          ]
+        }
+      },
+      "follow": {
+        "hits": 19,
+        "rate": 0.7916666666666666,
+        "total": 24,
+        "wilson95": [
+          0.5952954674681135,
+          0.9075517464714816
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 15,
+          "rate": 0.625,
+          "total": 24,
+          "wilson95": [
+            0.4270996244267428,
+            0.7884063244045123
+          ]
+        },
+        "signals": {
+          "hits": 39,
+          "rate": 0.8125,
+          "total": 48,
+          "wilson95": [
+            0.680601328507153,
+            0.8980860904515234
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 26,
+        "rate": 0.5416666666666666,
+        "total": 48,
+        "wilson95": [
+          0.4029107454564981,
+          0.6742475770713254
+        ]
+      },
+      "median_epoch_error_durations": 0.011916820638108925,
+      "missing_selected": 0,
+      "new_groups": 22,
+      "new_selected": 14,
+      "passes": 63,
+      "residual_matches": 15,
+      "secondary": {
+        "hits": 15,
+        "rate": 0.625,
+        "total": 24,
+        "wilson95": [
+          0.4270996244267428,
+          0.7884063244045123
+        ]
+      },
+      "selected": {
+        "hits": 24,
+        "rate": 1.0,
+        "total": 24,
+        "wilson95": [
+          0.8620237953250198,
+          1
+        ]
+      },
+      "stops": {
+        "no_independent_signal": 23,
+        "no_supported_signal": 1
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 2,
+          "rate": 0.08333333333333333,
+          "total": 24,
+          "wilson95": [
+            0.023158815297043344,
+            0.2584880219321068
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 24,
+          "wilson95": [
+            0,
+            0.1379762046749802
+          ]
+        },
+        "measured": 24,
+        "median_attenuation": 0.0,
+        "signed": -0.008825895029980213
+      },
+      "trials": 24,
+      "unmatched_follow": 0
+    },
+    "hybrid": {
+      "accepted": {
+        "mask": 34,
+        "physical": 9
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 24,
+          "rate": 1.0,
+          "total": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 48,
+          "rate": 1.0,
+          "total": 48,
+          "wilson95": [
+            0.9258998703338824,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 2,
+        "harmonic": 1,
+        "independent": 183
+      },
+      "extra_follow": 11,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.041666666666666664,
+          "total": 24,
+          "wilson95": [
+            0.007393456165505777,
+            0.2024180647865594
+          ]
+        },
+        "signals": {
+          "hits": 25,
+          "rate": 0.5208333333333334,
+          "total": 48,
+          "wilson95": [
+            0.38329232303342803,
+            0.6552868382304837
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 0.8333333333333334,
+        "total": 24,
+        "wilson95": [
+          0.6414692935030094,
+          0.9332132367136705
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.7916666666666666,
+          "total": 24,
+          "wilson95": [
+            0.5952954674681135,
+            0.9075517464714816
+          ]
+        },
+        "signals": {
+          "hits": 43,
+          "rate": 0.8958333333333334,
+          "total": 48,
+          "wilson95": [
+            0.7783257830561366,
+            0.954678280958187
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 28,
+        "rate": 0.5833333333333334,
+        "total": 48,
+        "wilson95": [
+          0.44281332283976277,
+          0.7115033222158844
+        ]
+      },
+      "median_epoch_error_durations": 0.012346617987486132,
+      "missing_selected": 0,
+      "new_groups": 23,
+      "new_selected": 18,
+      "passes": 67,
+      "residual_matches": 19,
+      "secondary": {
+        "hits": 19,
+        "rate": 0.7916666666666666,
+        "total": 24,
+        "wilson95": [
+          0.5952954674681135,
+          0.9075517464714816
+        ]
+      },
+      "selected": {
+        "hits": 24,
+        "rate": 1.0,
+        "total": 24,
+        "wilson95": [
+          0.8620237953250198,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 24
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 4,
+          "rate": 0.16666666666666666,
+          "total": 24,
+          "wilson95": [
+            0.06678676328632953,
+            0.3585307064969906
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 10,
+          "rate": 0.4166666666666667,
+          "total": 24,
+          "wilson95": [
+            0.24467602609811764,
+            0.6116533413477124
+          ]
+        },
+        "measured": 24,
+        "median_attenuation": 0.00828916422088205,
+        "signed": 0.00828916422088205
+      },
+      "trials": 24,
+      "unmatched_follow": 0
+    },
+    "mask": {
+      "accepted": {
+        "mask": 43
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 24,
+          "rate": 1.0,
+          "total": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 48,
+          "rate": 1.0,
+          "total": 48,
+          "wilson95": [
+            0.9258998703338824,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 2,
+        "harmonic": 1,
+        "independent": 183
+      },
+      "extra_follow": 11,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.041666666666666664,
+          "total": 24,
+          "wilson95": [
+            0.007393456165505777,
+            0.2024180647865594
+          ]
+        },
+        "signals": {
+          "hits": 25,
+          "rate": 0.5208333333333334,
+          "total": 48,
+          "wilson95": [
+            0.38329232303342803,
+            0.6552868382304837
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 0.8333333333333334,
+        "total": 24,
+        "wilson95": [
+          0.6414692935030094,
+          0.9332132367136705
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.7916666666666666,
+          "total": 24,
+          "wilson95": [
+            0.5952954674681135,
+            0.9075517464714816
+          ]
+        },
+        "signals": {
+          "hits": 43,
+          "rate": 0.8958333333333334,
+          "total": 48,
+          "wilson95": [
+            0.7783257830561366,
+            0.954678280958187
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 28,
+        "rate": 0.5833333333333334,
+        "total": 48,
+        "wilson95": [
+          0.44281332283976277,
+          0.7115033222158844
+        ]
+      },
+      "median_epoch_error_durations": 0.012346617987486132,
+      "missing_selected": 0,
+      "new_groups": 23,
+      "new_selected": 18,
+      "passes": 67,
+      "residual_matches": 19,
+      "secondary": {
+        "hits": 19,
+        "rate": 0.7916666666666666,
+        "total": 24,
+        "wilson95": [
+          0.5952954674681135,
+          0.9075517464714816
+        ]
+      },
+      "selected": {
+        "hits": 24,
+        "rate": 1.0,
+        "total": 24,
+        "wilson95": [
+          0.8620237953250198,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 24
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 4,
+          "rate": 0.16666666666666666,
+          "total": 24,
+          "wilson95": [
+            0.06678676328632953,
+            0.3585307064969906
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 11,
+          "rate": 0.4583333333333333,
+          "total": 24,
+          "wilson95": [
+            0.2789133373121099,
+            0.6492513464108051
+          ]
+        },
+        "measured": 24,
+        "median_attenuation": 0.00828916422088205,
+        "signed": 0.00828916422088205
+      },
+      "trials": 24,
+      "unmatched_follow": 0
+    },
+    "physical": {
+      "accepted": {
+        "physical": 5
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 4,
+          "rate": 0.16666666666666666,
+          "total": 24,
+          "wilson95": [
+            0.06678676328632953,
+            0.3585307064969906
+          ]
+        },
+        "signals": {
+          "hits": 28,
+          "rate": 0.5833333333333334,
+          "total": 48,
+          "wilson95": [
+            0.44281332283976277,
+            0.7115033222158844
+          ]
+        }
+      },
+      "associations": {
+        "independent": 21
+      },
+      "extra_follow": 3,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.041666666666666664,
+          "total": 24,
+          "wilson95": [
+            0.007393456165505777,
+            0.2024180647865594
+          ]
+        },
+        "signals": {
+          "hits": 25,
+          "rate": 0.5208333333333334,
+          "total": 48,
+          "wilson95": [
+            0.38329232303342803,
+            0.6552868382304837
+          ]
+        }
+      },
+      "follow": {
+        "hits": 17,
+        "rate": 0.7083333333333334,
+        "total": 24,
+        "wilson95": [
+          0.5083230633550337,
+          0.8508535180303913
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 3,
+          "rate": 0.125,
+          "total": 24,
+          "wilson95": [
+            0.043443340801234416,
+            0.3100388127050007
+          ]
+        },
+        "signals": {
+          "hits": 27,
+          "rate": 0.5625,
+          "total": 48,
+          "wilson95": [
+            0.42275017419827776,
+            0.6929873095934576
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 20,
+        "rate": 0.4166666666666667,
+        "total": 48,
+        "wilson95": [
+          0.2884966777841157,
+          0.5571866771602372
+        ]
+      },
+      "median_epoch_error_durations": 0.010337146004888057,
+      "missing_selected": 1,
+      "new_groups": 3,
+      "new_selected": 3,
+      "passes": 29,
+      "residual_matches": 3,
+      "secondary": {
+        "hits": 3,
+        "rate": 0.125,
+        "total": 24,
+        "wilson95": [
+          0.043443340801234416,
+          0.3100388127050007
+        ]
+      },
+      "selected": {
+        "hits": 24,
+        "rate": 1.0,
+        "total": 24,
+        "wilson95": [
+          0.8620237953250198,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 2,
+        "unreliable_removal": 22
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 1,
+          "rate": 0.3333333333333333,
+          "total": 3,
+          "wilson95": [
+            0.061491944720396235,
+            0.7923403991979523
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 3,
+          "wilson95": [
+            0,
+            0.5614970317550455
+          ]
+        },
+        "measured": 3,
+        "median_attenuation": 0.022008502080419823,
+        "signed": 0.022008502080419823
+      },
+      "trials": 24,
+      "unmatched_follow": 0
+    }
+  },
+  "purity": {
+    "hits": 1381,
+    "rate": 0.9978323699421965,
+    "total": 1384,
+    "wilson95": [
+      0.9936462594785423,
+      0.9992625423459424
+    ]
+  },
+  "release": false,
+  "stars": {
+    "HAT-P-7": {
+      "accepted": {
+        "mask": 40
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 1,
+        "duplicate": 16,
+        "harmonic": 20,
+        "independent": 143
+      },
+      "extra_follow": 9,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 16,
+        "rate": 0.8,
+        "total": 20,
+        "wilson95": [
+          0.5839825677481065,
+          0.919342337420202
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 9,
+        "rate": 0.45,
+        "total": 20,
+        "wilson95": [
+          0.25819785825562425,
+          0.6579146575496577
+        ]
+      },
+      "median_epoch_error_durations": 0.005964207955601971,
+      "missing_selected": 0,
+      "new_groups": 6,
+      "new_selected": 6,
+      "passes": 60,
+      "residual_matches": 15,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 4,
+        "no_independent_signal": 11,
+        "no_supported_signal": 5
+      },
+      "trials": 20,
+      "unmatched_follow": 10
+    },
+    "KIC 6922244": {
+      "accepted": {
+        "mask": 38,
+        "physical": 2
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "harmonic": 2,
+        "independent": 178
+      },
+      "extra_follow": 16,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 14,
+        "rate": 0.7,
+        "total": 20,
+        "wilson95": [
+          0.48102718164647656,
+          0.8545227551323957
+        ]
+      },
+      "median_epoch_error_durations": 0.007415604512689188,
+      "missing_selected": 0,
+      "new_groups": 6,
+      "new_selected": 8,
+      "passes": 60,
+      "residual_matches": 18,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 2,
+        "no_supported_signal": 18
+      },
+      "trials": 20,
+      "unmatched_follow": 22
+    },
+    "Kepler-10": {
+      "accepted": {
+        "mask": 38,
+        "physical": 2
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "associations": {
+        "harmonic": 2,
+        "independent": 178
+      },
+      "extra_follow": 20,
+      "first": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 12,
+        "rate": 0.6,
+        "total": 20,
+        "wilson95": [
+          0.38658150076225317,
+          0.781193467627183
+        ]
+      },
+      "median_epoch_error_durations": 0.0076147115384336776,
+      "missing_selected": 1,
+      "new_groups": 0,
+      "new_selected": 2,
+      "passes": 60,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 2,
+        "no_supported_signal": 18
+      },
+      "trials": 20,
+      "unmatched_follow": 21
+    },
+    "Kepler-11": {
+      "accepted": {
+        "mask": 35,
+        "physical": 3
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 1,
+        "harmonic": 3,
+        "independent": 167
+      },
+      "extra_follow": 9,
+      "first": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "follow": {
+        "hits": 18,
+        "rate": 0.9,
+        "total": 20,
+        "wilson95": [
+          0.6989663547715127,
+          0.9721335187862319
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 13,
+        "rate": 0.65,
+        "total": 20,
+        "wilson95": [
+          0.43285427668523624,
+          0.818808175898918
+        ]
+      },
+      "median_epoch_error_durations": 0.004573839805255138,
+      "missing_selected": 0,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 58,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "stops": {
+        "iteration_budget": 11,
+        "no_supported_signal": 9
+      },
+      "trials": 20,
+      "unmatched_follow": 11
+    },
+    "Kepler-17": {
+      "accepted": {
+        "mask": 36,
+        "physical": 2
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 5,
+        "harmonic": 14,
+        "independent": 149
+      },
+      "extra_follow": 11,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        },
+        "signals": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        }
+      },
+      "follow": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 10,
+        "rate": 0.5,
+        "total": 20,
+        "wilson95": [
+          0.29929800819821234,
+          0.7007019918017876
+        ]
+      },
+      "median_epoch_error_durations": 0.013045409359672286,
+      "missing_selected": 0,
+      "new_groups": 15,
+      "new_selected": 17,
+      "passes": 58,
+      "residual_matches": 18,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 1,
+        "no_supported_signal": 18,
+        "unreliable_removal": 1
+      },
+      "trials": 20,
+      "unmatched_follow": 19
+    },
+    "Kepler-447": {
+      "accepted": {
+        "mask": 33
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 5,
+        "harmonic": 12,
+        "independent": 124
+      },
+      "extra_follow": 13,
+      "first": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "follow": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 11,
+        "rate": 0.55,
+        "total": 20,
+        "wilson95": [
+          0.34208534245034233,
+          0.7418021417443756
+        ]
+      },
+      "median_epoch_error_durations": 0.00777416085644851,
+      "missing_selected": 0,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 53,
+      "residual_matches": 6,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 2,
+        "no_supported_signal": 12,
+        "unreliable_removal": 6
+      },
+      "trials": 20,
+      "unmatched_follow": 17
+    },
+    "Kepler-5": {
+      "accepted": {
+        "mask": 37,
+        "physical": 3
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "associations": {
+        "harmonic": 2,
+        "independent": 178
+      },
+      "extra_follow": 13,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        },
+        "signals": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 12,
+        "rate": 0.6,
+        "total": 20,
+        "wilson95": [
+          0.38658150076225317,
+          0.781193467627183
+        ]
+      },
+      "median_epoch_error_durations": 0.006951459365437694,
+      "missing_selected": 0,
+      "new_groups": 8,
+      "new_selected": 9,
+      "passes": 60,
+      "residual_matches": 18,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 1,
+        "no_supported_signal": 19
+      },
+      "trials": 20,
+      "unmatched_follow": 19
+    },
+    "Kepler-6": {
+      "accepted": {
+        "mask": 40
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "harmonic": 17,
+        "independent": 163
+      },
+      "extra_follow": 14,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 12,
+        "rate": 0.6,
+        "total": 20,
+        "wilson95": [
+          0.38658150076225317,
+          0.781193467627183
+        ]
+      },
+      "median_epoch_error_durations": 0.0053837016469490484,
+      "missing_selected": 0,
+      "new_groups": 6,
+      "new_selected": 7,
+      "passes": 60,
+      "residual_matches": 17,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 3,
+        "no_supported_signal": 17
+      },
+      "trials": 20,
+      "unmatched_follow": 21
+    },
+    "Kepler-7": {
+      "accepted": {
+        "mask": 39,
+        "physical": 1
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 15,
+        "harmonic": 2,
+        "independent": 163
+      },
+      "extra_follow": 13,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 15,
+        "rate": 0.75,
+        "total": 20,
+        "wilson95": [
+          0.5312991223812561,
+          0.8881382985923344
+        ]
+      },
+      "median_epoch_error_durations": 0.005854146911093773,
+      "missing_selected": 0,
+      "new_groups": 6,
+      "new_selected": 8,
+      "passes": 60,
+      "residual_matches": 15,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 2,
+        "no_supported_signal": 18
+      },
+      "trials": 20,
+      "unmatched_follow": 13
+    },
+    "Kepler-76": {
+      "accepted": {
+        "mask": 40
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "associations": {
+        "harmonic": 20,
+        "independent": 160
+      },
+      "extra_follow": 19,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        },
+        "signals": {
+          "hits": 17,
+          "rate": 0.85,
+          "total": 20,
+          "wilson95": [
+            0.6395811352592431,
+            0.9476312541037833
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 13,
+        "rate": 0.65,
+        "total": 20,
+        "wilson95": [
+          0.43285427668523624,
+          0.818808175898918
+        ]
+      },
+      "median_epoch_error_durations": 0.006653316914464649,
+      "missing_selected": 0,
+      "new_groups": 6,
+      "new_selected": 7,
+      "passes": 60,
+      "residual_matches": 7,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 19,
+        "no_supported_signal": 1
+      },
+      "trials": 20,
+      "unmatched_follow": 18
+    },
+    "TIC 25155310": {
+      "accepted": {
+        "mask": 14,
+        "physical": 26
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "independent": 180
+      },
+      "extra_follow": 19,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "median_epoch_error_durations": 0.02016800004894974,
+      "missing_selected": 0,
+      "new_groups": 10,
+      "new_selected": 10,
+      "passes": 60,
+      "residual_matches": 19,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 19
+    },
+    "TIC 261135846": {
+      "accepted": {
+        "mask": 10,
+        "physical": 6
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "independent": 48
+      },
+      "extra_follow": 0,
+      "first": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "follow": {
+        "hits": 16,
+        "rate": 0.8,
+        "total": 20,
+        "wilson95": [
+          0.5839825677481065,
+          0.919342337420202
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 16,
+        "rate": 0.8,
+        "total": 20,
+        "wilson95": [
+          0.5839825677481065,
+          0.919342337420202
+        ]
+      },
+      "median_epoch_error_durations": 0.032181414789485906,
+      "missing_selected": 4,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 36,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 16,
+        "rate": 0.8,
+        "total": 20,
+        "wilson95": [
+          0.5839825677481065,
+          0.919342337420202
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 0
+    },
+    "TIC 261136765": {
+      "accepted": {
+        "mask": 9,
+        "physical": 11
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "independent": 60
+      },
+      "extra_follow": 0,
+      "first": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "follow": {
+        "hits": 17,
+        "rate": 0.85,
+        "total": 20,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037833
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 17,
+        "rate": 0.85,
+        "total": 20,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037833
+        ]
+      },
+      "median_epoch_error_durations": 0.015685730802876628,
+      "missing_selected": 0,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 40,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 0
+    },
+    "TIC 410153553": {
+      "accepted": {
+        "mask": 34,
+        "physical": 6
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        },
+        "signals": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 19,
+        "independent": 161
+      },
+      "extra_follow": 20,
+      "first": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "follow": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        },
+        "signals": {
+          "hits": 10,
+          "rate": 0.5,
+          "total": 20,
+          "wilson95": [
+            0.29929800819821234,
+            0.7007019918017876
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 7,
+        "rate": 0.35,
+        "total": 20,
+        "wilson95": [
+          0.1811918241010821,
+          0.5671457233147638
+        ]
+      },
+      "median_epoch_error_durations": 0.023928814883800907,
+      "missing_selected": 0,
+      "new_groups": 9,
+      "new_selected": 0,
+      "passes": 60,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 10,
+        "no_supported_signal": 10
+      },
+      "trials": 20,
+      "unmatched_follow": 20
+    },
+    "TOI-564": {
+      "accepted": {
+        "mask": 26,
+        "physical": 7
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 1,
+        "harmonic": 1,
+        "independent": 136
+      },
+      "extra_follow": 4,
+      "first": {
+        "complete": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        },
+        "signals": {
+          "hits": 16,
+          "rate": 0.8,
+          "total": 20,
+          "wilson95": [
+            0.5839825677481065,
+            0.919342337420202
+          ]
+        }
+      },
+      "follow": {
+        "hits": 13,
+        "rate": 0.65,
+        "total": 20,
+        "wilson95": [
+          0.43285427668523624,
+          0.818808175898918
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 13,
+          "rate": 0.65,
+          "total": 20,
+          "wilson95": [
+            0.43285427668523624,
+            0.818808175898918
+          ]
+        },
+        "signals": {
+          "hits": 13,
+          "rate": 0.65,
+          "total": 20,
+          "wilson95": [
+            0.43285427668523624,
+            0.818808175898918
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 10,
+        "rate": 0.5,
+        "total": 20,
+        "wilson95": [
+          0.29929800819821234,
+          0.7007019918017876
+        ]
+      },
+      "median_epoch_error_durations": 0.045075462953090444,
+      "missing_selected": 3,
+      "new_groups": 4,
+      "new_selected": 0,
+      "passes": 53,
+      "residual_matches": 3,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_independent_signal": 1,
+        "no_supported_signal": 19
+      },
+      "trials": 20,
+      "unmatched_follow": 4
+    },
+    "TOI-700": {
+      "accepted": {
+        "mask": 13,
+        "physical": 6
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "independent": 57
+      },
+      "extra_follow": 0,
+      "first": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "follow": {
+        "hits": 17,
+        "rate": 0.85,
+        "total": 20,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037833
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        },
+        "signals": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 17,
+        "rate": 0.85,
+        "total": 20,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037833
+        ]
+      },
+      "median_epoch_error_durations": 0.034168286477870416,
+      "missing_selected": 1,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 39,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 19,
+        "rate": 0.95,
+        "total": 20,
+        "wilson95": [
+          0.763868806553258,
+          0.9911185511992048
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 0
+    },
+    "WASP-121": {
+      "accepted": {
+        "mask": 27,
+        "physical": 4
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        },
+        "signals": {
+          "hits": 19,
+          "rate": 0.95,
+          "total": 20,
+          "wilson95": [
+            0.763868806553258,
+            0.9911185511992048
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 2,
+        "independent": 124
+      },
+      "extra_follow": 5,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        },
+        "signals": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        }
+      },
+      "follow": {
+        "hits": 7,
+        "rate": 0.35,
+        "total": 20,
+        "wilson95": [
+          0.1811918241010821,
+          0.5671457233147638
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 11,
+          "rate": 0.55,
+          "total": 20,
+          "wilson95": [
+            0.34208534245034233,
+            0.7418021417443756
+          ]
+        },
+        "signals": {
+          "hits": 11,
+          "rate": 0.55,
+          "total": 20,
+          "wilson95": [
+            0.34208534245034233,
+            0.7418021417443756
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 5,
+        "rate": 0.25,
+        "total": 20,
+        "wilson95": [
+          0.11186170140766567,
+          0.468700877618744
+        ]
+      },
+      "median_epoch_error_durations": 0.008132231752429274,
+      "missing_selected": 0,
+      "new_groups": 18,
+      "new_selected": 10,
+      "passes": 51,
+      "residual_matches": 11,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 3
+    },
+    "WASP-18": {
+      "accepted": {
+        "mask": 36,
+        "physical": 4
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 8,
+        "harmonic": 11,
+        "independent": 161
+      },
+      "extra_follow": 12,
+      "first": {
+        "complete": {
+          "hits": 7,
+          "rate": 0.35,
+          "total": 20,
+          "wilson95": [
+            0.1811918241010821,
+            0.5671457233147638
+          ]
+        },
+        "signals": {
+          "hits": 7,
+          "rate": 0.35,
+          "total": 20,
+          "wilson95": [
+            0.1811918241010821,
+            0.5671457233147638
+          ]
+        }
+      },
+      "follow": {
+        "hits": 14,
+        "rate": 0.7,
+        "total": 20,
+        "wilson95": [
+          0.48102718164647656,
+          0.8545227551323957
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 12,
+        "rate": 0.6,
+        "total": 20,
+        "wilson95": [
+          0.38658150076225317,
+          0.781193467627183
+        ]
+      },
+      "median_epoch_error_durations": 0.007461155763243135,
+      "missing_selected": 0,
+      "new_groups": 13,
+      "new_selected": 13,
+      "passes": 60,
+      "residual_matches": 20,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 2
+    },
+    "WASP-4": {
+      "accepted": {
+        "mask": 13,
+        "physical": 19
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        },
+        "signals": {
+          "hits": 18,
+          "rate": 0.9,
+          "total": 20,
+          "wilson95": [
+            0.6989663547715127,
+            0.9721335187862319
+          ]
+        }
+      },
+      "associations": {
+        "duplicate": 1,
+        "independent": 131
+      },
+      "extra_follow": 11,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        },
+        "signals": {
+          "hits": 1,
+          "rate": 0.05,
+          "total": 20,
+          "wilson95": [
+            0.008881448800795397,
+            0.23613119344674205
+          ]
+        }
+      },
+      "follow": {
+        "hits": 17,
+        "rate": 0.85,
+        "total": 20,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037833
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 12,
+          "rate": 0.6,
+          "total": 20,
+          "wilson95": [
+            0.38658150076225317,
+            0.781193467627183
+          ]
+        },
+        "signals": {
+          "hits": 12,
+          "rate": 0.6,
+          "total": 20,
+          "wilson95": [
+            0.38658150076225317,
+            0.781193467627183
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 11,
+        "rate": 0.55,
+        "total": 20,
+        "wilson95": [
+          0.34208534245034233,
+          0.7418021417443756
+        ]
+      },
+      "median_epoch_error_durations": 0.041212638528478396,
+      "missing_selected": 1,
+      "new_groups": 17,
+      "new_selected": 12,
+      "passes": 52,
+      "residual_matches": 12,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 13
+    },
+    "WASP-5": {
+      "accepted": {
+        "mask": 19,
+        "physical": 13
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 20,
+          "rate": 1.0,
+          "total": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 1,
+        "independent": 131
+      },
+      "extra_follow": 10,
+      "first": {
+        "complete": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 20,
+          "wilson95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "signals": {
+          "hits": 0,
+          "rate": 0.0,
+          "total": 20,
+          "wilson95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "follow": {
+        "hits": 12,
+        "rate": 0.6,
+        "total": 20,
+        "wilson95": [
+          0.38658150076225317,
+          0.781193467627183
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 12,
+          "rate": 0.6,
+          "total": 20,
+          "wilson95": [
+            0.38658150076225317,
+            0.781193467627183
+          ]
+        },
+        "signals": {
+          "hits": 12,
+          "rate": 0.6,
+          "total": 20,
+          "wilson95": [
+            0.38658150076225317,
+            0.781193467627183
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 10,
+        "rate": 0.5,
+        "total": 20,
+        "wilson95": [
+          0.29929800819821234,
+          0.7007019918017876
+        ]
+      },
+      "median_epoch_error_durations": 0.008441748862510675,
+      "missing_selected": 0,
+      "new_groups": 20,
+      "new_selected": 12,
+      "passes": 52,
+      "residual_matches": 12,
+      "selected": {
+        "hits": 20,
+        "rate": 1.0,
+        "total": 20,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 20
+      },
+      "trials": 20,
+      "unmatched_follow": 7
+    }
+  },
+  "subgroups": {
+    "Kepler": {
+      "accepted": {
+        "mask": 376,
+        "physical": 13
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 164,
+          "rate": 0.82,
+          "total": 200,
+          "wilson95": [
+            0.7608852497127512,
+            0.8670537414057983
+          ]
+        },
+        "signals": {
+          "hits": 164,
+          "rate": 0.82,
+          "total": 200,
+          "wilson95": [
+            0.7608852497127512,
+            0.8670537414057983
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 27,
+        "duplicate": 16,
+        "harmonic": 94,
+        "independent": 1603
+      },
+      "extra_follow": 137,
+      "first": {
+        "complete": {
+          "hits": 111,
+          "rate": 0.555,
+          "total": 200,
+          "wilson95": [
+            0.4857330241280342,
+            0.6221939899704665
+          ]
+        },
+        "signals": {
+          "hits": 111,
+          "rate": 0.555,
+          "total": 200,
+          "wilson95": [
+            0.4857330241280342,
+            0.6221939899704665
+          ]
+        }
+      },
+      "follow": {
+        "hits": 191,
+        "rate": 0.955,
+        "total": 200,
+        "wilson95": [
+          0.9167032959981803,
+          0.976147456998507
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 174,
+          "rate": 0.87,
+          "total": 200,
+          "wilson95": [
+            0.816336481277516,
+            0.9097179772033067
+          ]
+        },
+        "signals": {
+          "hits": 174,
+          "rate": 0.87,
+          "total": 200,
+          "wilson95": [
+            0.816336481277516,
+            0.9097179772033067
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 121,
+        "rate": 0.605,
+        "total": 200,
+        "wilson95": [
+          0.5358834915928536,
+          0.6701589898679203
+        ]
+      },
+      "median_epoch_error_durations": 0.007110683162253714,
+      "missing_selected": 1,
+      "new_groups": 53,
+      "new_selected": 64,
+      "passes": 589,
+      "residual_matches": 114,
+      "selected": {
+        "hits": 199,
+        "rate": 0.995,
+        "total": 200,
+        "wilson95": [
+          0.972226295602107,
+          0.999116831284399
+        ]
+      },
+      "stops": {
+        "iteration_budget": 47,
+        "no_independent_signal": 11,
+        "no_supported_signal": 135,
+        "unreliable_removal": 7
+      },
+      "trials": 200,
+      "unmatched_follow": 171
+    },
+    "TESS": {
+      "accepted": {
+        "mask": 201,
+        "physical": 102
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 196,
+          "rate": 0.98,
+          "total": 200,
+          "wilson95": [
+            0.9497129130941736,
+            0.9921955735836505
+          ]
+        },
+        "signals": {
+          "hits": 196,
+          "rate": 0.98,
+          "total": 200,
+          "wilson95": [
+            0.9497129130941736,
+            0.9921955735836505
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 31,
+        "duplicate": 1,
+        "harmonic": 12,
+        "independent": 1189
+      },
+      "extra_follow": 81,
+      "first": {
+        "complete": {
+          "hits": 105,
+          "rate": 0.525,
+          "total": 200,
+          "wilson95": [
+            0.4559739601468475,
+            0.5930837735342892
+          ]
+        },
+        "signals": {
+          "hits": 105,
+          "rate": 0.525,
+          "total": 200,
+          "wilson95": [
+            0.4559739601468475,
+            0.5930837735342892
+          ]
+        }
+      },
+      "follow": {
+        "hits": 153,
+        "rate": 0.765,
+        "total": 200,
+        "wilson95": [
+          0.7015863111723747,
+          0.8184256658476741
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 153,
+          "rate": 0.765,
+          "total": 200,
+          "wilson95": [
+            0.7015863111723747,
+            0.8184256658476741
+          ]
+        },
+        "signals": {
+          "hits": 153,
+          "rate": 0.765,
+          "total": 200,
+          "wilson95": [
+            0.7015863111723747,
+            0.8184256658476741
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 124,
+        "rate": 0.62,
+        "total": 200,
+        "wilson95": [
+          0.5510671801561923,
+          0.6844099415132637
+        ]
+      },
+      "median_epoch_error_durations": 0.019288254009589643,
+      "missing_selected": 9,
+      "new_groups": 91,
+      "new_selected": 57,
+      "passes": 503,
+      "residual_matches": 77,
+      "selected": {
+        "hits": 195,
+        "rate": 0.975,
+        "total": 200,
+        "wilson95": [
+          0.942821659593358,
+          0.9892752803482388
+        ]
+      },
+      "stops": {
+        "iteration_budget": 30,
+        "no_independent_signal": 1,
+        "no_supported_signal": 169
+      },
+      "trials": 200,
+      "unmatched_follow": 68
+    },
+    "central_injection": {
+      "accepted": {
+        "mask": 276,
+        "physical": 91
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 200,
+          "rate": 1.0,
+          "total": 200,
+          "wilson95": [
+            0.9811546736227335,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 200,
+          "rate": 1.0,
+          "total": 200,
+          "wilson95": [
+            0.9811546736227335,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 35,
+        "duplicate": 11,
+        "harmonic": 56,
+        "independent": 1500
+      },
+      "extra_follow": 110,
+      "first": {
+        "complete": {
+          "hits": 160,
+          "rate": 0.8,
+          "total": 200,
+          "wilson95": [
+            0.7391448134346212,
+            0.8495479907390189
+          ]
+        },
+        "signals": {
+          "hits": 160,
+          "rate": 0.8,
+          "total": 200,
+          "wilson95": [
+            0.7391448134346212,
+            0.8495479907390189
+          ]
+        }
+      },
+      "follow": {
+        "hits": 181,
+        "rate": 0.905,
+        "total": 200,
+        "wilson95": [
+          0.8563983883518006,
+          0.9383368972826134
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 199,
+          "rate": 0.995,
+          "total": 200,
+          "wilson95": [
+            0.972226295602107,
+            0.999116831284399
+          ]
+        },
+        "signals": {
+          "hits": 199,
+          "rate": 0.995,
+          "total": 200,
+          "wilson95": [
+            0.972226295602107,
+            0.999116831284399
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 140,
+        "rate": 0.7,
+        "total": 200,
+        "wilson95": [
+          0.6332093162728073,
+          0.759252553176286
+        ]
+      },
+      "median_epoch_error_durations": 0.007893242596024481,
+      "missing_selected": 1,
+      "new_groups": 40,
+      "new_selected": 40,
+      "passes": 567,
+      "residual_matches": 103,
+      "selected": {
+        "hits": 200,
+        "rate": 1.0,
+        "total": 200,
+        "wilson95": [
+          0.9811546736227335,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 34,
+        "no_independent_signal": 8,
+        "no_supported_signal": 157,
+        "unreliable_removal": 1
+      },
+      "trials": 200,
+      "unmatched_follow": 125
+    },
+    "grazing": {
+      "accepted": {
+        "mask": 289,
+        "physical": 32
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 164,
+          "rate": 0.9820359281437125,
+          "total": 167,
+          "wilson95": [
+            0.9485221049986969,
+            0.9938720955154582
+          ]
+        },
+        "signals": {
+          "hits": 398,
+          "rate": 0.9925187032418953,
+          "total": 401,
+          "wilson95": [
+            0.9782380979030612,
+            0.9974524876180899
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 8,
+        "harmonic": 5,
+        "independent": 1412
+      },
+      "extra_follow": 124,
+      "first": {
+        "complete": {
+          "hits": 2,
+          "rate": 0.011976047904191617,
+          "total": 167,
+          "wilson95": [
+            0.0032904319213196537,
+            0.04260860730969097
+          ]
+        },
+        "signals": {
+          "hits": 171,
+          "rate": 0.42643391521197005,
+          "total": 401,
+          "wilson95": [
+            0.3789517479097344,
+            0.47531218994913166
+          ]
+        }
+      },
+      "follow": {
+        "hits": 145,
+        "rate": 0.8682634730538922,
+        "total": 167,
+        "wilson95": [
+          0.808597012234245,
+          0.9113687434380598
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 133,
+          "rate": 0.7964071856287425,
+          "total": 167,
+          "wilson95": [
+            0.7289946002578005,
+            0.8504900323564937
+          ]
+        },
+        "signals": {
+          "hits": 362,
+          "rate": 0.9027431421446384,
+          "total": 401,
+          "wilson95": [
+            0.8698062825334283,
+            0.9280369051205762
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 239,
+        "rate": 0.5960099750623441,
+        "total": 401,
+        "wilson95": [
+          0.5472913986891021,
+          0.6429065129188185
+        ]
+      },
+      "median_epoch_error_durations": 0.01116379658483324,
+      "missing_selected": 4,
+      "new_groups": 227,
+      "new_selected": 195,
+      "passes": 488,
+      "residual_matches": 195,
+      "secondary": {
+        "hits": 145,
+        "rate": 0.8682634730538922,
+        "total": 167,
+        "wilson95": [
+          0.808597012234245,
+          0.9113687434380598
+        ]
+      },
+      "selected": {
+        "hits": 167,
+        "rate": 1.0,
+        "total": 167,
+        "wilson95": [
+          0.9775144812786578,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 42,
+        "no_supported_signal": 125
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 22,
+          "rate": 0.13496932515337423,
+          "total": 163,
+          "wilson95": [
+            0.0908495276917337,
+            0.1958984974026149
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 59,
+          "rate": 0.3619631901840491,
+          "total": 163,
+          "wilson95": [
+            0.29215144676316157,
+            0.43813141986915516
+          ]
+        },
+        "measured": 163,
+        "median_attenuation": 0.0,
+        "signed": -0.007194375582258772
+      },
+      "trials": 167,
+      "unmatched_follow": 0
+    },
+    "grazing_injection": {
+      "accepted": {
+        "mask": 301,
+        "physical": 24
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 160,
+          "rate": 0.8,
+          "total": 200,
+          "wilson95": [
+            0.7391448134346212,
+            0.8495479907390189
+          ]
+        },
+        "signals": {
+          "hits": 160,
+          "rate": 0.8,
+          "total": 200,
+          "wilson95": [
+            0.7391448134346212,
+            0.8495479907390189
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 23,
+        "duplicate": 6,
+        "harmonic": 50,
+        "independent": 1292
+      },
+      "extra_follow": 108,
+      "first": {
+        "complete": {
+          "hits": 56,
+          "rate": 0.28,
+          "total": 200,
+          "wilson95": [
+            0.22236889773949026,
+            0.345923045866507
+          ]
+        },
+        "signals": {
+          "hits": 56,
+          "rate": 0.28,
+          "total": 200,
+          "wilson95": [
+            0.22236889773949026,
+            0.345923045866507
+          ]
+        }
+      },
+      "follow": {
+        "hits": 163,
+        "rate": 0.815,
+        "total": 200,
+        "wilson95": [
+          0.7554293723884825,
+          0.8626980719938395
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 128,
+          "rate": 0.64,
+          "total": 200,
+          "wilson95": [
+            0.5714152816600307,
+            0.7033080269543346
+          ]
+        },
+        "signals": {
+          "hits": 128,
+          "rate": 0.64,
+          "total": 200,
+          "wilson95": [
+            0.5714152816600307,
+            0.7033080269543346
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 105,
+        "rate": 0.525,
+        "total": 200,
+        "wilson95": [
+          0.4559739601468475,
+          0.5930837735342892
+        ]
+      },
+      "median_epoch_error_durations": 0.013654124634106694,
+      "missing_selected": 9,
+      "new_groups": 104,
+      "new_selected": 81,
+      "passes": 525,
+      "residual_matches": 88,
+      "selected": {
+        "hits": 194,
+        "rate": 0.97,
+        "total": 200,
+        "wilson95": [
+          0.9361057075454807,
+          0.9861796856598887
+        ]
+      },
+      "stops": {
+        "iteration_budget": 43,
+        "no_independent_signal": 4,
+        "no_supported_signal": 147,
+        "unreliable_removal": 6
+      },
+      "trials": 200,
+      "unmatched_follow": 114
+    },
+    "near_resonance": {
+      "accepted": {
+        "mask": 147,
+        "physical": 32
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson95": [
+            0.8882495307680808,
+            0.978456320845632
+          ]
+        },
+        "signals": {
+          "hits": 235,
+          "rate": 0.9791666666666666,
+          "total": 240,
+          "wilson95": [
+            0.952166622837303,
+            0.9910692038853698
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 7,
+        "duplicate": 3,
+        "harmonic": 8,
+        "independent": 756
+      },
+      "extra_follow": 50,
+      "first": {
+        "complete": {
+          "hits": 3,
+          "rate": 0.03,
+          "total": 100,
+          "wilson95": [
+            0.010254524024038923,
+            0.0845193642905276
+          ]
+        },
+        "signals": {
+          "hits": 103,
+          "rate": 0.42916666666666664,
+          "total": 240,
+          "wilson95": [
+            0.36814818175774017,
+            0.49241695690064735
+          ]
+        }
+      },
+      "follow": {
+        "hits": 73,
+        "rate": 0.73,
+        "total": 100,
+        "wilson95": [
+          0.6356788323205499,
+          0.8073041585042366
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 59,
+          "rate": 0.59,
+          "total": 100,
+          "wilson95": [
+            0.4920143005341078,
+            0.6813268697886348
+          ]
+        },
+        "signals": {
+          "hits": 193,
+          "rate": 0.8041666666666667,
+          "total": 240,
+          "wilson95": [
+            0.749335560802743,
+            0.8494141378994753
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 113,
+        "rate": 0.4708333333333333,
+        "total": 240,
+        "wilson95": [
+          0.4086406930629839,
+          0.5339449522669404
+        ]
+      },
+      "median_epoch_error_durations": 0.01050560990115677,
+      "missing_selected": 3,
+      "new_groups": 132,
+      "new_selected": 93,
+      "passes": 279,
+      "residual_matches": 93,
+      "secondary": {
+        "hits": 69,
+        "rate": 0.69,
+        "total": 100,
+        "wilson95": [
+          0.5937394428051058,
+          0.7722030278762395
+        ]
+      },
+      "selected": {
+        "hits": 100,
+        "rate": 1.0,
+        "total": 100,
+        "wilson95": [
+          0.9630065017930143,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 14,
+        "no_supported_signal": 86
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 20,
+          "rate": 0.20833333333333334,
+          "total": 96,
+          "wilson95": [
+            0.1391082890587849,
+            0.3000024705248593
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 10,
+          "rate": 0.10416666666666667,
+          "total": 96,
+          "wilson95": [
+            0.057571532417443394,
+            0.18122164130321652
+          ]
+        },
+        "measured": 96,
+        "median_attenuation": 0.0,
+        "signed": -0.004231845367401066
+      },
+      "trials": 100,
+      "unmatched_follow": 0
+    },
+    "ordinary": {
+      "accepted": {
+        "mask": 473,
+        "physical": 86
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 290,
+          "rate": 0.9666666666666667,
+          "total": 300,
+          "wilson95": [
+            0.9397381741959451,
+            0.9817950526611452
+          ]
+        },
+        "signals": {
+          "hits": 710,
+          "rate": 0.9861111111111112,
+          "total": 720,
+          "wilson95": [
+            0.9746239608261088,
+            0.9924386348152938
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 20,
+        "harmonic": 4,
+        "independent": 2430
+      },
+      "extra_follow": 170,
+      "first": {
+        "complete": {
+          "hits": 2,
+          "rate": 0.006666666666666667,
+          "total": 300,
+          "wilson95": [
+            0.0018301483579117846,
+            0.02397758325030697
+          ]
+        },
+        "signals": {
+          "hits": 305,
+          "rate": 0.4236111111111111,
+          "total": 720,
+          "wilson95": [
+            0.3880171010073112,
+            0.46001591967761124
+          ]
+        }
+      },
+      "follow": {
+        "hits": 258,
+        "rate": 0.86,
+        "total": 300,
+        "wilson95": [
+          0.816168387649051,
+          0.894728673069276
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 226,
+          "rate": 0.7533333333333333,
+          "total": 300,
+          "wilson95": [
+            0.7015546972961405,
+            0.7987061972834228
+          ]
+        },
+        "signals": {
+          "hits": 634,
+          "rate": 0.8805555555555555,
+          "total": 720,
+          "wilson95": [
+            0.8548238997287405,
+            0.9022479608591003
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 406,
+        "rate": 0.5638888888888889,
+        "total": 720,
+        "wilson95": [
+          0.527422084336683,
+          0.5996775710904728
+        ]
+      },
+      "median_epoch_error_durations": 0.012199375298565634,
+      "missing_selected": 2,
+      "new_groups": 405,
+      "new_selected": 331,
+      "passes": 859,
+      "residual_matches": 334,
+      "secondary": {
+        "hits": 243,
+        "rate": 0.81,
+        "total": 300,
+        "wilson95": [
+          0.7617962081751881,
+          0.8503651496655933
+        ]
+      },
+      "selected": {
+        "hits": 300,
+        "rate": 1.0,
+        "total": 300,
+        "wilson95": [
+          0.987357028775454,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 75,
+        "no_independent_signal": 2,
+        "no_supported_signal": 223
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 44,
+          "rate": 0.14666666666666667,
+          "total": 300,
+          "wilson95": [
+            0.11110518744033697,
+            0.1911625122250089
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 94,
+          "rate": 0.31333333333333335,
+          "total": 300,
+          "wilson95": [
+            0.26348439755985537,
+            0.36790231169730847
+          ]
+        },
+        "measured": 300,
+        "median_attenuation": 0.0,
+        "signed": -0.007203992745896337
+      },
+      "trials": 300,
+      "unmatched_follow": 0
+    },
+    "overlap": {
+      "accepted": {
+        "mask": 152,
+        "physical": 28
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson95": [
+            0.9299882092714561,
+            0.9944980324498377
+          ]
+        },
+        "signals": {
+          "hits": 238,
+          "rate": 0.9916666666666667,
+          "total": 240,
+          "wilson95": [
+            0.9701302620111081,
+            0.9977117167130258
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 9,
+        "independent": 771
+      },
+      "extra_follow": 52,
+      "first": {
+        "complete": {
+          "hits": 6,
+          "rate": 0.06,
+          "total": 100,
+          "wilson95": [
+            0.02778612396318819,
+            0.1247681544589592
+          ]
+        },
+        "signals": {
+          "hits": 109,
+          "rate": 0.45416666666666666,
+          "total": 240,
+          "wilson95": [
+            0.39239146398100755,
+            0.517385978680302
+          ]
+        }
+      },
+      "follow": {
+        "hits": 81,
+        "rate": 0.81,
+        "total": 100,
+        "wilson95": [
+          0.7222115462093562,
+          0.8748524849023126
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson95": [
+            0.5120301704584074,
+            0.6998312599360559
+          ]
+        },
+        "signals": {
+          "hits": 198,
+          "rate": 0.825,
+          "total": 240,
+          "wilson95": [
+            0.7719145005483109,
+            0.8678454514896758
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 123,
+        "rate": 0.5125,
+        "total": 240,
+        "wilson95": [
+          0.4495650714543607,
+          0.5750410805471003
+        ]
+      },
+      "median_epoch_error_durations": 0.01281593507504584,
+      "missing_selected": 6,
+      "new_groups": 129,
+      "new_selected": 95,
+      "passes": 280,
+      "residual_matches": 98,
+      "secondary": {
+        "hits": 69,
+        "rate": 0.69,
+        "total": 100,
+        "wilson95": [
+          0.5937394428051058,
+          0.7722030278762395
+        ]
+      },
+      "selected": {
+        "hits": 100,
+        "rate": 1.0,
+        "total": 100,
+        "wilson95": [
+          0.9630065017930143,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 21,
+        "no_independent_signal": 1,
+        "no_supported_signal": 78
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 18,
+          "rate": 0.1836734693877551,
+          "total": 98,
+          "wilson95": [
+            0.11946063375519515,
+            0.27174997224015385
+          ]
+        },
+        "lost_fraction": 0.19999999999999996,
+        "lost_support": {
+          "hits": 87,
+          "rate": 0.8877551020408163,
+          "total": 98,
+          "wilson95": [
+            0.8101006663032684,
+            0.9361573005411425
+          ]
+        },
+        "measured": 98,
+        "median_attenuation": 0.0003203468055322234,
+        "signed": 0.00020834756723459025
+      },
+      "trials": 100,
+      "unmatched_follow": 1
+    },
+    "red": {
+      "accepted": {
+        "mask": 438
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 242,
+          "rate": 0.968,
+          "total": 250,
+          "wilson95": [
+            0.9381375971659135,
+            0.9836976345063504
+          ]
+        },
+        "signals": {
+          "hits": 592,
+          "rate": 0.9866666666666667,
+          "total": 600,
+          "wilson95": [
+            0.9739126318293846,
+            0.9932286458506132
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 16,
+        "duplicate": 3,
+        "harmonic": 9,
+        "independent": 1850
+      },
+      "extra_follow": 82,
+      "first": {
+        "complete": {
+          "hits": 7,
+          "rate": 0.028,
+          "total": 250,
+          "wilson95": [
+            0.013628058600839219,
+            0.05665777612286046
+          ]
+        },
+        "signals": {
+          "hits": 261,
+          "rate": 0.435,
+          "total": 600,
+          "wilson95": [
+            0.395869635469608,
+            0.47495738566217305
+          ]
+        }
+      },
+      "follow": {
+        "hits": 180,
+        "rate": 0.72,
+        "total": 250,
+        "wilson95": [
+          0.6613357159999059,
+          0.7720056322220985
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 143,
+          "rate": 0.572,
+          "total": 250,
+          "wilson95": [
+            0.5100329758142416,
+            0.6317878290584145
+          ]
+        },
+        "signals": {
+          "hits": 482,
+          "rate": 0.8033333333333333,
+          "total": 600,
+          "wilson95": [
+            0.7696419757400985,
+            0.8331652589782563
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 232,
+        "rate": 0.38666666666666666,
+        "total": 600,
+        "wilson95": [
+          0.3485388168815022,
+          0.42623650201493674
+        ]
+      },
+      "median_epoch_error_durations": 0.012730154870984178,
+      "missing_selected": 6,
+      "new_groups": 331,
+      "new_selected": 227,
+      "passes": 688,
+      "residual_matches": 232,
+      "secondary": {
+        "hits": 161,
+        "rate": 0.644,
+        "total": 250,
+        "wilson95": [
+          0.5828778691896868,
+          0.7007637405556252
+        ]
+      },
+      "selected": {
+        "hits": 250,
+        "rate": 1.0,
+        "total": 250,
+        "wilson95": [
+          0.9848667005045554,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 44,
+        "no_independent_signal": 1,
+        "no_supported_signal": 205
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 42,
+          "rate": 0.1700404858299595,
+          "total": 247,
+          "wilson95": [
+            0.12833046285677122,
+            0.22185670011729178
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 106,
+          "rate": 0.4291497975708502,
+          "total": 247,
+          "wilson95": [
+            0.3689740980606394,
+            0.4914955381607851
+          ]
+        },
+        "measured": 247,
+        "median_attenuation": 0.0,
+        "signed": -0.007436570012257615
+      },
+      "trials": 250,
+      "unmatched_follow": 0
+    },
+    "resolved": {
+      "accepted": {
+        "mask": 258,
+        "physical": 62
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 166,
+          "rate": 1.0,
+          "total": 166,
+          "wilson95": [
+            0.9773820900540565,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 398,
+          "rate": 1.0,
+          "total": 398,
+          "wilson95": [
+            0.9904403621468828,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 16,
+        "duplicate": 3,
+        "harmonic": 5,
+        "independent": 1398
+      },
+      "extra_follow": 85,
+      "first": {
+        "complete": {
+          "hits": 8,
+          "rate": 0.04819277108433735,
+          "total": 166,
+          "wilson95": [
+            0.02461946871897501,
+            0.09220394388278114
+          ]
+        },
+        "signals": {
+          "hits": 177,
+          "rate": 0.44472361809045224,
+          "total": 398,
+          "wilson95": [
+            0.3966621295368696,
+            0.4938419510298067
+          ]
+        }
+      },
+      "follow": {
+        "hits": 140,
+        "rate": 0.8433734939759037,
+        "total": 166,
+        "wilson95": [
+          0.7803982128078752,
+          0.89081599361479
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 130,
+          "rate": 0.7831325301204819,
+          "total": 166,
+          "wilson95": [
+            0.7144202040765941,
+            0.8390371240263054
+          ]
+        },
+        "signals": {
+          "hits": 361,
+          "rate": 0.907035175879397,
+          "total": 398,
+          "wilson95": [
+            0.8744869211888492,
+            0.931801212820171
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 221,
+        "rate": 0.5552763819095478,
+        "total": 398,
+        "wilson95": [
+          0.5061580489701933,
+          0.6033378704631304
+        ]
+      },
+      "median_epoch_error_durations": 0.011679875886193455,
+      "missing_selected": 6,
+      "new_groups": 221,
+      "new_selected": 190,
+      "passes": 486,
+      "residual_matches": 195,
+      "secondary": {
+        "hits": 153,
+        "rate": 0.9216867469879518,
+        "total": 166,
+        "wilson95": [
+          0.8706336017700654,
+          0.9536645464682955
+        ]
+      },
+      "selected": {
+        "hits": 166,
+        "rate": 1.0,
+        "total": 166,
+        "wilson95": [
+          0.9773820900540565,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 43,
+        "no_independent_signal": 1,
+        "no_supported_signal": 122
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 3,
+          "rate": 0.018292682926829267,
+          "total": 164,
+          "wilson95": [
+            0.006240347155917082,
+            0.052395098995726565
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 66,
+          "rate": 0.4024390243902439,
+          "total": 164,
+          "wilson95": [
+            0.33044933009422883,
+            0.47889455773395223
+          ]
+        },
+        "measured": 164,
+        "median_attenuation": 0.0,
+        "signed": -0.00496967449469321
+      },
+      "trials": 166,
+      "unmatched_follow": 1
+    },
+    "shallow": {
+      "accepted": {
+        "mask": 225,
+        "physical": 52
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 153,
+          "rate": 0.9161676646706587,
+          "total": 167,
+          "wilson95": [
+            0.8642123148783146,
+            0.9494075228326639
+          ]
+        },
+        "signals": {
+          "hits": 387,
+          "rate": 0.9650872817955112,
+          "total": 401,
+          "wilson95": [
+            0.9422570651457318,
+            0.9790912599160133
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 12,
+        "harmonic": 2,
+        "independent": 1147
+      },
+      "extra_follow": 63,
+      "first": {
+        "complete": {
+          "hits": 1,
+          "rate": 0.005988023952095809,
+          "total": 167,
+          "wilson95": [
+            0.0010578164774840857,
+            0.033134462498692306
+          ]
+        },
+        "signals": {
+          "hits": 169,
+          "rate": 0.42144638403990026,
+          "total": 401,
+          "wilson95": [
+            0.3740856012361653,
+            0.47029792563008155
+          ]
+        }
+      },
+      "follow": {
+        "hits": 127,
+        "rate": 0.7604790419161677,
+        "total": 167,
+        "wilson95": [
+          0.6903565176086636,
+          0.8188875534766252
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 83,
+          "rate": 0.49700598802395207,
+          "total": 167,
+          "wilson95": [
+            0.422098763255677,
+            0.5720478566169059
+          ]
+        },
+        "signals": {
+          "hits": 302,
+          "rate": 0.7531172069825436,
+          "total": 401,
+          "wilson95": [
+            0.708643625021584,
+            0.792787232853843
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 182,
+        "rate": 0.4538653366583541,
+        "total": 401,
+        "wilson95": [
+          0.4058036650604792,
+          0.5028025332577927
+        ]
+      },
+      "median_epoch_error_durations": 0.013208033678901082,
+      "missing_selected": 1,
+      "new_groups": 218,
+      "new_selected": 134,
+      "passes": 444,
+      "residual_matches": 135,
+      "secondary": {
+        "hits": 83,
+        "rate": 0.49700598802395207,
+        "total": 167,
+        "wilson95": [
+          0.422098763255677,
+          0.5720478566169059
+        ]
+      },
+      "selected": {
+        "hits": 167,
+        "rate": 1.0,
+        "total": 167,
+        "wilson95": [
+          0.9775144812786578,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 25,
+        "no_independent_signal": 2,
+        "no_supported_signal": 140
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 57,
+          "rate": 0.3413173652694611,
+          "total": 167,
+          "wilson95": [
+            0.2736960919894529,
+            0.41607476125744014
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 66,
+          "rate": 0.39520958083832336,
+          "total": 167,
+          "wilson95": [
+            0.32421724536537216,
+            0.4709144501750289
+          ]
+        },
+        "measured": 167,
+        "median_attenuation": 0.0,
+        "signed": -0.0067263040365621585
+      },
+      "trials": 167,
+      "unmatched_follow": 0
+    },
+    "single_shallow": {
+      "accepted": {
+        "mask": 37,
+        "physical": 19
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson95": [
+            0.9630065017930143,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson95": [
+            0.9630065017930143,
+            1
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 1,
+        "independent": 167
+      },
+      "extra_follow": 0,
+      "first": {
+        "complete": {
+          "hits": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson95": [
+            0.9630065017930143,
+            1
+          ]
+        },
+        "signals": {
+          "hits": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson95": [
+            0.9630065017930143,
+            1
+          ]
+        }
+      },
+      "follow": {
+        "hits": 52,
+        "rate": 0.52,
+        "total": 100,
+        "wilson95": [
+          0.4231657776522396,
+          0.615354482419481
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 56,
+          "rate": 0.56,
+          "total": 100,
+          "wilson95": [
+            0.46228104651676977,
+            0.653279733698392
+          ]
+        },
+        "signals": {
+          "hits": 56,
+          "rate": 0.56,
+          "total": 100,
+          "wilson95": [
+            0.46228104651676977,
+            0.653279733698392
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 52,
+        "rate": 0.52,
+        "total": 100,
+        "wilson95": [
+          0.4231657776522396,
+          0.615354482419481
+        ]
+      },
+      "median_epoch_error_durations": 0.06564615342260896,
+      "missing_selected": 44,
+      "new_groups": 0,
+      "new_selected": 0,
+      "passes": 156,
+      "residual_matches": 0,
+      "selected": {
+        "hits": 56,
+        "rate": 0.56,
+        "total": 100,
+        "wilson95": [
+          0.46228104651676977,
+          0.653279733698392
+        ]
+      },
+      "stops": {
+        "no_supported_signal": 100
+      },
+      "trials": 100,
+      "unmatched_follow": 0
+    },
+    "white": {
+      "accepted": {
+        "mask": 334,
+        "physical": 146
+      },
+      "any_rank": {
+        "complete": {
+          "hits": 241,
+          "rate": 0.964,
+          "total": 250,
+          "wilson95": [
+            0.9330095775982307,
+            0.9809467204699968
+          ]
+        },
+        "signals": {
+          "hits": 591,
+          "rate": 0.985,
+          "total": 600,
+          "wilson95": [
+            0.9717403929844037,
+            0.9920887570323064
+          ]
+        }
+      },
+      "associations": {
+        "ambiguous": 20,
+        "harmonic": 3,
+        "independent": 2107
+      },
+      "extra_follow": 190,
+      "first": {
+        "complete": {
+          "hits": 4,
+          "rate": 0.016,
+          "total": 250,
+          "wilson95": [
+            0.006239224570471168,
+            0.04040980934111918
+          ]
+        },
+        "signals": {
+          "hits": 256,
+          "rate": 0.4266666666666667,
+          "total": 600,
+          "wilson95": [
+            0.3876815617275327,
+            0.4665848210878101
+          ]
+        }
+      },
+      "follow": {
+        "hits": 232,
+        "rate": 0.928,
+        "total": 250,
+        "wilson95": [
+          0.8890714648901644,
+          0.953974430741735
+        ]
+      },
+      "matched": {
+        "complete": {
+          "hits": 203,
+          "rate": 0.812,
+          "total": 250,
+          "wilson95": [
+            0.7589826304659799,
+            0.8555741906488626
+          ]
+        },
+        "signals": {
+          "hits": 543,
+          "rate": 0.905,
+          "total": 600,
+          "wilson95": [
+            0.8788951125090313,
+            0.925951909669871
+          ]
+        }
+      },
+      "matched_follow": {
+        "hits": 410,
+        "rate": 0.6833333333333333,
+        "total": 600,
+        "wilson95": [
+          0.6450461150110797,
+          0.7192879279505634
+        ]
+      },
+      "median_epoch_error_durations": 0.011325093045615605,
+      "missing_selected": 5,
+      "new_groups": 335,
+      "new_selected": 292,
+      "passes": 730,
+      "residual_matches": 293,
+      "secondary": {
+        "hits": 220,
+        "rate": 0.88,
+        "total": 250,
+        "wilson95": [
+          0.8338618921256289,
+          0.9146368002578332
+        ]
+      },
+      "selected": {
+        "hits": 250,
+        "rate": 1.0,
+        "total": 250,
+        "wilson95": [
+          0.9848667005045554,
+          1
+        ]
+      },
+      "stops": {
+        "iteration_budget": 66,
+        "no_independent_signal": 2,
+        "no_supported_signal": 182
+      },
+      "transfer": {
+        "above_five_percent": {
+          "hits": 40,
+          "rate": 0.16194331983805668,
+          "total": 247,
+          "wilson95": [
+            0.1212377167902998,
+            0.21300311889478316
+          ]
+        },
+        "lost_fraction": 0.0,
+        "lost_support": {
+          "hits": 85,
+          "rate": 0.3441295546558704,
+          "total": 247,
+          "wilson95": [
+            0.28767613192704067,
+            0.4053570677600934
+          ]
+        },
+        "measured": 247,
+        "median_attenuation": 0.0,
+        "signed": -0.004340727306294756
+      },
+      "trials": 250,
+      "unmatched_follow": 1
+    }
+  },
+  "trials": 1892,
+  "version": "15.0"
+}

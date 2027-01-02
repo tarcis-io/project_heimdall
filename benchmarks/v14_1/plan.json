@@ -1,0 +1,15 @@
+{
+  "version": "14.1",
+  "development": {"evaluation": 24, "sparse": 4, "null": 24, "blind": 8, "archive": 10, "binary": 2},
+  "evaluation": {"resolved": 100, "shallow": 100, "grazing": 100, "sparse": 100, "null": 300, "injection": 100},
+  "seed": 14100000,
+  "period_tolerance": 0.01,
+  "minimum": {
+    "dense": 0.95, "resolved": 0.95, "shallow": 0.90, "grazing": 0.85,
+    "sparse_review": 0.80, "correlated": 0.90, "injection": 0.90,
+    "positive_follow_up": 0.50, "binary_review": 0.95, "retention": 1.0
+  },
+  "maximum_null_follow_up": 0.05,
+  "maximum_unexplained_alias_losses": 0,
+  "automatic_release": false
+}

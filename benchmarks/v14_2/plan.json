@@ -1,0 +1,15 @@
+{
+  "version":"14.2",
+  "seed":14200000,
+  "synthetic_offset":5000,
+  "counts":{"replay":100,"resolved":100,"shallow":100,"grazing":200,"sparse":100,"null":500,"injection":400,"binary":10,"control":20},
+  "period_fraction":0.01,
+  "epoch_durations":0.5,
+  "minimum":{"retention":1.0,"dense":0.95,"resolved":0.95,"shallow":0.93,"grazing":0.95,"sparse":0.95,"correlated":0.95,"follow":0.50,"grazing_follow":0.35,"injection":0.90,"binary":0.95,"midpoint":0.90,"rms":0.90},
+  "maximum":{"null":0.05,"unexplained_alias_losses":0,"timing_regression":0.02},
+  "midpoint_durations":0.25,
+  "rms_durations":0.30,
+  "future_cycles":10,
+  "require_replay_epoch_improvement":true,
+  "automatic_release":false
+}

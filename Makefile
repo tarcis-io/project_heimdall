@@ -392,3 +392,49 @@ phase14:
 
 phase14-report:
 	uv run --locked python -m benchmarks.priority_report "$(PHASE14_DIR)"
+
+# Phase 14.1 paired review strategies and independent injection seeds.
+PHASE141_DIR ?= benchmarks/cache/phase141
+PHASE141_WORKERS ?= 4
+.PHONY: phase141 phase141-report
+phase141:
+	mkdir -p "$(PHASE141_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.review_trials --workers $(PHASE141_WORKERS) > "$(PHASE141_DIR)/trials.jsonl"
+	$(MAKE) phase141-report
+
+phase141-report:
+	uv run --locked python -m benchmarks.review_report "$(PHASE141_DIR)"
+
+# Phase 14.2 independent eligibility and optional centered timing experiments.
+PHASE142_DIR ?= benchmarks/cache/phase142
+PHASE142_WORKERS ?= 4
+.PHONY: phase142 phase142-report
+phase142:
+	mkdir -p "$(PHASE142_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.eligibility_trials --workers $(PHASE142_WORKERS) > "$(PHASE142_DIR)/trials.jsonl"
+	$(MAKE) phase142-report
+
+phase142-report:
+	uv run --locked python -m benchmarks.eligibility_report "$(PHASE142_DIR)"
+
+# Optional post-hoc comparison against the original stars after phase142.
+.PHONY: phase142-overlap
+phase142-overlap:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.eligibility_overlap "$(PHASE142_DIR)" --workers $(PHASE142_WORKERS)
+
+# Phase 15 iterative residual search and paired removal experiments.
+PHASE15_DIR ?= benchmarks/cache/phase15
+PHASE15_WORKERS ?= 4
+.PHONY: phase15 phase15-report
+phase15:
+	mkdir -p "$(PHASE15_DIR)"
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.multisignal_trials --workers $(PHASE15_WORKERS) > "$(PHASE15_DIR)/trials.jsonl"
+	$(MAKE) phase15-report
+
+phase15-report:
+	uv run --locked python -m benchmarks.multisignal_report "$(PHASE15_DIR)"
+
+# Optional local CPU measurements, independent of the deterministic report.
+.PHONY: phase15-cost
+phase15-cost:
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.multisignal_cost "$(PHASE15_DIR)"

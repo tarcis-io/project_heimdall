@@ -277,3 +277,30 @@ sources and explains score contributions, review flags and abstentions.
 Run `make phase14` to reproduce the [70-search audit](benchmarks/v14/report.json).
 No candidate in that audit reached the follow-up queue. Use the results
 for manual inspection only.
+
+### Reliability-aware review
+
+[Phase 14.1](docs/review.md) adds `review_candidates` for human review.
+It retains the Phase 14 result alongside each new decision and separates
+two-event signals, competing periods and ordinary follow-up. Run
+`make phase141` to reproduce the [paired audit](benchmarks/v14_1/report.json).
+The follow-up completeness target remains unmet. No route confirms a planet.
+
+### Follow-up eligibility and timing recovery
+
+[Phase 14.2](docs/eligibility.md) adds `assess_follow_up` to evaluate
+alternative measurements in the existing review order. Use
+`recover_timing` for separate period and epoch experiments and
+`timing_alignment` to compare against a known reference. The original
+review and ephemeris remain unchanged. Run `make phase142` to reproduce
+the [offline audit](benchmarks/v14_2/report.json). Decisions are for
+human follow-up only.
+
+### Iterative search for multiple transit signals
+
+[Phase 15](docs/multisignal.md) adds the opt-in `search_system` engine
+entry point. Start with normalized photometry and exposure metadata.
+Each pass records the full review, links to earlier signals, residual
+diagnostics and the reason for stopping. Run `make phase15` for the
+[offline benchmark](benchmarks/v15/report.json). Complete-system
+selection remains below target. Treat the output as a human review aid.

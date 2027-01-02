@@ -217,3 +217,25 @@ tests near-contact geometry in Kepler Q2 long cadence.
 [TOI-564](https://arxiv.org/abs/1912.10186) tests a grazing system in
 TESS Sector 8. Both tests start from a blind search. Literature
 parameters are contextual and never enter the likelihood or priors.
+
+## Phase 15 multi-planet observations
+
+The [product list](../../benchmarks/v15/products.json) pins ten unmodified
+Kepler Q2 long-cadence FITS files under `multisignal/`. Each record gives
+the KIC identifier, MAST download URL, SHA-256 digest and reference signals.
+The loader checks the file digest and target before normalizing the data.
+The reference periods, midpoints and durations come from the
+[NASA Exoplanet Archive cumulative KOI table](https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html)
+via [TAP](https://exoplanetarchive.ipac.caltech.edu/TAP/sync).
+
+```sql
+select kepid, kepler_name, koi_period, koi_time0bk, koi_duration
+from cumulative where koi_disposition = 'CONFIRMED'
+```
+
+The snapshot uses selected hosts with multiple reference periods in the
+0.7–15 day search interval. Add 2,454,833 days to BKJD to obtain BJD TDB.
+Durations are in hours. Only the scorer uses these ephemerides. A single
+quarter may provide too little evidence to recover some catalog signals.
+The separate injection and binary trials reuse the
+[Phase 14.2 product list](../../benchmarks/v14_2/products.json).

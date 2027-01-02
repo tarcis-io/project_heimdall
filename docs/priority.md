@@ -124,4 +124,4 @@ follow-up, but so did zero injected planets. This sample cannot establish
 a useful false-alarm rate. The ordering lost two dense grazing matches and
 all four sparse matches relative to blind rank. Preserve blind rank in
 manual review and treat this as a diagnostic audit with reused fixtures.
-Phase 15 remains deferred.
+See [Phase 14.1](review.md) for the paired review policy.

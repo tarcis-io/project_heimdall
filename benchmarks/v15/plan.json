@@ -1,0 +1,11 @@
+{
+  "version": "15.0",
+  "seed": 15000000,
+  "counts": {"single":400,"double":300,"triple":200,"null":500,"injection":400,"binary":10,"catalog":10},
+  "paired_removal_cases": 24,
+  "minimum": {"preservation":1.0,"baseline":1.0,"double":0.90,"triple":0.80,"injection":0.75,"grazing_injection":0.60,"shallow":0.93},
+  "maximum": {"null_follow":0.05,"duplicates":0.05,"median_attenuation":0.05,"unsupported":0},
+  "period_fraction":0.01,
+  "epoch_durations":0.5,
+  "automatic_release": false
+}

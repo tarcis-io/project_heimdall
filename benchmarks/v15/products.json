@@ -1,0 +1,316 @@
+[
+  {
+    "id": "3231341",
+    "filename": "kplr003231341-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0032/003231341/kplr003231341-2009259160929_llc.fits",
+    "sha256": "bafaba1e945c5d1cbc7bdc3dfeb4007f283860d503ef7767df99ca64cdeb0888",
+    "planets": [
+      {
+        "name": "Kepler-24 b",
+        "period_days": 8.14515981,
+        "epoch_bjd_tdb": 2454973.56811,
+        "duration_hours": 5.073
+      },
+      {
+        "name": "Kepler-24 d",
+        "period_days": 4.24439049,
+        "epoch_bjd_tdb": 2454970.06643,
+        "duration_hours": 3.282
+      },
+      {
+        "name": "Kepler-24 c",
+        "period_days": 12.33343853,
+        "epoch_bjd_tdb": 2454970.58782,
+        "duration_hours": 6.221
+      }
+    ]
+  },
+  {
+    "id": "4852528",
+    "filename": "kplr004852528-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0048/004852528/kplr004852528-2009259160929_llc.fits",
+    "sha256": "2a1c5628cb33ee041455760bdb9aab4620576e936ebb2aa388edf2ebdb1be087",
+    "planets": [
+      {
+        "name": "Kepler-80 b",
+        "period_days": 7.053527145,
+        "epoch_bjd_tdb": 2455009.474146,
+        "duration_hours": 2.3982
+      },
+      {
+        "name": "Kepler-80 c",
+        "period_days": 9.521644639,
+        "epoch_bjd_tdb": 2455010.484839,
+        "duration_hours": 2.3569
+      },
+      {
+        "name": "Kepler-80 d",
+        "period_days": 3.072146607,
+        "epoch_bjd_tdb": 2454967.030017,
+        "duration_hours": 1.8732
+      },
+      {
+        "name": "Kepler-80 e",
+        "period_days": 4.645382149,
+        "epoch_bjd_tdb": 2454967.58939,
+        "duration_hours": 2.0271
+      },
+      {
+        "name": "Kepler-80 f",
+        "period_days": 0.986785834,
+        "epoch_bjd_tdb": 2454966.171292,
+        "duration_hours": 1.1879
+      }
+    ]
+  },
+  {
+    "id": "5371776",
+    "filename": "kplr005371776-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0053/005371776/kplr005371776-2009259160929_llc.fits",
+    "sha256": "4012cb6431471949b16a5fb6dcb24e74960a400de3f4ad0fd380b208ade86d82",
+    "planets": [
+      {
+        "name": "Kepler-304 b",
+        "period_days": 3.295701024,
+        "epoch_bjd_tdb": 2454966.966333,
+        "duration_hours": 1.8268
+      },
+      {
+        "name": "Kepler-304 d",
+        "period_days": 9.65349016,
+        "epoch_bjd_tdb": 2454967.85555,
+        "duration_hours": 2.9029
+      },
+      {
+        "name": "Kepler-304 c",
+        "period_days": 5.315954488,
+        "epoch_bjd_tdb": 2454965.43002,
+        "duration_hours": 1.1165
+      },
+      {
+        "name": "Kepler-304 e",
+        "period_days": 1.499144441,
+        "epoch_bjd_tdb": 2454966.07022,
+        "duration_hours": 1.4259
+      }
+    ]
+  },
+  {
+    "id": "5689351",
+    "filename": "kplr005689351-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005689351/kplr005689351-2009259160929_llc.fits",
+    "sha256": "83aa48115569ecc72691f6cef40ee0c3ba4a2dd230e84da10939e7d67ca53690",
+    "planets": [
+      {
+        "name": "Kepler-169 e",
+        "period_days": 13.76710058,
+        "epoch_bjd_tdb": 2455007.81089,
+        "duration_hours": 2.9105
+      },
+      {
+        "name": "Kepler-169 c",
+        "period_days": 6.1954595,
+        "epoch_bjd_tdb": 2454967.71507,
+        "duration_hours": 2.952
+      },
+      {
+        "name": "Kepler-169 b",
+        "period_days": 3.25058201,
+        "epoch_bjd_tdb": 2454966.69472,
+        "duration_hours": 2.2537
+      },
+      {
+        "name": "Kepler-169 d",
+        "period_days": 8.34819209,
+        "epoch_bjd_tdb": 2454969.84111,
+        "duration_hours": 2.835
+      }
+    ]
+  },
+  {
+    "id": "6278762",
+    "filename": "kplr006278762-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0062/006278762/kplr006278762-2009259160929_llc.fits",
+    "sha256": "7173733cf0e6a17c3b8fbc4c34f98e4ed2f51ce7f49ea50b36ec4ce416fb5962",
+    "planets": [
+      {
+        "name": "Kepler-444 c",
+        "period_days": 4.54586982,
+        "epoch_bjd_tdb": 2454964.52442,
+        "duration_hours": 1.756
+      },
+      {
+        "name": "Kepler-444 d",
+        "period_days": 6.18943952,
+        "epoch_bjd_tdb": 2454967.78,
+        "duration_hours": 2.3316
+      },
+      {
+        "name": "Kepler-444 e",
+        "period_days": 7.74347801,
+        "epoch_bjd_tdb": 2454968.09417,
+        "duration_hours": 2.7878
+      },
+      {
+        "name": "Kepler-444 f",
+        "period_days": 9.74048508,
+        "epoch_bjd_tdb": 2454967.87916,
+        "duration_hours": 1.6993
+      },
+      {
+        "name": "Kepler-444 b",
+        "period_days": 3.60011712,
+        "epoch_bjd_tdb": 2454966.25983,
+        "duration_hours": 2.396
+      }
+    ]
+  },
+  {
+    "id": "6962977",
+    "filename": "kplr006962977-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0069/006962977/kplr006962977-2009259160929_llc.fits",
+    "sha256": "c9dde9771a8163e00b5f0b1d269aeb42c74c828c6f2bbc6d6ffb1e78571d6f96",
+    "planets": [
+      {
+        "name": "Kepler-292 d",
+        "period_days": 7.0556584,
+        "epoch_bjd_tdb": 2455014.91205,
+        "duration_hours": 3.0479
+      },
+      {
+        "name": "Kepler-292 e",
+        "period_days": 11.97884409,
+        "epoch_bjd_tdb": 2455011.96957,
+        "duration_hours": 3.751
+      },
+      {
+        "name": "Kepler-292 c",
+        "period_days": 3.71545593,
+        "epoch_bjd_tdb": 2455002.78318,
+        "duration_hours": 2.558
+      },
+      {
+        "name": "Kepler-292 b",
+        "period_days": 2.58083264,
+        "epoch_bjd_tdb": 2455004.56048,
+        "duration_hours": 2.1729
+      }
+    ]
+  },
+  {
+    "id": "7100673",
+    "filename": "kplr007100673-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0071/007100673/kplr007100673-2009259160929_llc.fits",
+    "sha256": "113597a8bea71a512b0b3461780a7a142611ec1c7db4dded2e21ba70922ce552",
+    "planets": [
+      {
+        "name": "Kepler-1542 b",
+        "period_days": 3.95116635,
+        "epoch_bjd_tdb": 2454967.22411,
+        "duration_hours": 2.566
+      },
+      {
+        "name": "Kepler-1542 c",
+        "period_days": 2.89223998,
+        "epoch_bjd_tdb": 2454965.86232,
+        "duration_hours": 2.521
+      },
+      {
+        "name": "Kepler-1542 d",
+        "period_days": 5.99273265,
+        "epoch_bjd_tdb": 2454964.75079,
+        "duration_hours": 2.6502
+      },
+      {
+        "name": "Kepler-1542 e",
+        "period_days": 5.10110666,
+        "epoch_bjd_tdb": 2454965.42955,
+        "duration_hours": 2.657
+      }
+    ]
+  },
+  {
+    "id": "7673192",
+    "filename": "kplr007673192-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0076/007673192/kplr007673192-2009259160929_llc.fits",
+    "sha256": "781ed2e8f05df3a916fd6af1601701b034abc5abeeddbc0c373b7d4923681e78",
+    "planets": [
+      {
+        "name": "Kepler-402 c",
+        "period_days": 6.12479773,
+        "epoch_bjd_tdb": 2454967.93803,
+        "duration_hours": 3.466
+      },
+      {
+        "name": "Kepler-402 e",
+        "period_days": 11.24284815,
+        "epoch_bjd_tdb": 2454969.32084,
+        "duration_hours": 4.241
+      },
+      {
+        "name": "Kepler-402 b",
+        "period_days": 4.02877097,
+        "epoch_bjd_tdb": 2454966.76774,
+        "duration_hours": 3.173
+      },
+      {
+        "name": "Kepler-402 d",
+        "period_days": 8.92114318,
+        "epoch_bjd_tdb": 2454970.49071,
+        "duration_hours": 3.933
+      }
+    ]
+  },
+  {
+    "id": "8150320",
+    "filename": "kplr008150320-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0081/008150320/kplr008150320-2009259160929_llc.fits",
+    "sha256": "1e22771fab063457e5c128c0dcfc3c4041519764755539fc6d2a7e9d17cd5edb",
+    "planets": [
+      {
+        "name": "Kepler-55 d",
+        "period_days": 2.211116989,
+        "epoch_bjd_tdb": 2455003.150139,
+        "duration_hours": 1.6485
+      },
+      {
+        "name": "Kepler-55 e",
+        "period_days": 4.617490562,
+        "epoch_bjd_tdb": 2454968.04909,
+        "duration_hours": 2.2618
+      },
+      {
+        "name": "Kepler-55 f",
+        "period_days": 10.19849255,
+        "epoch_bjd_tdb": 2454970.92067,
+        "duration_hours": 2.4283
+      }
+    ]
+  },
+  {
+    "id": "8644288",
+    "filename": "kplr008644288-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008644288/kplr008644288-2009259160929_llc.fits",
+    "sha256": "1ee452b1185ff055d3fd56dd240e24076ea89c3d3cc7d87a1734d59e91be6dc7",
+    "planets": [
+      {
+        "name": "Kepler-18 c",
+        "period_days": 7.641567589,
+        "epoch_bjd_tdb": 2454968.407564,
+        "duration_hours": 3.41018
+      },
+      {
+        "name": "Kepler-18 d",
+        "period_days": 14.85890852,
+        "epoch_bjd_tdb": 2454961.154869,
+        "duration_hours": 3.5252
+      },
+      {
+        "name": "Kepler-18 b",
+        "period_days": 3.504691252,
+        "epoch_bjd_tdb": 2454966.511941,
+        "duration_hours": 1.9811
+      }
+    ]
+  }
+]

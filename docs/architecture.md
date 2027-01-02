@@ -352,3 +352,30 @@ batch by association identity, verifies the links between stages and
 returns a separate ordered view. It cannot run a search, change a fitted
 candidate, enqueue work or read benchmark labels. The benchmark owns
 fixture access, truth matching and readiness reporting.
+
+[Phase 14.1](review.md) adds frozen evidence, severity and routing records
+and the structural `ReviewStrategy` protocol in `core.review`.
+`engine.review` derives review evidence from a Phase 14 result and
+applies the supplied strategy. It keeps references to the original rows
+and scientific measurements. Strategy implementations receive no truth
+labels or archive access. The benchmark runner owns simulation, fixture
+access and scoring against injected truth. Service and worker boundaries
+remain unchanged.
+
+[Phase 14.2](eligibility.md) separates immutable eligibility and timing
+contracts in `core.eligibility` and `core.timing_recovery`. The pure
+`engine.eligibility` module consumes a scientific review. The optional
+`engine.timing_recovery` module estimates exposure-integrated centers
+and delegates the joint linear fit to the existing robust ephemeris
+estimator. Neither module changes ranks, starts inference or reads files.
+The benchmark layer owns target selection, truth matching and acceptance
+gates. The worker remains responsible for decoding observation products.
+
+[Phase 15](multisignal.md) adds immutable search settings, associations,
+residuals and iteration records in `core.multisignal`. The
+`engine.multisignal` package owns the bounded loop. Search, selection,
+event association, removal and stopping each have a strategy protocol.
+Each accepted residual becomes a new normalized input. The original
+observation, source row mapping and earlier assessments remain accessible.
+Benchmark code alone reads catalog labels and evaluates recovery. FITS
+decoding stays in the worker. The service has no new execution path.

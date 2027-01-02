@@ -15,6 +15,7 @@ from .detection import (
     search_scales,
 )
 from .detrending import Detrender, DetrendMethod
+from .eligibility import FollowUpPolicy, assess_follow_up
 from .ephemeris import (
     EphemerisCalibrator,
     EphemerisEstimator,
@@ -72,6 +73,21 @@ from .multiscale import (
     ScaleResult,
     detrend_scales,
 )
+from .multisignal import (
+    EventAssociation,
+    MultiSignalStrategies,
+    OptionalInference,
+    ResidualSafeguards,
+    ResidualSearch,
+    ResidualSearchStrategy,
+    ReviewOrder,
+    SignalAssociationStrategy,
+    SignalRemovalStrategy,
+    SignalRemover,
+    SignalSelectionStrategy,
+    StoppingStrategy,
+    search_system,
+)
 from .noise import NoiseCharacterizer
 from .normalization import MedianNormalization, NormalizationStrategy, normalize
 from .pipeline import Pipeline
@@ -99,6 +115,20 @@ from .refinement import (
     refine_path,
 )
 from .regression import FitWindow, RobustLocalRegression, TimeAwareTrendEstimator
+from .review import (
+    ConservativePriorityPolicy,
+    LegacyPriorityPolicy,
+    ReliabilityAwarePolicy,
+    SparseEventPolicy,
+    review_candidates,
+    review_priorities,
+)
+from .timing_recovery import (
+    LocalTimingFit,
+    TimingRecoveryStrategy,
+    recover_timing,
+    timing_alignment,
+)
 from .vetting import (
     DiagnosticCheck,
     calibrate_depth,
@@ -118,6 +148,7 @@ __all__ = [
     "CandidateRefiner",
     "Chain",
     "ConfigurationEvaluation",
+    "ConservativePriorityPolicy",
     "ContactMetropolis",
     "ContextDetector",
     "CurveStage",
@@ -132,18 +163,24 @@ __all__ = [
     "EphemerisCalibrator",
     "EphemerisEstimator",
     "EventAggregator",
+    "EventAssociation",
     "ExposureBinner",
     "FitWindow",
+    "FollowUpPolicy",
     "IterativeBiweight",
+    "LegacyPriorityPolicy",
+    "LocalTimingFit",
     "MedianEstimator",
     "MedianNormalization",
     "Metropolis",
     "MultiScaleResult",
+    "MultiSignalStrategies",
     "NestedBackend",
     "NoiseCharacterizer",
     "NormalizationStrategy",
     "NumericalCurve",
     "ObservationNoise",
+    "OptionalInference",
     "Pipeline",
     "PosteriorSampler",
     "ProfileBaselineEstimator",
@@ -153,9 +190,21 @@ __all__ = [
     "ProfileWindowStrategy",
     "ProvisionalMask",
     "RefinementContext",
+    "ReliabilityAwarePolicy",
+    "ResidualSafeguards",
+    "ResidualSearch",
+    "ResidualSearchStrategy",
+    "ReviewOrder",
     "RobustLocalRegression",
     "ScaleResult",
+    "SignalAssociationStrategy",
+    "SignalRemovalStrategy",
+    "SignalRemover",
+    "SignalSelectionStrategy",
+    "SparseEventPolicy",
+    "StoppingStrategy",
     "TimeAwareTrendEstimator",
+    "TimingRecoveryStrategy",
     "TimingUncertaintyEstimator",
     "TransitDensity",
     "TransitModel",
@@ -165,6 +214,7 @@ __all__ = [
     "WindowFit",
     "adaptive_profile",
     "assess_candidates",
+    "assess_follow_up",
     "assess_transit",
     "associate",
     "block_error",
@@ -195,14 +245,19 @@ __all__ = [
     "profile_transit",
     "rank_scales",
     "reconstructed_curve",
+    "recover_timing",
     "refine_candidates",
     "refine_ephemeris",
     "refine_path",
+    "review_candidates",
+    "review_priorities",
     "robust_infer_candidates",
     "robust_infer_transit",
     "search_scales",
+    "search_system",
     "secondary_scan",
     "significance",
+    "timing_alignment",
     "timing_width",
     "vet_candidates",
 ]

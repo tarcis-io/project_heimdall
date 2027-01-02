@@ -1,0 +1,72 @@
+[
+  {
+    "kind": "null",
+    "index": 0,
+    "target": "null",
+    "samples": 864,
+    "iterations": 1,
+    "single_seconds": 2.6773270870000005,
+    "system_seconds": 2.837015849,
+    "ratio": 1.059644846076291
+  },
+  {
+    "kind": "single",
+    "index": 100,
+    "target": "shallow",
+    "samples": 864,
+    "iterations": 2,
+    "single_seconds": 1.4871960459999993,
+    "system_seconds": 3.847621579,
+    "ratio": 2.587165013885467
+  },
+  {
+    "kind": "double",
+    "index": 1,
+    "target": "double",
+    "samples": 3456,
+    "iterations": 3,
+    "single_seconds": 2.240634324000002,
+    "system_seconds": 7.374731642,
+    "ratio": 3.291358863428709
+  },
+  {
+    "kind": "triple",
+    "index": 4,
+    "target": "triple",
+    "samples": 1127,
+    "iterations": 3,
+    "single_seconds": 1.6054460629999987,
+    "system_seconds": 5.475011718000001,
+    "ratio": 3.410274467750839
+  },
+  {
+    "kind": "injection",
+    "index": 0,
+    "target": "HAT-P-7",
+    "samples": 4070,
+    "iterations": 3,
+    "single_seconds": 3.7016805340000047,
+    "system_seconds": 13.870986559000002,
+    "ratio": 3.7472133080082766
+  },
+  {
+    "kind": "injection",
+    "index": 10,
+    "target": "TOI-700",
+    "samples": 18279,
+    "iterations": 2,
+    "single_seconds": 9.10977751,
+    "system_seconds": 21.06082608,
+    "ratio": 2.3118924756264434
+  },
+  {
+    "kind": "catalog",
+    "index": 0,
+    "target": "Kepler-24",
+    "samples": 4070,
+    "iterations": 1,
+    "single_seconds": 3.9702785310000053,
+    "system_seconds": 3.7405983080000027,
+    "ratio": 0.9421500982345054
+  }
+]
