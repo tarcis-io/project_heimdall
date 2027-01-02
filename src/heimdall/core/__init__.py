@@ -290,6 +290,7 @@ from .vetting_calibration import (
     VettingConfig,
     VettingSignificance,
 )
+from .weak import LocalDepth, WeakCalibration, WeakPeak, WeakSearch, WeakSearchConfig
 
 __all__ = [
     "AdaptiveBin",
@@ -387,6 +388,7 @@ __all__ = [
     "LightCurve",
     "LikelihoodConfig",
     "LinearEphemeris",
+    "LocalDepth",
     "LocalNoise",
     "LocalNoiseEstimate",
     "MeasurementSupport",
@@ -526,6 +528,10 @@ __all__ = [
     "VettingEvidence",
     "VettingResult",
     "VettingSignificance",
+    "WeakCalibration",
+    "WeakPeak",
+    "WeakSearch",
+    "WeakSearchConfig",
     "WeightedEstimate",
     "WindowAudit",
     "WindowSupport",

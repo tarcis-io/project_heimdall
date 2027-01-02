@@ -1,0 +1,7 @@
+{
+ "version":"15.3", "seed":153000000,
+ "counts":{"calibration":2000,"peer_null":500,"noise":1000,"single":400,"secondary":400,"tertiary":200,"transfer":300,"injection":400,"native":40,"residual":200,"four":100,"multiple":4,"replay":136},
+ "minimum":{"single":0.93,"secondary":0.8,"red_single":0.85,"red_secondary":0.75,"injection":0.85,"grazing":0.70,"double":0.9,"triple":0.8,"four":0.7,"purity":0.98},
+ "maximum":{"noise_detection":0.02,"noise_follow":0.05,"total_loss":0.10,"removal_loss":0.05,"median_bias":0.02,"unsupported":0},
+ "automatic_release":false
+}

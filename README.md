@@ -322,3 +322,12 @@ search on the original light curve and the last accepted residual.
 review candidates separately. Run `make phase152` for the paired experiment
 or `make phase152-report PHASE152_DIR=benchmarks/v15_2` to rebuild the
 pinned report. No search result automatically triggers follow-up.
+
+### Weak signals and residual calibration
+
+[Phase 15.3](docs/weak.md) adds the opt-in `search_weak` experiment.
+It compares masked and model-corrected residuals and measures how much
+of a shallow transit survives preprocessing and primary subtraction.
+Its review list has no follow-up or production removal authority.
+Use `make phase153` for the offline experiment and
+`make phase153-report PHASE153_DIR=benchmarks/v15_3` for the pinned audit.

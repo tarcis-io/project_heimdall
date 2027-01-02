@@ -277,3 +277,17 @@ and Kepler-80 samples. References for these comparisons come from the
 [Phase 15.1 manifest](../../benchmarks/v15_1/products.json). They never
 enter the search. The worker verifies block lengths and raw FITS
 checksums, including products with CHECKSUM but no DATASUM.
+
+## Phase 15.3 weak-signal observations
+
+The [manifest](../../benchmarks/v15_3/products.json) records all 40
+unmodified FITS files in `weak/`, with MAST URLs, SHA-256 digests and
+target identifiers. The sample uses Kepler quarter 2 long-cadence
+observations of catalog planet hosts and TESS sector 1 two-minute
+observations selected from the [MIT target list](https://tess.mit.edu/wp-content/uploads/all_targets_S001_v1.txt)
+with TESS magnitudes between 8 and 11. These stars are distinct from
+the earlier holdouts. Native variability and catalog signals remain.
+Each star contributes a native control and ten separate injections on
+the same observations. Resample stars when estimating uncertainty.
+The four repeated observation tests reuse Phase 15.2 products and
+stay outside the independent recovery estimate.

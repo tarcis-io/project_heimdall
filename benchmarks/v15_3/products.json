@@ -1,0 +1,282 @@
+[
+  {
+    "id": "5942949",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr005942949-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0059/005942949/kplr005942949-2009259160929_llc.fits",
+    "sha256": "89c57b9f78076d5cbfe784560f4c83691d3ce11ba22ecf42c53095d324c1e93d"
+  },
+  {
+    "id": "10669994",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr010669994-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0106/010669994/kplr010669994-2009259160929_llc.fits",
+    "sha256": "4fa959d8c8846fced493c649d6a2e98452a6bcdf2b59be124dee41b2b0685a67"
+  },
+  {
+    "id": "10329196",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr010329196-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0103/010329196/kplr010329196-2009259160929_llc.fits",
+    "sha256": "f80517dc4614d386fce3257b57aebb2a9b43de504892f87ac2aa3e773d68e430"
+  },
+  {
+    "id": "12602568",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr012602568-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0126/012602568/kplr012602568-2009259160929_llc.fits",
+    "sha256": "4376ca18cf3873ba9c4b1bd02c62541dfc84827c2befaeac509d272bc52b51a8"
+  },
+  {
+    "id": "8030148",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr008030148-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0080/008030148/kplr008030148-2009259160929_llc.fits",
+    "sha256": "869d7605b549746d4a0fe92b2ab5d50d48ddeb35459ea714477fe649fe32cd1d"
+  },
+  {
+    "id": "9205938",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr009205938-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0092/009205938/kplr009205938-2009259160929_llc.fits",
+    "sha256": "6b7503375cc9e7ee5e814e52ffca47b7bad8ada4d6569722236fd7d8adfe2b9d"
+  },
+  {
+    "id": "5096590",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr005096590-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0050/005096590/kplr005096590-2009259160929_llc.fits",
+    "sha256": "fd443b37ea728b7268068c6216936304c8a146821e4511de2cb8de1118c46d3f"
+  },
+  {
+    "id": "9549648",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr009549648-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0095/009549648/kplr009549648-2009259160929_llc.fits",
+    "sha256": "831504b61b81bcc0634caaca40d3211a2827110a567fb6b58abc7de9a58a10f5"
+  },
+  {
+    "id": "6846911",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr006846911-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0068/006846911/kplr006846911-2009259160929_llc.fits",
+    "sha256": "9fb2129dd225e46fd0395330334679aa36017eab62f49ab43f55cd60179e189d"
+  },
+  {
+    "id": "6677841",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr006677841-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0066/006677841/kplr006677841-2009259160929_llc.fits",
+    "sha256": "3a2b85200371e60df17227ed8d3f5537ae2eb7a703235155464658ad541c0f84"
+  },
+  {
+    "id": "8680979",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr008680979-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0086/008680979/kplr008680979-2009259160929_llc.fits",
+    "sha256": "76eeca2ac12900c1c3a93443e209e9caac1e71033cfab4773cd4c3363c6abf19"
+  },
+  {
+    "id": "6584273",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr006584273-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0065/006584273/kplr006584273-2009259160929_llc.fits",
+    "sha256": "6b29c5d62bd35634c85a2a78062d6975e79c89a071b206f33525e3107ac473f4"
+  },
+  {
+    "id": "9071593",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr009071593-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0090/009071593/kplr009071593-2009259160929_llc.fits",
+    "sha256": "33561a662a380f3c1b42702ca64a17d644a99aa016e3aca1f470aa3e2cc3b0cd"
+  },
+  {
+    "id": "3548044",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr003548044-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0035/003548044/kplr003548044-2009259160929_llc.fits",
+    "sha256": "d227d38dbfd6e44170ff2ac90405df3fa7b1bf870b77d5569508d56edfb83df4"
+  },
+  {
+    "id": "9472000",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr009472000-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0094/009472000/kplr009472000-2009259160929_llc.fits",
+    "sha256": "0fc7a7294fe6fab9a8b06d45ccd44bd1317dd2d23d8a1eba5ed531095064ed5c"
+  },
+  {
+    "id": "12306058",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr012306058-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0123/012306058/kplr012306058-2009259160929_llc.fits",
+    "sha256": "a04f5ebb25e05ffe926d783d963360480d47ea3b0661735c634b828115d88d46"
+  },
+  {
+    "id": "8826168",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr008826168-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0088/008826168/kplr008826168-2009259160929_llc.fits",
+    "sha256": "6a6fc55296a0e9f50e99e670a28d07a7b934da84c78fd7a36bddfc119c3eb9a5"
+  },
+  {
+    "id": "9941859",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr009941859-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0099/009941859/kplr009941859-2009259160929_llc.fits",
+    "sha256": "6e61a50105651678d649146cf573f86f8e1913abf605a084a5c8bfe68a656777"
+  },
+  {
+    "id": "6125481",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr006125481-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0061/006125481/kplr006125481-2009259160929_llc.fits",
+    "sha256": "8baf0cd7e294e6c55f0c77d383b55aa113f44a523ea3fcd90fffd54d681cf7fc"
+  },
+  {
+    "id": "3545135",
+    "mission": "Kepler",
+    "path": "tests/fixtures/weak/kplr003545135-2009259160929_llc.fits",
+    "url": "https://archive.stsci.edu/missions/kepler/lightcurves/0035/003545135/kplr003545135-2009259160929_llc.fits",
+    "sha256": "f2a5e12c512c7cccfb02ecb37743c2e325576f24eb5fd5d712e8f50bfcdaad1a"
+  },
+  {
+    "id": "167793961",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000167793961-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/6779/3961/tess2018206045859-s0001-0000000167793961-0120-s_lc.fits",
+    "sha256": "ea82c112fe1c7605a2cfac876ac57a24ed678b2373c471d4a656e5cab654d2d2"
+  },
+  {
+    "id": "273826253",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000273826253-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/7382/6253/tess2018206045859-s0001-0000000273826253-0120-s_lc.fits",
+    "sha256": "bfb424b4414d056ecacde1b34c576fb8cf5d2f9aa9b74740b2d6dc04d1d4e0ef"
+  },
+  {
+    "id": "393906560",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000393906560-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/9390/6560/tess2018206045859-s0001-0000000393906560-0120-s_lc.fits",
+    "sha256": "a7dd4bd6851b2a85f9fdecbb19208868d04bdff8e4ca0102c9cd5a4975154d02"
+  },
+  {
+    "id": "372848000",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000372848000-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/7284/8000/tess2018206045859-s0001-0000000372848000-0120-s_lc.fits",
+    "sha256": "7621fc12488ddb4b43f50b5b38c30881ec4e9ce0a63741c689b7365833e1f056"
+  },
+  {
+    "id": "55499945",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000055499945-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0000/5549/9945/tess2018206045859-s0001-0000000055499945-0120-s_lc.fits",
+    "sha256": "009e6591a9db64176f4ce7840a32c611f2f2352e7156343359092f942393a590"
+  },
+  {
+    "id": "469967301",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000469967301-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0004/6996/7301/tess2018206045859-s0001-0000000469967301-0120-s_lc.fits",
+    "sha256": "46c58c4e4da19fef59426ce616c40c029f12b15e7a613eb489fbcc89f53371b6"
+  },
+  {
+    "id": "197983812",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000197983812-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/9798/3812/tess2018206045859-s0001-0000000197983812-0120-s_lc.fits",
+    "sha256": "94171f061ba0719425a8f7f1b718bee9233d1f4a46456a322fdebf5dc4307366"
+  },
+  {
+    "id": "167121581",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000167121581-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/6712/1581/tess2018206045859-s0001-0000000167121581-0120-s_lc.fits",
+    "sha256": "ed8a5672e0675b1f035a90837fb6ead23fb8105cbe3aff43fa10e2537a3b0487"
+  },
+  {
+    "id": "238192783",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000238192783-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/3819/2783/tess2018206045859-s0001-0000000238192783-0120-s_lc.fits",
+    "sha256": "0a157279942de30819a9b9b9287d6e4cbd52ce5b80f2f03eb7cebdab0113b269"
+  },
+  {
+    "id": "220509724",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000220509724-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/2050/9724/tess2018206045859-s0001-0000000220509724-0120-s_lc.fits",
+    "sha256": "9f927842955b4dfefa90c9e45ee626194912d1dfeb944ab341ed33099a82c073"
+  },
+  {
+    "id": "50381881",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000050381881-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0000/5038/1881/tess2018206045859-s0001-0000000050381881-0120-s_lc.fits",
+    "sha256": "50441b1e24722f4b842467a518bb4813acc1e4d4e57f8de46a1fb60cb9d7befe"
+  },
+  {
+    "id": "260001009",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000260001009-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/6000/1009/tess2018206045859-s0001-0000000260001009-0120-s_lc.fits",
+    "sha256": "3a7a635fc787c95f0dcbb11b426f368b82138e552e34f973f789407ef640670c"
+  },
+  {
+    "id": "271806633",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000271806633-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/7180/6633/tess2018206045859-s0001-0000000271806633-0120-s_lc.fits",
+    "sha256": "6d0543c67b921f6db6035fef1876e61b93f5eb19211345857b0f40cac3f2ee94"
+  },
+  {
+    "id": "309617715",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000309617715-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/0961/7715/tess2018206045859-s0001-0000000309617715-0120-s_lc.fits",
+    "sha256": "ef8805ac94215dbb2ab26eebbeba162aab8b8297a0be275e7b5ee60ebdcc0d51"
+  },
+  {
+    "id": "410423529",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000410423529-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0004/1042/3529/tess2018206045859-s0001-0000000410423529-0120-s_lc.fits",
+    "sha256": "f97ee7b5d8f0bd4c9512833f00dc2c579e5edec716c00942165e21afa77d2ad2"
+  },
+  {
+    "id": "144252186",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000144252186-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/4425/2186/tess2018206045859-s0001-0000000144252186-0120-s_lc.fits",
+    "sha256": "b28c79c6a212e171a34fad993a4a4461532c312df2bd8800d215589ac0d7d9e0"
+  },
+  {
+    "id": "38696264",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000038696264-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0000/3869/6264/tess2018206045859-s0001-0000000038696264-0120-s_lc.fits",
+    "sha256": "564f9c610917af1521d9b970aa97348013a6cdedc37b32d12be6be3637256ba4"
+  },
+  {
+    "id": "374857047",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000374857047-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/7485/7047/tess2018206045859-s0001-0000000374857047-0120-s_lc.fits",
+    "sha256": "ac83aea942bede03df5973e9f90753ee5cb42c22cf81bcb11e41dbd3d9128734"
+  },
+  {
+    "id": "147166574",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000147166574-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/4716/6574/tess2018206045859-s0001-0000000147166574-0120-s_lc.fits",
+    "sha256": "d3dda403b7830de3b0250c3449f870e4ce07ac470959d6413f1bff98503997ca"
+  },
+  {
+    "id": "382222129",
+    "mission": "TESS",
+    "path": "tests/fixtures/weak/tess2018206045859-s0001-0000000382222129-0120-s_lc.fits",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0003/8222/2129/tess2018206045859-s0001-0000000382222129-0120-s_lc.fits",
+    "sha256": "084b8ecdf15d2cf6b0a2adb43343ea9fff80e0a6602f2c6e55eaf9392b838561"
+  }
+]

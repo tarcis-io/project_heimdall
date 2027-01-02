@@ -401,3 +401,13 @@ and evaluates matched sets of cadences. Only the benchmark layer uses
 reference timing and counterfactual injections. The worker still decodes
 FITS products. There is no automatic removal or service submission from
 a complementary detection.
+
+[Phase 15.3](weak.md) keeps weak-search evidence and empirical calibration
+in immutable `core.weak` records. The `engine.weak_depth` module estimates
+noise and fits conditional depths. The `engine.weak` module maintains a
+bounded list of scratch models and calibrates review decisions. It accepts
+a numerical curve and an exposure in seconds. It never mutates the curve,
+the Phase 15.2 discovery result or the processing pipeline. Benchmark code
+loads observations through the worker and owns the injected ephemerides,
+paired controls, one-to-one scoring and reporting. No service or worker
+behavior changes.

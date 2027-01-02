@@ -462,3 +462,20 @@ phase152:
 
 phase152-report:
 	uv run --locked python -m benchmarks.discovery_report "$(PHASE152_DIR)"
+
+# Phase 15.3 weak-signal validation and paired depth attribution.
+PHASE153_DIR ?= benchmarks/cache/phase153
+PHASE153_WORKERS ?= 4
+.PHONY: phase153 phase153-report
+phase153:
+	$(MAKE) phase153-whitening
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.weak_trials "$(PHASE153_DIR)" --workers $(PHASE153_WORKERS)
+	OPENBLAS_NUM_THREADS=1 uv run --locked python -m benchmarks.weak_comparison "$(PHASE153_DIR)" --workers $(PHASE153_WORKERS)
+	$(MAKE) phase153-report
+
+phase153-report:
+	uv run --locked python -m benchmarks.weak_report "$(PHASE153_DIR)"
+
+.PHONY: phase153-whitening
+phase153-whitening:
+	uv run --locked python -m benchmarks.weak_whitening "$(PHASE153_DIR)"

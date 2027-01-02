@@ -151,6 +151,8 @@ from .vetting import (
     significance,
     vet_candidates,
 )
+from .weak import screen_weak, search_weak
+from .weak_depth import Innovations, innovations, local_depth
 
 __all__ = [
     "AnnularTransit",
@@ -183,6 +185,7 @@ __all__ = [
     "ExposureBinner",
     "FitWindow",
     "FollowUpPolicy",
+    "Innovations",
     "IntegratedTemplates",
     "IterativeBiweight",
     "JointDepthCorrection",
@@ -257,8 +260,10 @@ __all__ = [
     "infer_strategy",
     "infer_transit",
     "infer_umbrella",
+    "innovations",
     "inspect_candidate",
     "interval_coverage",
+    "local_depth",
     "measure_events",
     "measure_transfer",
     "normalize",
@@ -280,9 +285,11 @@ __all__ = [
     "review_priorities",
     "robust_infer_candidates",
     "robust_infer_transit",
+    "screen_weak",
     "search_adaptive",
     "search_scales",
     "search_system",
+    "search_weak",
     "secondary_scan",
     "significance",
     "timing_alignment",
